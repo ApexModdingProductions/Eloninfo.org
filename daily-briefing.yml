@@ -37,12 +37,12 @@ jobs:
     timeout-minutes: 35
     steps:
       - name: Check out Eloninfo.org
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -105,7 +105,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A public/data public/assets/news
+          git add -A -- public
           if git diff --cached --quiet; then
             echo "No generated site files changed; nothing to commit."
           else
