@@ -1,0 +1,92 @@
+
+name: Daily Musk Signal briefing
+
+on:
+  # Midnight and noon Eastern, accounting for EST and EDT.
+  schedule:
+    - cron: '0 4,5,16,17 * * *'
+
+  workflow_dispatch:
+    inputs:
+      max_new_stories:
+        description: 'Maximum new stories'
+        required: false
+        default: '7'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: musk-signal-daily-newsroom
+  cancel-in-progress: false
+
+jobs:
+  newsroom:
+    name: Research, write, and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Run AI newsroom
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_MODEL: nvidia/nemotron-3.5-super-vl-120b-a12b
+          MAX_ITEMS: '18'
+          MAX_ARTICLE_FETCH: '8'
+          MAX_NEW_STORIES: ${{ github.event.inputs.max_new_stories || '7' }}
+          MAX_BACKFILL_PER_RUN: '1'
+          MIN_ARTICLE_WORDS: '1200'
+          NEWSROOM_MAX_SECONDS: '1500'
+          NVIDIA_REQUEST_TIMEOUT: '90'
+          NVIDIA_MAX_TOKENS: '7500'
+          PYTHONUNBUFFERED: '1'
+        run: python -u scripts/update_news.py
+
+      - name: Validate generated news
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          path = Path('public/data/news.json')
+          if not path.is_file():
+              raise SystemExit('News index was not generated')
+
+          data = json.loads(path.read_text(encoding='utf-8'))
+          if not isinstance(data, dict) or not isinstance(data.get('stories'), list):
+              raise SystemExit('Invalid news index structure')
+
+          print(f"Validated {len(data['stories'])} stories")
+          PY
+
+      - name: Publish generated news and images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A public/data public/assets
+
+          if git diff --cached --quiet; then
+            echo "No generated files changed."
+          else
+            git commit -m "Publish Musk Signal newsroom edition"
+            git push
+          fi
