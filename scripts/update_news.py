@@ -28,12 +28,7 @@ NEWS_IMAGE_DIR = os.path.join(ASSETS_DIR, "news")
 
 API_KEY = os.getenv("NVIDIA_API_KEY", "")
 MODEL = os.getenv("NVIDIA_MODEL", "nvidia/nemotron-3.5-super-vl-120b-a12b")
-REASONING_EFFORT = (
-    os.getenv("NVIDIA_REASONING_EFFORT", "high").strip().lower() or "high"
-)
-
-if REASONING_EFFORT not in {"none", "low", "high"}:
-    raise ValueError("Invalid NVIDIA reasoning effort")
+REASONING_EFFORT = (os.getenv("NVIDIA_REASONING_EFFORT", "high").strip().lower() or "high")
 ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
 MAX_LEADS = int(os.getenv("MAX_ITEMS") or "18")
 MAX_ARTICLE_FETCH = int(os.getenv("MAX_ARTICLE_FETCH") or "8")
@@ -818,6 +813,9 @@ def _nvidia_chat(messages, max_tokens, timeout_seconds=None):
             'messages': messages,
             'temperature': 0.1,
             'max_tokens': max_tokens,
+            # NVIDIA Nemotron 3.5 Super VL supports this API parameter.
+            # 'high' requests full reasoning for editorial research and synthesis.
+            'reasoning_effort': REASONING_EFFORT,
         },
         timeout=(10, timeout_seconds or int(os.getenv('NVIDIA_REQUEST_TIMEOUT', '90'))),
     )
@@ -1182,6 +1180,7 @@ def main():
         "generated_at": now.isoformat(),
         "timezone": "America/New_York",
         "model": MODEL,
+        "reasoning_effort": REASONING_EFFORT,
         "stories": stories,
         "new_packages_this_run": len(packages),
         "archive_count": len(stories),
