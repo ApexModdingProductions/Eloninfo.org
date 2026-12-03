@@ -1,0 +1,28 @@
+name = "musk-signal-owner-api"
+main = "src/index.js"
+compatibility_date = "2026-12-03"
+workers_dev = true
+
+# Existing ADMIN_KV namespace supplied for this Elon Info / Musk Signal project.
+[[kv_namespaces]]
+binding = "ADMIN_KV"
+id = "d2cb056fc446404c80033842c730887b"
+
+[[durable_objects.bindings]]
+name = "ANALYTICS"
+class_name = "AnalyticsDurableObject"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["AnalyticsDurableObject"]
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+SITE_ORIGIN = "https://eloninfo.org"
+SITE_URL = "https://eloninfo.org"
+GITHUB_OWNER = "ApexModdingProductions"
+GITHUB_REPO = "ElonInfo"
+GITHUB_REF = "main"
+GITHUB_WORKFLOW = "daily-briefing.yml"

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111315"><meta name="description" content="The Musk Signal — an independent, source-led briefing on Elon Musk.">
+  <title>The Musk Signal — The daily intelligence briefing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="styles-newsroom.css">
+<link rel="canonical" href="https://eloninfo.org/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+</head>
+<body>
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a>
+    <nav><a class="active" href="#latest">Briefing</a><a href="archive.html">Archive</a><a href="#method">Methodology</a></nav>
+    <div class="top-meta"><span class="live-dot"></span><span id="status">SIGNAL ONLINE</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT INTELLIGENCE / VOL. 001</div>
+      <h1>THE MUSK<br><em>SIGNAL.</em></h1>
+      <p class="hero-copy">A clear-eyed briefing on the companies, decisions, and events shaping Elon Musk's world.</p>
+      <div class="hero-bottom"><span>TRACKING: TESLA · SPACEX · X · xAI · NEURALINK · THE BORING COMPANY</span><span id="updated">AWAITING FIRST BRIEFING</span></div>
+    </section>
+    <section class="ticker"><span class="ticker-label">THE DAILY READOUT</span><span>FACTS FIRST. CONTEXT ALWAYS. HYPE NEVER.</span><span class="ticker-symbol" aria-hidden="true">✳</span></section>
+    <section id="latest" class="section">
+      <div class="section-head">
+        <div><div class="eyebrow">01 / THE FRONT PAGE</div><h2>Latest intelligence<span class="period">.</span></h2></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">All signals</button>
+          <button class="filter" data-filter="Tesla">Tesla</button>
+          <button class="filter" data-filter="SpaceX">SpaceX</button>
+          <button class="filter" data-filter="xAI">xAI / X</button>
+          <button class="filter" data-filter="Other">Other</button>
+        </div>
+      </div>
+      <div id="lead" class="lead-card"><div class="loading-orbit"></div><p>Establishing signal…</p></div>
+      <div id="stories" class="story-grid"></div>
+      <div id="empty" class="empty-state" hidden>No stories in this category yet.</div>
+      <div class="archive-row"><span id="story-count">0 STORIES INDEXED</span><a class="back-link" href="archive.html">VIEW THE FULL STORY ARCHIVE ↗</a></div>
+    </section>
+    <section class="briefing-strip">
+      <div><div class="eyebrow">THE DAILY BRIEFING</div><h2>Beyond the headline.</h2><p>Every story opens into an in-depth briefing built from available source reporting, with background, context, a timeline where supported, and links to original coverage.</p></div>
+      <div class="briefing-time"><span class="time-icon">◷</span><strong>12:00 AM + 12:00 PM</strong><span>MIDNIGHT + NOON · EASTERN TIME</span><small>Automated via GitHub Actions</small></div>
+    </section>
+    <section id="method" class="method section">
+      <div class="eyebrow">02 / EDITORIAL STANDARD</div><h2>Signal, not noise<span class="period">.</span></h2>
+      <div class="method-grid">
+        <article><span>01</span><h3>Find the facts</h3><p>Searches news indexes and configured publisher feeds for relevant reporting. Every briefing links back to its sources.</p></article>
+        <article><span>02</span><h3>Check the record</h3><p>Looks for independent corroboration and distinguishes confirmed reporting from developing or unverified claims.</p></article>
+        <article><span>03</span><h3>Explain the impact</h3><p>In-depth briefings explain what happened, relevant background, why it matters, and what developments to watch.</p></article>
+      </div>
+      <p class="disclaimer">The Musk Signal is an independent, unofficial news aggregation project. It is not affiliated with Elon Musk or any company associated with him. AI-generated summaries can contain errors; consult linked original reporting. A lack of corroboration does not establish that a claim is false.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a><span>INDEPENDENT BY DESIGN.</span><span>© <span id="year"></span> THE MUSK SIGNAL</span></footer>
+  <script src="site-config.js"></script>
+  <script src="analytics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

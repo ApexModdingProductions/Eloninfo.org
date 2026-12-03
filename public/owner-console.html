@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#111315">
+  <title>Owner Console — The Musk Signal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="owner-console.css">
+</head>
+<body class="owner-page">
+  <div class="starfield" aria-hidden="true"></div>
+  <header class="topbar owner-topbar">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a>
+    <div class="owner-label">PRIVATE OWNER CONSOLE</div>
+    <a class="owner-back" href="index.html">PUBLIC EDITION ↗</a>
+  </header>
+  <main class="owner-shell">
+    <section id="login-panel" class="login-panel">
+      <div class="eyebrow">RESTRICTED ACCESS / OWNER AUTHENTICATION</div>
+      <h1>Control room<span>.</span></h1>
+      <p class="login-copy">Sign in to manage publishing, review newsroom health, and view readership analytics.</p>
+      <form id="login-form" autocomplete="on">
+        <label for="passcode">OWNER PASSCODE</label>
+        <input id="passcode" name="passcode" type="password" autocomplete="current-password" minlength="14" required placeholder="Enter your owner passcode">
+        <button class="owner-button primary" type="submit">SIGN IN <span>↗</span></button>
+        <p id="login-message" class="private-message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="login-footnote">The passcode is verified by the private newsroom service. It is not saved in this browser.</p>
+    </section>
+
+    <section id="dashboard" hidden>
+      <div class="dashboard-heading">
+        <div><div class="eyebrow">PRIVATE OPERATIONS / THE MUSK SIGNAL</div><h1>Newsroom control<span>.</span></h1><p>Publishing, site health, and audience overview.</p></div>
+        <div class="dashboard-actions"><button id="refresh-button" class="owner-button">REFRESH DATA</button><button id="logout-button" class="owner-button quiet">SIGN OUT</button></div>
+      </div>
+
+      <section class="metric-grid" aria-label="Readership analytics">
+        <article class="metric-card"><span>PAGE VIEWS TODAY</span><strong id="views-today">—</strong><small id="today-label">UTC day</small></article>
+        <article class="metric-card"><span>PAGE VIEWS · 7 DAYS</span><strong id="views-week">—</strong><small>Rolling seven-day total</small></article>
+        <article class="metric-card"><span>ARTICLE VIEWS · 7 DAYS</span><strong id="article-week">—</strong><small>Story-page readership</small></article>
+        <article class="metric-card"><span>STORIES IN ARCHIVE</span><strong id="story-total">—</strong><small id="edition-updated">Latest edition</small></article>
+      </section>
+
+      <section class="owner-columns">
+        <article class="owner-panel publishing-panel">
+          <div class="panel-heading"><div><div class="eyebrow">01 / PUBLISHING</div><h2>Run the newsroom</h2></div><span class="panel-symbol">◷</span></div>
+          <p>Start a fresh research and publishing run, or queue a one-time run for an earlier time.</p>
+          <div class="run-actions"><button id="run-now" class="owner-button primary">RUN NOW <span>↗</span></button><label class="schedule-select"><span>START IN</span><select id="schedule-delay"><option value="15">15 minutes</option><option value="30">30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select></label><button id="schedule-run" class="owner-button">SCHEDULE</button></div>
+          <div id="run-message" class="private-message" role="status" aria-live="polite"></div>
+          <div class="subheading">QUEUED ONE-TIME RUNS</div><div id="scheduled-runs" class="scheduled-list"><p class="muted">Loading scheduled runs…</p></div>
+        </article>
+        <article class="owner-panel health-panel">
+          <div class="panel-heading"><div><div class="eyebrow">02 / SYSTEM STATUS</div><h2>Site health</h2></div><span class="panel-symbol">⌁</span></div>
+          <div id="health-list" class="health-list"><p class="muted">Checking the public edition and worker…</p></div>
+          <p id="health-updated" class="panel-footnote">Health details are private to this console.</p>
+        </article>
+      </section>
+
+      <section class="owner-columns lower-columns">
+        <article class="owner-panel analytics-panel">
+          <div class="panel-heading"><div><div class="eyebrow">03 / AUDIENCE</div><h2>Readership</h2></div><span class="panel-symbol">⌁</span></div>
+          <div id="views-chart" class="views-chart"><p class="muted">Loading anonymous readership totals…</p></div>
+          <div class="subheading">MOST-READ STORIES · 7 DAYS</div><div id="top-articles" class="rank-list"><p class="muted">No readership data yet.</p></div>
+          <p class="panel-footnote">Aggregate page and article counts only. The site does not collect names, email addresses, or individual browsing profiles.</p>
+        </article>
+        <article class="owner-panel runs-panel">
+          <div class="panel-heading"><div><div class="eyebrow">04 / AUTOMATION</div><h2>Recent worker runs</h2></div><span class="panel-symbol">↻</span></div>
+          <div id="recent-runs" class="recent-runs"><p class="muted">Loading recent GitHub Actions runs…</p></div>
+          <p class="panel-footnote">Run details open in GitHub. Keep repository access private if operational logs must remain private.</p>
+        </article>
+      </section>
+      <div id="dashboard-message" class="dashboard-message" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="owner-footer"><span>THE MUSK SIGNAL / OWNER OPERATIONS</span><span>PRIVATE ACCESS · NOT PART OF THE PUBLIC EDITION</span></footer>
+  <script src="site-config.js"></script>
+  <script src="owner-console.js"></script>
+</body>
+</html>
