@@ -28,6 +28,12 @@ NEWS_IMAGE_DIR = os.path.join(ASSETS_DIR, "news")
 
 API_KEY = os.getenv("NVIDIA_API_KEY", "")
 MODEL = os.getenv("NVIDIA_MODEL", "nvidia/nemotron-3.5-super-vl-120b-a12b")
+REASONING_EFFORT = (
+    os.getenv("NVIDIA_REASONING_EFFORT", "high").strip().lower() or "high"
+)
+
+if REASONING_EFFORT not in {"none", "low", "high"}:
+    raise ValueError("Invalid NVIDIA reasoning effort")
 ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
 MAX_LEADS = int(os.getenv("MAX_ITEMS") or "18")
 MAX_ARTICLE_FETCH = int(os.getenv("MAX_ARTICLE_FETCH") or "8")
