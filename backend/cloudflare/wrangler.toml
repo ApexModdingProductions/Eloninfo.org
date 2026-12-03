@@ -23,6 +23,6 @@ crons = ["*/5 * * * *"]
 SITE_ORIGIN = "https://eloninfo.org"
 SITE_URL = "https://eloninfo.org"
 GITHUB_OWNER = "ApexModdingProductions"
-GITHUB_REPO = "ElonInfo"
+GITHUB_REPO = "Eloninfo.org"
 GITHUB_REF = "main"
 GITHUB_WORKFLOW = "daily-briefing.yml"
