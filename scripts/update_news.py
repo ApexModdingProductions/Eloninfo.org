@@ -35,6 +35,7 @@ MAX_ARTICLE_FETCH = int(os.getenv("MAX_ARTICLE_FETCH") or "8")
 MAX_PACKAGES = int(os.getenv("MAX_NEW_STORIES") or "7")
 MAX_BACKFILL = int(os.getenv("MAX_BACKFILL_PER_RUN") or "1")
 MIN_ARTICLE_WORDS = int(os.getenv("MIN_ARTICLE_WORDS") or "1200")
+MIN_ARTICLE_SECTIONS = int(os.getenv("MIN_ARTICLE_SECTIONS") or "6")
 MIN_FRONT_PAGE_STORIES = 7  # One lead story plus at least six supporting cards.
 IMAGE_TARGET_WIDTH = int(os.getenv("IMAGE_TARGET_WIDTH", "1600"))
 IMAGE_MAX_DIMENSION = int(os.getenv("IMAGE_MAX_DIMENSION", "1800"))
@@ -49,6 +50,21 @@ FEEDS = [
     "https://www.theguardian.com/technology/elon-musk/rss",
     "https://www.cnbc.com/id/10000664/device/rss/rss.html",
     "https://techcrunch.com/tag/elon-musk/feed/",
+]
+# GDELT and some publisher feeds intermittently rate-limit automated clients.
+# Google News RSS search is an additional discovery fallback, not the article source
+# of record: entries retain the publisher link/name and are deduplicated with the
+# direct publisher feeds below.
+GOOGLE_NEWS_QUERIES = [
+    '"Elon Musk" when:14d',
+    '(Tesla OR Elon Musk) when:14d',
+    '(SpaceX OR Starship OR Starlink) when:14d',
+    '(xAI OR Grok OR Twitter) when:14d',
+    '(Neuralink OR "The Boring Company") when:14d',
+]
+GOOGLE_NEWS_FEEDS = [
+    "https://news.google.com/rss/search?q=" + quote(query) + "&hl=en-US&gl=US&ceid=US:en"
+    for query in GOOGLE_NEWS_QUERIES
 ]
 TERMS = re.compile(
     r"\b(elon musk|tesla|spacex|starship|xai|neuralink|the boring company|"
@@ -543,51 +559,80 @@ def read_feed(url):
 
 def collect_leads():
     found = {}
+    gdelt_seen = 0
+    gdelt_added = 0
     query = quote('"Elon Musk" OR Tesla OR SpaceX OR xAI OR Neuralink OR Starlink')
     gdelt_url = (
         "https://api.gdeltproject.org/api/v2/doc/doc?query=" + query +
         "&mode=ArtList&format=json&sort=DateDesc&maxrecords=75"
     )
     try:
-        response = requests.get(gdelt_url, headers={"User-Agent": USER_AGENT}, timeout=(4, int(os.getenv("DISCOVERY_TIMEOUT_SECONDS", "12"))))
+        response = requests.get(
+            gdelt_url,
+            headers={"User-Agent": USER_AGENT},
+            timeout=(4, int(os.getenv("DISCOVERY_TIMEOUT_SECONDS", "20"))),
+        )
         response.raise_for_status()
-        for article in response.json().get("articles", []):
+        articles = response.json().get("articles", [])
+        gdelt_seen = len(articles)
+        for article in articles:
             title = clean(article.get("title"))
             url = article.get("url", "")
-            if title and safe_http_url(url) and TERMS.search(title):
+            description = clean(article.get("description", ""))[:1600]
+            if title and safe_http_url(url) and TERMS.search(title + " " + description):
                 found[url] = {
                     "title": title, "url": url,
                     "published_at": date_to_iso(article.get("seendate", "")),
                     "source": clean(article.get("domain", "GDELT")) or "GDELT",
-                    "description": "",
+                    "description": description,
                     "image_url": upgrade_image_url(article.get("socialimage", "")),
                 }
+                gdelt_added += 1
+        print(f"Discovery GDELT: {gdelt_seen} records received; {gdelt_added} relevant leads accepted.")
     except Exception as exc:
-        print("GDELT discovery warning (RSS fallback remains active):", str(exc)[:240])
+        print("GDELT discovery warning (RSS fallbacks remain active):", str(exc)[:240])
 
-    for feed_url in FEEDS:
+    feed_counts = []
+    all_feeds = [(url, "publisher RSS") for url in FEEDS] + [(url, "Google News RSS") for url in GOOGLE_NEWS_FEEDS]
+    for feed_url, feed_kind in all_feeds:
         feed = read_feed(feed_url)
         if not feed:
+            feed_counts.append((feed_kind, 0, 0, "unavailable"))
             continue
+        entries_seen = len(getattr(feed, "entries", []) or [])
+        accepted = 0
         for entry in feed.entries:
             title = clean(entry.get("title"))
             url = entry.get("link", "")
-            description = clean(entry.get("summary", ""))[:1600]
-            if title and safe_http_url(url) and TERMS.search(title + " " + description):
-                feed_image = extract_feed_image(entry)
-                if url in found:
-                    if not found[url].get("image_url") and feed_image:
-                        found[url]["image_url"] = feed_image
-                else:
-                    found[url] = {
-                        "title": title, "url": url,
-                        "published_at": date_to_iso(entry.get("published", ""), entry.get("published_parsed")),
-                        "source": clean(feed.feed.get("title", feed_url))[:100],
-                        "description": description,
-                        "image_url": feed_image,
-                    }
+            description = clean(entry.get("summary", ""))[:2000]
+            if not title or not safe_http_url(url) or not TERMS.search(title + " " + description):
+                continue
+            feed_image = extract_feed_image(entry)
+            entry_source = entry.get("source", {})
+            publisher = clean(entry_source.get("title", "")) if isinstance(entry_source, dict) else ""
+            publisher = publisher or clean(feed.feed.get("title", feed_url))[:100]
+            if url in found:
+                if not found[url].get("image_url") and feed_image:
+                    found[url]["image_url"] = feed_image
+                # A direct publisher feed name is preferable to the Google News wrapper.
+                if feed_kind == "publisher RSS":
+                    found[url]["source"] = publisher
+            else:
+                found[url] = {
+                    "title": title, "url": url,
+                    "published_at": date_to_iso(entry.get("published", ""), entry.get("published_parsed")),
+                    "source": publisher,
+                    "description": description,
+                    "image_url": feed_image,
+                }
+            accepted += 1
+        feed_counts.append((feed_kind, entries_seen, accepted, "ok"))
+
+    for kind, seen, accepted, status in feed_counts:
+        print(f"Discovery {kind}: {status}; {seen} entries received; {accepted} relevant leads accepted.")
 
     items = list(found.values())
+    print(f"Discovery total before deduplication: {len(items)} candidate URLs.")
     items.sort(key=lambda x: x.get("published_at", ""), reverse=True)
     unique, seen = [], set()
     for item in items:
@@ -596,6 +641,7 @@ def collect_leads():
             seen.add(key)
             unique.append(item)
     unique = unique[:MAX_LEADS]
+    print(f"Discovery complete: {len(unique)} unique Elon Musk-related leads available for editorial review.")
     for index, item in enumerate(unique):
         if index < MAX_ARTICLE_FETCH:
             unique[index] = fetch_article(item)
@@ -603,8 +649,8 @@ def collect_leads():
             unique[index].setdefault("article_excerpt", [])
             unique[index].setdefault("image_url", "")
             unique[index].setdefault("article_description", item.get("description", ""))
+    print(f"Discovery enrichment complete: publisher pages fetched for {min(len(unique), MAX_ARTICLE_FETCH)} of {len(unique)} leads.")
     return unique
-
 
 
 TOPIC_STOPWORDS = {
@@ -807,12 +853,15 @@ def _message_content(message):
 def _nvidia_chat(messages, max_tokens, timeout_seconds=None):
     response = requests.post(
         ENDPOINT,
-        headers={'Authorization': f'Bearer {API_KEY}', 'Content-Type': 'application/json'},
+        headers={'Authorization': f'Bearer {API_KEY}', 'Content-Type': 'application/json', 'Accept': 'application/json'},
         json={
             'model': MODEL,
             'messages': messages,
             'temperature': 0.1,
             'max_tokens': max_tokens,
+            # requests.response.json() requires a normal JSON response.
+            # NVIDIA's API defaults stream=true (SSE), so explicitly disable streaming.
+            'stream': False,
             # NVIDIA Nemotron 3.5 Super VL supports this API parameter.
             # 'high' requests full reasoning for editorial research and synthesis.
             'reasoning_effort': REASONING_EFFORT,
@@ -850,6 +899,7 @@ Return ONLY one valid JSON object in this exact shape:
   "summary":"2-4 sentence front-page summary",
   "category":"Tesla|SpaceX|xAI|Other",
   "confidence":"Corroborated|Developing|Unverified",
+  "importance_score":1,
   "corroboration_note":"what the supplied publishers agree on and what remains uncertain",
   "why_it_matters":"specific significance, without unsupported predictions",
   "sections":[{{"heading":"descriptive heading","paragraphs":["paragraph one","paragraph two"]}}],
@@ -863,10 +913,11 @@ Return ONLY one valid JSON object in this exact shape:
 
 EDITORIAL STANDARD:
 - Target 1,400-1,700 words of article body text across 8-10 substantive sections. This should read like an approximately two-and-a-half-page digital news case study, not a brief card summary.
+- Include an importance_score from 1 to 100. Score public impact, significance, novelty, scale, and strength of confirmation; do not simply rank by recency.
 - Build a clear narrative: what happened; what is newly reported; who is involved; what the original sources say; how the story developed; relevant verified background; points of agreement and disagreement; what remains unknown; why the development matters; and what to watch next.
 - Use only facts in the supplied headline, description, article excerpts, and source metadata. Attribute claims to publishers when excerpts identify them. Do not invent quotes, numbers, timelines, motives, legal conclusions, facts, or outside context.
 - Give each section a distinct purpose and develop it with 2-3 useful paragraphs. Avoid repeating the same point to reach the word target.
-- If source access is thin, explain the evidence gap. Never fabricate length. If the available reporting cannot support at least 1,200 useful words, omit that candidate rather than padding it.
+- If source access is thin, explain the evidence gap. Never fabricate length. If the available reporting cannot support at least 1,200 useful words and 6 substantive sections, omit that candidate rather than padding it.
 - Paraphrase and synthesize. Do not reproduce publisher copy or use long quotations.
 - Merge leads about the same event when multiple supplied candidates support it. Choose one candidate_id from that group and include all exact supporting URLs.
 - Corroborated means at least two distinct publishers support the same central claim. A headline alone is not corroboration.
@@ -953,7 +1004,19 @@ def make_packages(candidates):
             stories = result.get('stories', [])
             if not isinstance(stories, list):
                 raise AIResponseFormatError('AI JSON field "stories" must be an array.')
-            ai_items.extend(item for item in stories if isinstance(item, dict))
+            for item in stories:
+                if not isinstance(item, dict):
+                    continue
+                # Each request contains exactly one candidate. If the model omits or
+                # slightly mistypes its ID, bind the response to that one candidate;
+                # never guess across multiple stories.
+                expected_id = batch[0].get("candidate_id") if len(batch) == 1 else None
+                if expected_id and item.get("candidate_id") != expected_id:
+                    print(f"AI candidate ID missing/mismatched for single-story request; binding to {expected_id}.")
+                    item["candidate_id"] = expected_id
+                ai_items.append(item)
+            if not stories:
+                print(f"AI returned an empty stories array for candidate {position}/{total}.")
         except AIResponseFormatError as exc:
             if len(batch) > 1:
                 midpoint = max(1, len(batch) // 2)
@@ -986,15 +1049,33 @@ def make_packages(candidates):
 
     packages = []
     seen_ids = set()
+    rejection_counts = {"unknown_candidate": 0, "no_sources": 0, "short_article": 0, "missing_title_or_summary": 0}
     for item in ai_items[:max_items]:
         cid = str(item.get('candidate_id', ''))
-        if cid not in candidate_map or cid in seen_ids:
+        if cid not in candidate_map:
+            rejection_counts["unknown_candidate"] += 1
+            print(f"Rejecting AI item with unknown candidate_id: {cid[:80]!r}")
             continue
+        if cid in seen_ids:
+            continue
+        candidate = candidate_map[cid]
         raw_source_urls = item.get('source_urls', [])
         if not isinstance(raw_source_urls, list):
             raw_source_urls = []
-        source_urls = [u for u in raw_source_urls if isinstance(u, str) and u in url_map]
+        source_urls = [u.strip() for u in raw_source_urls if isinstance(u, str) and u.strip() in url_map]
         if not source_urls:
+            # The model may omit the source_urls array even though the source URLs
+            # are supplied in the one-candidate dossier. Reuse only those exact URLs.
+            supplied = [candidate.get("url", "")]
+            supplied.extend(
+                report.get("url", "")
+                for report in (candidate.get("related_reports", []) or [])
+                if isinstance(report, dict)
+            )
+            source_urls = list(dict.fromkeys(url for url in supplied if url in url_map and safe_http_url(url)))
+        if not source_urls:
+            rejection_counts["no_sources"] += 1
+            print(f"Rejecting {item.get('title', '(untitled)')!r}: no supplied source URL could be matched.")
             continue
         sections = []
         raw_sections = item.get('sections', [])
@@ -1014,10 +1095,18 @@ def make_packages(candidates):
                 })
         body_text = ' '.join(p for section in sections for p in section['paragraphs'])
         word_count = len(re.findall(r"\b[\w’'-]+\b", body_text))
-        if len(sections) < 6 or word_count < MIN_ARTICLE_WORDS:
-            print(f'Skipping under-developed package {item.get("title", "(untitled)")!r}: {word_count} words / {len(sections)} sections; minimum is {MIN_ARTICLE_WORDS} words and 6 sections')
+        if len(sections) < MIN_ARTICLE_SECTIONS or word_count < MIN_ARTICLE_WORDS:
+            rejection_counts["short_article"] += 1
+            print(
+                f'Skipping under-developed package {item.get("title", "(untitled)")!r}: '
+                f'{word_count} words / {len(sections)} sections; minimum is '
+                f'{MIN_ARTICLE_WORDS} words and {MIN_ARTICLE_SECTIONS} sections.'
+            )
             continue
-        candidate = candidate_map[cid]
+        if not clean(item.get("title")) or not clean(item.get("summary")):
+            rejection_counts["missing_title_or_summary"] += 1
+            print(f"Rejecting candidate {cid}: missing a headline or front-page summary.")
+            continue
         source_objects, source_publishers = [], set()
         for url in source_urls:
             src = url_map[url]
@@ -1047,6 +1136,11 @@ def make_packages(candidates):
         raw_watch = item.get('what_to_watch', [])
         if not isinstance(raw_watch, list):
             raw_watch = []
+        try:
+            importance_score = int(item.get('importance_score', 50) or 50)
+        except (TypeError, ValueError):
+            importance_score = 50
+        importance_score = max(1, min(100, importance_score))
         package = {
             'id': cid,
             'title': clean(item.get('title'))[:220],
@@ -1054,6 +1148,7 @@ def make_packages(candidates):
             'summary': clean(item.get('summary'))[:1100],
             'category': item.get('category') if item.get('category') in ('Tesla', 'SpaceX', 'xAI', 'Other') else category_for(item.get('title', '')),
             'confidence': confidence,
+            'importance_score': importance_score,
             'corroboration_note': clean(item.get('corroboration_note'))[:900],
             'why_it_matters': clean(item.get('why_it_matters'))[:1400],
             'sections': sections,
@@ -1078,7 +1173,19 @@ def make_packages(candidates):
         seen_ids.add(cid)
         if len(packages) >= max_items:
             break
+    print(
+        "AI package validation: "
+        f"{len(ai_items)} model items; {len(packages)} accepted; "
+        f"rejections={json.dumps(rejection_counts, sort_keys=True)}."
+    )
     return packages
+
+def story_sort_key(story):
+    try:
+        importance = int(story.get("importance_score", 50) or 50)
+    except (TypeError, ValueError):
+        importance = 50
+    return (importance, story.get("published_at") or story.get("updated_at") or "")
 
 def find_existing_match(package, existing_stories):
     package_urls = {package.get("url", "")} | {x.get("url", "") for x in package.get("sources", [])}
@@ -1126,6 +1233,7 @@ def save_packages(packages, existing_stories):
             "summary": package["summary"],
             "category": package["category"],
             "confidence": package["confidence"],
+            "importance_score": package.get("importance_score", 50),
             "corroboration_note": package["corroboration_note"],
             "why_it_matters": package["why_it_matters"],
             "url": package["url"],
@@ -1144,7 +1252,7 @@ def save_packages(packages, existing_stories):
                 merged.pop(old_id, None)
         merged[final_id] = metadata
     stories = list(merged.values())
-    stories.sort(key=lambda x: (x.get("published_at") or x.get("updated_at") or ""), reverse=True)
+    stories.sort(key=story_sort_key, reverse=True)
     return stories
 
 
@@ -1168,10 +1276,15 @@ def main():
         print(f"Preparing {len(backfills)} older archive stories for article-page backfill")
     candidates = prepare_candidates(leads, backfills, existing)
     print(f"Newsroom stage 2/4: preparing up to {MAX_PACKAGES} new long-form case studies sequentially…")
+    print(f"Newsroom candidate count: {len(candidates)} (new/update leads: {len(leads)}, archive backfills: {len(backfills)}).")
+    if not candidates and not existing:
+        raise RuntimeError("No news leads were discovered from GDELT or RSS. No empty edition was written. Review the per-source discovery counts above.")
     packages = make_packages(candidates) if candidates else []
     print(f"Newsroom stage 2/4 complete: {len(packages)} article packages passed quality checks.")
+    if not packages and not existing:
+        raise RuntimeError("AI produced no publishable story packages for the first edition. The existing news index was left untouched. Review AI request and package-validation diagnostics above.")
     stories = save_packages(packages, existing) if packages else list(existing)
-    stories.sort(key=lambda x: (x.get("published_at") or x.get("updated_at") or ""), reverse=True)
+    stories.sort(key=story_sort_key, reverse=True)
     print("Newsroom image stage: upgrading thumbnails, caching publisher photos, and checking missing images…")
     stories = enrich_story_images(stories, MAX_IMAGE_ENRICH_STORIES)
 
@@ -1184,6 +1297,7 @@ def main():
         "stories": stories,
         "new_packages_this_run": len(packages),
         "archive_count": len(stories),
+        "lead_story_id": stories[0].get("id") if stories else None,
         "front_page_minimum": MIN_FRONT_PAGE_STORIES,
         "front_page_maximum": None,
     }
