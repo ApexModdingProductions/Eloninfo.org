@@ -1,0 +1,169 @@
+{
+  "id": "64d3d47a0b84c707",
+  "title": "Musk Addresses Shareholders as Outlets Differ on Cybertruck, SpaceX and Legal Reaction",
+  "dek": "Elon Musk spoke at Tesla's 2026 shareholder meeting, but coverage split between product debates, a SpaceX deal, and reported legal unease.",
+  "summary": "Elon Musk addressed Tesla shareholders at the company's 2026 annual meeting. Different outlets highlighted different remarks: TESLARATI reported Musk weighed the Cybertruck against the Cybercab and shareholder value, while Bloomberg said he avoided discussing a SpaceX deal. Electrek's headline suggested his comments made Tesla's lawyers nervous, though its excerpt offered no details.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 60,
+  "corroboration_note": "All three outlets agree Musk attended and spoke at Tesla's 2026 shareholder meeting. They diverge on what he emphasized: Bloomberg says he avoided SpaceX deal talk, TESLARATI says he debated Cybertruck versus Cybercab, and Electrek implies legal anxiety without specifying the trigger. No outlet provides a full transcript or direct quotes.",
+  "why_it_matters": "The meeting touched on Tesla's vehicle roadmap and potential corporate ties to SpaceX, both of which could affect investor confidence and Tesla's strategic direction.",
+  "sections": [
+    {
+      "heading": "Shareholder Meeting Coverage",
+      "paragraphs": [
+        "Tesla held its 2026 annual shareholder meeting, and Elon Musk addressed attendees. Coverage from three outlets appeared within hours of one another, but each zeroed in on a different part of the session. Bloomberg reported that Musk, identified as Tesla's chair, did not discuss a potential SpaceX deal. TESLARATI said Musk compared the Cybertruck with the Cybercab and raised the tension between shareholder value and a vehicle with a strong following. Electrek framed the event around a podcast episode devoted to Musk's comments, with a headline suggesting his remarks made Tesla's lawyers nervous."
+      ]
+    },
+    {
+      "heading": "Cybertruck Versus Cybercab",
+      "paragraphs": [
+        "TESLARATI's report focused on a product debate. It said Musk openly weighed the Cybertruck against the Cybercab and asked whether maximizing shareholder value is more important than building a vehicle that has attracted what the outlet called a cult-like following. The excerpt did not include Musk's exact words, any audience reaction, or a conclusion about which direction Tesla might take."
+      ]
+    },
+    {
+      "heading": "SpaceX and Legal Reaction",
+      "paragraphs": [
+        "Bloomberg's coverage was narrowly framed around what Musk did not say: he steered clear of a SpaceX deal. Electrek took a different angle, implying legal unease with the headline that Musk made Tesla lawyers nervous. However, Electrek's supplied excerpt only describes a podcast and upcoming video archive; it does not quote the specific comments or explain why lawyers might be concerned."
+      ]
+    },
+    {
+      "heading": "What the Reports Do Not Say",
+      "paragraphs": [
+        "None of the three supplied excerpts includes a full transcript, timestamp, or direct quote from the shareholder meeting. It is unclear whether the Cybertruck/Cybercab discussion, the SpaceX deal avoidance, and the alleged lawyer nervousness all refer to the same moment in the meeting or to separate parts of a longer session. The timing also differs: Bloomberg and TESLARATI published on December 3, 2026, while Electrek published on December 4, 2026."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Musk spoke at Tesla's 2026 shareholder meeting",
+    "TESLARATI reported Musk weighed Cybertruck versus Cybercab and shareholder value against a devoted following",
+    "Bloomberg reported Musk avoided discussing a SpaceX deal",
+    "Electrek's headline said Musk made Tesla lawyers nervous, without supporting detail in the excerpt"
+  ],
+  "what_to_watch": [
+    "Release of an official meeting transcript or video",
+    "Any Tesla statement on Cybertruck or Cybercab plans",
+    "Further reporting on what specifically concerned Tesla's legal team"
+  ],
+  "sources": [
+    {
+      "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
+      "publisher": "Electrek",
+      "domain": "electrek.co",
+      "lean": "Unrated",
+      "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
+      "published_at": "2026-12-04T20:49:17+00:00",
+      "note": "EV news site",
+      "tone": "Critical",
+      "framing_note": "Headline implies Musk's remarks created legal anxiety, though excerpt lacks specifics."
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-chair-steers-clear-of-spacex-deal-at-shareholder-meeting",
+      "publisher": "Bloomberg",
+      "domain": "bloomberg.com",
+      "lean": "Center",
+      "title": "Tesla Chair Steers Clear of SpaceX Deal at Shareholder Meeting",
+      "published_at": "2026-12-03T23:18:31+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline focuses narrowly on Musk avoiding SpaceX deal discussion at the meeting."
+    },
+    {
+      "url": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
+      "publisher": "TESLARATI",
+      "domain": "teslarati.com",
+      "lean": "Unrated",
+      "title": "Elon Musk weighs Tesla Cybertruck vs. Cybercab argument at Shareholder Meeting",
+      "published_at": "2026-12-03T22:46:16+00:00",
+      "note": "Tesla-focused fan/news site",
+      "tone": "Favorable",
+      "framing_note": "Frames Musk's comments as a debate between shareholder value and a beloved, cult-followed vehicle."
+    }
+  ],
+  "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
+  "published_at": "2026-12-04T20:49:17+00:00",
+  "image_url": "assets/news/64d3d47a0b84c707.webp",
+  "image_source_url": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=88&strip=all&w=1600",
+  "image_credit": "Electrek",
+  "word_count": 285,
+  "generated_at": "2026-12-04T21:09:27.301697+00:00",
+  "updated_at": "2026-12-04T21:09:27.301697+00:00",
+  "coverage": {
+    "outlet_count": 3,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 2
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Electrek",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Bloomberg",
+        "lean": "Center"
+      },
+      {
+        "publisher": "TESLARATI",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Mixed",
+    "confidence": "Medium",
+    "framing_note": "Electrek frames the meeting through potential legal trouble; Bloomberg frames it through what Musk avoided regarding SpaceX; TESLARATI frames it through product loyalty and shareholder value. The same event is sliced into three distinct narratives.",
+    "loaded_language": [
+      "makes Tesla lawyers nervous",
+      "cult-like following"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Electrek",
+        "tone": "Critical",
+        "note": "Headline implies Musk's remarks created legal anxiety, though excerpt lacks specifics."
+      },
+      {
+        "publisher": "Bloomberg",
+        "tone": "Neutral",
+        "note": "Headline focuses narrowly on Musk avoiding SpaceX deal discussion at the meeting."
+      },
+      {
+        "publisher": "TESLARATI",
+        "tone": "Favorable",
+        "note": "Frames Musk's comments as a debate between shareholder value and a beloved, cult-followed vehicle."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 78.72,
+  "article_path": "data/articles/64d3d47a0b84c707.json"
+}

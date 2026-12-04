@@ -1,0 +1,156 @@
+{
+  "id": "bf3b52d9f334e354",
+  "title": "FCC Clears SpaceX to Launch Up to 1 Million Satellites for Orbital AI Data Center Plan",
+  "dek": "The FCC has authorized SpaceX to deploy as many as 1 million satellites for Starmind, a planned constellation of orbital data centers designed to run AI workloads in space.",
+  "summary": "SpaceX has received Federal Communications Commission authorization to launch as many as 1 million satellites for its Starmind project, which aims to place AI data centers in orbit. The system would use near-constant sunlight for power and radiators to shed heat, offering an alternative to terrestrial data centers facing energy and community constraints. CNBC, citing Bernstein, reports the venture could help SpaceX shares nearly double.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 75,
+  "corroboration_note": "Both outlets agree that the FCC authorized SpaceX to deploy up to 1 million satellites for Starmind and that the project involves orbital AI data centers. Yahoo Finance supplies technical details about power and cooling, while CNBC emphasizes a Bernstein analyst claim that shares could nearly double. The launch timeline, costs, and whether the share-price projection will materialize remain uncertain.",
+  "why_it_matters": "It marks a regulatory milestone for Musk's plan to move AI computing off-world, potentially easing pressure on Earth's power grids and land use. If realized, it would give SpaceX a new revenue stream in the booming AI infrastructure market.",
+  "sections": [
+    {
+      "heading": "FCC Authorizes Satellite Constellation",
+      "paragraphs": [
+        "The Federal Communications Commission has authorized SpaceX to place as many as 1 million satellites into orbit for its Starmind project, Yahoo Finance reported. The authorization represents a regulatory milestone but clears only one of many hurdles the company faces before testing the orbital data center concept."
+      ]
+    },
+    {
+      "heading": "How Orbital Data Centers Would Work",
+      "paragraphs": [
+        "Starmind is a planned constellation of satellites designed to run artificial intelligence workloads in orbit, effectively serving as data centers in space. Yahoo Finance reports that the system would take advantage of near-constant sunlight for power and use radiators to shed heat into space. Those features address two major constraints for data centers on Earth: energy consumption and heat dissipation."
+      ]
+    },
+    {
+      "heading": "Demand and Market Outlook",
+      "paragraphs": [
+        "The proposal arrives as demand for AI computing power rises and as communities push back against new data centers on Earth. CNBC, citing a Bernstein research note, reported that SpaceX shares could nearly double as the company takes more steps toward sending critical data center infrastructure to space. The financial outlet framed the story around the potential market impact and share-price movement rather than the technical design of the satellites."
+      ]
+    },
+    {
+      "heading": "Unanswered Questions",
+      "paragraphs": [
+        "Neither supplied report specifies a launch timeline, cost estimate, or customer commitments for Starmind. SpaceX still faces additional regulatory and technical steps before the constellation can be deployed and tested, and the reports do not indicate when the first orbital data center might become operational."
+      ]
+    },
+    {
+      "heading": "What the Outlets Emphasized",
+      "paragraphs": [
+        "Yahoo Finance presented Starmind primarily as an engineering and regulatory story, explaining how orbital solar power and radiative cooling could solve terrestrial data center problems. CNBC focused on the investment angle, highlighting an analyst prediction that SpaceX's valuation could rise sharply if the project advances."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "FCC authorized up to 1 million SpaceX satellites for Starmind",
+    "Starmind would run AI workloads on satellites in orbit",
+    "System would use sunlight for power and radiators for cooling",
+    "CNBC/Bernstein: SpaceX shares could nearly double"
+  ],
+  "what_to_watch": [
+    "Whether SpaceX secures further regulatory approvals for Starmind",
+    "Timeline for launching and testing the first orbital data center satellites",
+    "Market reaction to SpaceX shares and any follow-up analyst coverage"
+  ],
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
+      "publisher": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "lean": "Center",
+      "title": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
+      "published_at": "2026-12-04T15:23:08+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazE0MDdNajdPY3Z1N1RMaENvYXp5UUNRbjNNZ3pKVmxPczdpalZDalo5SlQwMUhQdUZKbE8xXzA1cTVrVmN2QjBSNGEtV1dOSjJEOWp5ZFA0Wlc4QzNxS3drWk5WRDBmNDVsSWVJNVQ3M2xEWjF4ZmNvOUFQLWVYT1hKVmhPQTM2c2NMVmNGQ0RLNThja3dINjlvRTFtaHlicU5UNXUzRVBrQkxid2hTQWJRLWhiWUh6REpWTkxGZGgya3lTZUd2LQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Explains Starmind as a technical and regulatory story focused on FCC authorization and orbital power/cooling concepts."
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+      "publisher": "CNBC",
+      "domain": "cnbc.com",
+      "lean": "Center",
+      "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
+      "published_at": "2026-12-04T14:10:54+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMl9VQUZ0Yno1cVRBU1NaN2trbV8xQWZnWmJRRHFjazJ1MkFRTW1yTWg0enljaXY0Y1VvUnNVWXAtOThzaFJTeFJfYUFaZjZCV1NiUTZ4U0xiVVZ2Yl83aVo3TVVSdkg4NmprdktkNG5VZFczSUtjZFJjSHRJcWZRUmh3aUJpNzlBNFAyaTBEX1dJdlBDV000Y0hTOHRvT2dDTGY0dQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames the story around a Bernstein analyst prediction that SpaceX shares could nearly double, emphasizing market impact."
+    }
+  ],
+  "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
+  "published_at": "2026-12-04T15:23:08+00:00",
+  "image_url": "assets/news/bf3b52d9f334e354.webp",
+  "image_source_url": "https://s.yimg.com/lo/mysterio/api/fc0d26c551ef43e1fe3816e7763333a152bef220cedf49991c7d4c8a19aa1162/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F73c841d2-eb6f-4f8e-a94e-2470dad9c444_ae901cba55e74a06e2a905c57f4039a0fdc75f4edb4e0be62c52cf0b97b85651.jpg",
+  "image_credit": "Yahoo Finance",
+  "word_count": 267,
+  "generated_at": "2026-12-04T21:09:27.302149+00:00",
+  "updated_at": "2026-12-04T21:09:27.302149+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 2,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 2,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Yahoo Finance",
+        "lean": "Center"
+      },
+      {
+        "publisher": "CNBC",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Yahoo Finance frames Starmind as an explanatory technology and regulatory story, while CNBC frames it through a financial lens centered on a Bernstein analyst prediction that shares could nearly double. The coverage is largely wire-style and factual, though CNBC's headline carries a more optimistic, investor-oriented emphasis.",
+    "loaded_language": [
+      "cheapest place to run AI could be in space",
+      "shares to nearly double",
+      "critical data center infrastructure"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Yahoo Finance",
+        "tone": "Neutral",
+        "note": "Explains Starmind as a technical and regulatory story focused on FCC authorization and orbital power/cooling concepts."
+      },
+      {
+        "publisher": "CNBC",
+        "tone": "Neutral",
+        "note": "Frames the story around a Bernstein analyst prediction that SpaceX shares could nearly double, emphasizing market impact."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 77.22,
+  "article_path": "data/articles/bf3b52d9f334e354.json"
+}

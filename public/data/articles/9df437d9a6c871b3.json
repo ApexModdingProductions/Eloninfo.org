@@ -1,0 +1,142 @@
+{
+  "id": "9df437d9a6c871b3",
+  "title": "SpaceX Launches Earth-Observing Satellites and Mystery Spacecraft From Florida",
+  "dek": "Space.com reports four radar satellites and one unidentified spacecraft flew on the 126th Falcon 9 flight of the year; Fox News carried live coverage.",
+  "summary": "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft into orbit from Florida aboard a Falcon 9 rocket, according to Space.com. The flight marked the 126th Falcon 9 mission of the year. Fox News separately offered live video coverage of the Earth observation satellite launch from Florida.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 58,
+  "corroboration_note": "Both outlets agree that SpaceX launched a Falcon 9 from Florida carrying Earth-observing satellites. What is uncertain or disputed includes the identity and purpose of the mystery spacecraft, the exact launch time and orbit, and whether the two reports explicitly describe the identical mission.",
+  "why_it_matters": "The 126th Falcon 9 flight underscores SpaceX's high launch cadence, while the undisclosed spacecraft adds uncertainty about the mission's full purpose.",
+  "sections": [
+    {
+      "heading": "Launch Details",
+      "paragraphs": [
+        "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft into orbit from Florida, according to Space.com. The mission used a Falcon 9 rocket and represented the 126th flight of the year for that launch vehicle. Fox News published a separate live-watch headline describing the event as a SpaceX launch of Earth observation satellites from Florida."
+      ]
+    },
+    {
+      "heading": "How the Outlets Presented It",
+      "paragraphs": [
+        "Space.com's headline singled out the unidentified spacecraft as a distinct element of the payload. Fox News framed the story as a live, watchable breaking-news event focused on the Earth observation satellites. The article excerpts supplied for both outlets consist mainly of newsletter prompts, generic site text, or brief snippets, with no detailed mission narrative."
+      ]
+    },
+    {
+      "heading": "What Is Confirmed and What Is Not",
+      "paragraphs": [
+        "The outlets agree that SpaceX flew a Falcon 9 from Florida carrying Earth-observing satellites. They do not report the launch time, target orbit, customer, or the identity and purpose of the mystery spacecraft. The supplied text does not explicitly confirm that the Fox News and Space.com stories describe the same launch, though the date and subject matter overlap."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft from Florida (Space.com)",
+    "The flight was the 126th Falcon 9 mission of the year (Space.com)",
+    "Fox News offered live video coverage of the Earth observation satellite launch from Florida"
+  ],
+  "what_to_watch": [
+    "Identity and purpose of the mystery spacecraft",
+    "Confirmation of launch time, target orbit, and mission customer",
+    "Whether additional outlets verify that both reports cover the same mission"
+  ],
+  "sources": [
+    {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "publisher": "Space.com",
+      "domain": "space.com",
+      "lean": "Center",
+      "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
+      "published_at": "2026-12-04T13:41:46+00:00",
+      "tone": "Neutral",
+      "framing_note": "Reports four radar satellites plus an unidentified spacecraft and cites the 126th Falcon 9 flight of the year."
+    },
+    {
+      "url": "https://www.foxnews.com/video/6409264363112",
+      "publisher": "Fox News",
+      "domain": "foxnews.com",
+      "lean": "Right",
+      "title": "WATCH LIVE: SpaceX launches Earth observation satellites from Florida",
+      "published_at": "2026-12-04T12:12:13+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITDhxeVNoM2FrOTBwQjhWRmkxYm9ia3dZMV9ycXEzbHhHNENFU2F0a0lzVHZlclo2NGpPUHJzd3lWOGx0QzJOcDh4WWN1aUttNDNHTWdR?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Presents the Florida satellite launch as a live, watchable breaking-news video event."
+    }
+  ],
+  "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+  "published_at": "2026-12-04T13:41:46+00:00",
+  "image_url": "assets/news/9df437d9a6c871b3.webp",
+  "image_source_url": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
+  "image_credit": "Space.com",
+  "word_count": 171,
+  "generated_at": "2026-12-04T21:09:27.301840+00:00",
+  "updated_at": "2026-12-04T21:09:27.301840+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 1,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 50,
+      "Lean Right": 0,
+      "Right": 50
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 1,
+      "Right-leaning": 1
+    },
+    "covered_most_by": "Evenly split",
+    "outlet_lean": "Lean Right",
+    "outlet_lean_score": 1.0,
+    "top_outlets": [
+      {
+        "publisher": "Space.com",
+        "lean": "Center"
+      },
+      {
+        "publisher": "Fox News",
+        "lean": "Right"
+      }
+    ],
+    "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Right",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The headlines are near-identical wire-style announcements of the same launch event. Space.com adds detail about a mystery spacecraft and annual flight count, while Fox News emphasizes live video coverage; neither outlet applies political or ideological framing.",
+    "loaded_language": [
+      "mystery spacecraft",
+      "WATCH LIVE",
+      "workhorse Falcon 9"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Space.com",
+        "tone": "Neutral",
+        "note": "Reports four radar satellites plus an unidentified spacecraft and cites the 126th Falcon 9 flight of the year."
+      },
+      {
+        "publisher": "Fox News",
+        "tone": "Neutral",
+        "note": "Presents the Florida satellite launch as a live, watchable breaking-news video event."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 68.34,
+  "article_path": "data/articles/9df437d9a6c871b3.json"
+}

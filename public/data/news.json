@@ -1,13 +1,793 @@
 {
-  "generated_at": "2026-12-03T23:42:34.924699+00:00",
+  "generated_at": "2026-12-04T21:06:49.466394+00:00",
   "timezone": "America/New_York",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "fallback_model": "nvidia/nemotron-3-super-120b-a12b",
   "reasoning_effort": "high",
-  "stories": [],
-  "new_packages_this_run": 0,
-  "archive_count": 0,
+  "ai_status": "ok",
+  "ai_stories_this_run": 7,
+  "stories": [
+    {
+      "id": "0c2a70b2afa502ad",
+      "title": "Tesla Launches Assisted Driving in China With Partial Approval",
+      "dek": "Tesla has begun offering its FSD-based assisted-driving software in China under partial regulatory approval, priced at $9,600 for eligible AI4-equipped vehicles.",
+      "summary": "Tesla has started rolling out its assisted-driving software in China after receiving partial regulatory approval. The feature, branded Tesla Assisted Driving, requires drivers to keep their hands on the wheel and costs 64,000 yuan ($9,600) as a one-time purchase. Only 10 vehicle configurations with Tesla's AI4 computer are eligible, and the company has removed its cheaper Enhanced Autopilot option from its Chinese website.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 75,
+      "rank_score": 84.99,
+      "corroboration_note": "All outlets agree that Tesla received partial approval and launched a hands-on assisted-driving product in China. They also concur on the AI4 hardware requirement and the May name change to Tesla Assisted Driving. Specific details such as the exact price, the number of eligible configurations, and which features are missing come mainly from Electrek and Bloomberg and are not repeated across every report.",
+      "why_it_matters": "The rollout marks Tesla's first major deployment of its advanced driver-assistance system in China, one of its most important markets. The limited, hands-on nature of the approval indicates that fully autonomous operation remains distant.",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+      "published_at": "2026-12-04T15:04:42+00:00",
+      "image_url": "assets/news/0c2a70b2afa502ad.webp",
+      "image_source_url": "https://electrek.co/wp-content/uploads/sites/3/2025/02/Tesla-FSd-China.png?w=1600",
+      "image_credit": "Electrek",
+      "article_path": "data/articles/0c2a70b2afa502ad.json",
+      "word_count": 277,
+      "updated_at": "2026-12-04T21:09:27.301255+00:00",
+      "coverage": {
+        "outlet_count": 4,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 2
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "TESLARATI",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Reuters",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Electrek",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Bloomberg",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "Reuters frames the rollout as a regulatory breakthrough, emphasizing the regulatory win, while Electrek puts partial in quotation marks and stresses the cost, hands-on requirement, and older software version. TESLARATI and Bloomberg present the approval more matter-of-factly without strong positive or negative language.",
+        "loaded_language": [
+          "regulatory breakthrough",
+          "‘partial’ China approval",
+          "still hands-on",
+          "older FSD v14"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "TESLARATI",
+            "tone": "Neutral",
+            "note": "Reports the partial approval and hands-on requirement without strong positive or negative language."
+          },
+          {
+            "publisher": "Reuters",
+            "tone": "Favorable",
+            "note": "Calls the China rollout a regulatory breakthrough, emphasizing regulatory progress."
+          },
+          {
+            "publisher": "Electrek",
+            "tone": "Critical",
+            "note": "Highlights the cost, hands-on rule, and older software version while placing partial in quotation marks."
+          },
+          {
+            "publisher": "Bloomberg",
+            "tone": "Neutral",
+            "note": "Delivers a straightforward headline about the partial approval without editorial emphasis."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
+          "publisher": "TESLARATI",
+          "lean": "Unrated",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/",
+          "publisher": "Reuters",
+          "lean": "Center",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5"
+        },
+        {
+          "url": "https://electrek.co/2026/12/04/tesla-china-partial-approval-assisted-driving-vs-fsd/",
+          "publisher": "Electrek",
+          "lean": "Unrated",
+          "tone": "Critical"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/tesla-gets-partial-china-nod-for-advanced-driver-assistance",
+          "publisher": "Bloomberg",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVmlYcDM3aUloeHdzTzFLS1llUXJDU0xFSm93dnpqS2tROGduVjZWYjFlY29McUx3ZHVKVlVtb2otSUh6VGMtWU5XM0ljUkI2NlB3eWRydXFZc0t4ME5sb2lDQ1hkUW93VWluVTc2U1NVX3JPLXRIQmt2dE9Ob1BEMjZwVzRKNjlleFJqV29VTThkVHhrSTlmQ1F0eUNmYVA3ek1jNjhBa2V5d2dxUUgw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "64d3d47a0b84c707",
+      "title": "Musk Addresses Shareholders as Outlets Differ on Cybertruck, SpaceX and Legal Reaction",
+      "dek": "Elon Musk spoke at Tesla's 2026 shareholder meeting, but coverage split between product debates, a SpaceX deal, and reported legal unease.",
+      "summary": "Elon Musk addressed Tesla shareholders at the company's 2026 annual meeting. Different outlets highlighted different remarks: TESLARATI reported Musk weighed the Cybertruck against the Cybercab and shareholder value, while Bloomberg said he avoided discussing a SpaceX deal. Electrek's headline suggested his comments made Tesla's lawyers nervous, though its excerpt offered no details.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 60,
+      "rank_score": 78.72,
+      "corroboration_note": "All three outlets agree Musk attended and spoke at Tesla's 2026 shareholder meeting. They diverge on what he emphasized: Bloomberg says he avoided SpaceX deal talk, TESLARATI says he debated Cybertruck versus Cybercab, and Electrek implies legal anxiety without specifying the trigger. No outlet provides a full transcript or direct quotes.",
+      "why_it_matters": "The meeting touched on Tesla's vehicle roadmap and potential corporate ties to SpaceX, both of which could affect investor confidence and Tesla's strategic direction.",
+      "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
+      "published_at": "2026-12-04T20:49:17+00:00",
+      "image_url": "assets/news/64d3d47a0b84c707.webp",
+      "image_source_url": "https://electrek.co/wp-content/uploads/sites/3/2017/12/business_card-1.jpg?quality=88&strip=all&w=1600",
+      "image_credit": "Electrek",
+      "article_path": "data/articles/64d3d47a0b84c707.json",
+      "word_count": 285,
+      "updated_at": "2026-12-04T21:09:27.301697+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 2
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Electrek",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Bloomberg",
+            "lean": "Center"
+          },
+          {
+            "publisher": "TESLARATI",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "Electrek frames the meeting through potential legal trouble; Bloomberg frames it through what Musk avoided regarding SpaceX; TESLARATI frames it through product loyalty and shareholder value. The same event is sliced into three distinct narratives.",
+        "loaded_language": [
+          "makes Tesla lawyers nervous",
+          "cult-like following"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Electrek",
+            "tone": "Critical",
+            "note": "Headline implies Musk's remarks created legal anxiety, though excerpt lacks specifics."
+          },
+          {
+            "publisher": "Bloomberg",
+            "tone": "Neutral",
+            "note": "Headline focuses narrowly on Musk avoiding SpaceX deal discussion at the meeting."
+          },
+          {
+            "publisher": "TESLARATI",
+            "tone": "Favorable",
+            "note": "Frames Musk's comments as a debate between shareholder value and a beloved, cult-followed vehicle."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
+          "publisher": "Electrek",
+          "lean": "Unrated",
+          "tone": "Critical"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-chair-steers-clear-of-spacex-deal-at-shareholder-meeting",
+          "publisher": "Bloomberg",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdk5BSFR5NlJoUHd5VnJERXNfeXdORUE4MVRiSVdiSmdvNkNuZDFkRklra2pRYzRqemx2ekpZVUpkYlo2WmY1cVhHSW4yMXprb0ExdmhJXzc5enhLVWhOeVNMVkhZakpiZDFzazFYeEJXUEJxSUJ5X1FRdEY1S0RHMmduaFF1YU1JenFkQjFGUjlWLVFmOFF3aHBCdDJHTUNEenllOWY4akRTNmdmREtydG5ldw?oc=5"
+        },
+        {
+          "url": "https://www.teslarati.com/elon-musk-weighs-tesla-cybertruck-vs-cybercab-argument-shareholder-meeting/",
+          "publisher": "TESLARATI",
+          "lean": "Unrated",
+          "tone": "Favorable"
+        }
+      ]
+    },
+    {
+      "id": "bf3b52d9f334e354",
+      "title": "FCC Clears SpaceX to Launch Up to 1 Million Satellites for Orbital AI Data Center Plan",
+      "dek": "The FCC has authorized SpaceX to deploy as many as 1 million satellites for Starmind, a planned constellation of orbital data centers designed to run AI workloads in space.",
+      "summary": "SpaceX has received Federal Communications Commission authorization to launch as many as 1 million satellites for its Starmind project, which aims to place AI data centers in orbit. The system would use near-constant sunlight for power and radiators to shed heat, offering an alternative to terrestrial data centers facing energy and community constraints. CNBC, citing Bernstein, reports the venture could help SpaceX shares nearly double.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 75,
+      "rank_score": 77.22,
+      "corroboration_note": "Both outlets agree that the FCC authorized SpaceX to deploy up to 1 million satellites for Starmind and that the project involves orbital AI data centers. Yahoo Finance supplies technical details about power and cooling, while CNBC emphasizes a Bernstein analyst claim that shares could nearly double. The launch timeline, costs, and whether the share-price projection will materialize remain uncertain.",
+      "why_it_matters": "It marks a regulatory milestone for Musk's plan to move AI computing off-world, potentially easing pressure on Earth's power grids and land use. If realized, it would give SpaceX a new revenue stream in the booming AI infrastructure market.",
+      "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
+      "published_at": "2026-12-04T15:23:08+00:00",
+      "image_url": "assets/news/bf3b52d9f334e354.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/fc0d26c551ef43e1fe3816e7763333a152bef220cedf49991c7d4c8a19aa1162/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F73c841d2-eb6f-4f8e-a94e-2470dad9c444_ae901cba55e74a06e2a905c57f4039a0fdc75f4edb4e0be62c52cf0b97b85651.jpg",
+      "image_credit": "Yahoo Finance",
+      "article_path": "data/articles/bf3b52d9f334e354.json",
+      "word_count": 267,
+      "updated_at": "2026-12-04T21:09:27.302149+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          },
+          {
+            "publisher": "CNBC",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "Yahoo Finance frames Starmind as an explanatory technology and regulatory story, while CNBC frames it through a financial lens centered on a Bernstein analyst prediction that shares could nearly double. The coverage is largely wire-style and factual, though CNBC's headline carries a more optimistic, investor-oriented emphasis.",
+        "loaded_language": [
+          "cheapest place to run AI could be in space",
+          "shares to nearly double",
+          "critical data center infrastructure"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Explains Starmind as a technical and regulatory story focused on FCC authorization and orbital power/cooling concepts."
+          },
+          {
+            "publisher": "CNBC",
+            "tone": "Neutral",
+            "note": "Frames the story around a Bernstein analyst prediction that SpaceX shares could nearly double, emphasizing market impact."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazE0MDdNajdPY3Z1N1RMaENvYXp5UUNRbjNNZ3pKVmxPczdpalZDalo5SlQwMUhQdUZKbE8xXzA1cTVrVmN2QjBSNGEtV1dOSjJEOWp5ZFA0Wlc4QzNxS3drWk5WRDBmNDVsSWVJNVQ3M2xEWjF4ZmNvOUFQLWVYT1hKVmhPQTM2c2NMVmNGQ0RLNThja3dINjlvRTFtaHlicU5UNXUzRVBrQkxid2hTQWJRLWhiWUh6REpWTkxGZGgya3lTZUd2LQ?oc=5"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/spacex-shares-to-double-on-space-data-center-plans-says-bernstein.html",
+          "publisher": "CNBC",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMl9VQUZ0Yno1cVRBU1NaN2trbV8xQWZnWmJRRHFjazJ1MkFRTW1yTWg0enljaXY0Y1VvUnNVWXAtOThzaFJTeFJfYUFaZjZCV1NiUTZ4U0xiVVZ2Yl83aVo3TVVSdkg4NmprdktkNG5VZFczSUtjZFJjSHRJcWZRUmh3aUJpNzlBNFAyaTBEX1dJdlBDV000Y0hTOHRvT2dDTGY0dQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "09116fb537cb5143",
+      "title": "Musk Confirms Cybertruck v2 as Outlets Offer Contrasting Frames",
+      "dek": "Elon Musk has confirmed a second-generation Cybertruck, but the two available reports frame the vehicle's future very differently.",
+      "summary": "Elon Musk confirmed that Tesla will produce a Cybertruck v2, according to Teslarati, which said the concept will surprise readers. The New York Times published a piece headlined \"What Was the Cybertruck?\" without supplying article text in the report. The coverage differs sharply on whether the electric pickup is an ongoing program or a finished chapter.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 60,
+      "rank_score": 73.53,
+      "corroboration_note": "The outlets agree only that the Cybertruck is the subject of December 4, 2026 coverage. Teslarati reports a confirmed v2; the Times supplies no text, so its position is unknowable beyond the headline. The nature of the v2 surprise is undisclosed.",
+      "why_it_matters": "A confirmed v2 suggests Tesla is continuing the Cybertruck program, but the lack of details and the contrasting headlines leave the vehicle's actual status uncertain.",
+      "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+      "published_at": "2026-12-04T19:21:40+00:00",
+      "image_url": "assets/news/09116fb537cb5143.webp",
+      "image_source_url": "https://www.teslarati.com/wp-content/uploads/2025/04/tesla-cybertruck-cybercab-logo-scaled.jpeg",
+      "image_credit": "TESLARATI",
+      "article_path": "data/articles/09116fb537cb5143.json",
+      "word_count": 284,
+      "updated_at": "2026-12-04T21:09:27.302013+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 100,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 0,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Left-leaning",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -1.0,
+        "top_outlets": [
+          {
+            "publisher": "TESLARATI",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "The New York Times",
+            "lean": "Lean Left"
+          }
+        ],
+        "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "Teslarati frames the news as a promotional, forward-looking confirmation with a surprise element. The New York Times headline treats the Cybertruck in the past tense, suggesting divergent editorial emphasis rather than a shared political slant.",
+        "loaded_language": [
+          "confirms Tesla Cybertruck v2",
+          "isn’t what you think",
+          "surprise you",
+          "What Was the Cybertruck?"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "TESLARATI",
+            "tone": "Favorable",
+            "note": "Headline presents Musk's confirmation as exciting and unexpected, using promotional language."
+          },
+          {
+            "publisher": "The New York Times",
+            "tone": "Critical",
+            "note": "Headline phrases the Cybertruck in past tense, implying the vehicle may be over or failed."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+          "publisher": "TESLARATI",
+          "lean": "Unrated",
+          "tone": "Favorable"
+        },
+        {
+          "url": "https://www.nytimes.com/international/section/magazine?page=6",
+          "publisher": "The New York Times",
+          "lean": "Lean Left",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ucTJoYTZJa1ZjY0hfVTdsVEJjaU1fMVgyc3U2VEItQ191OThyQW85WUVWcGtRX1B3M05LTFd0SWtDVjBWUml4MUJVdjZUamMtcTNYR0NITDJma3hJRHl1emJGenN6b2tqWTZGVkFB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9df437d9a6c871b3",
+      "title": "SpaceX Launches Earth-Observing Satellites and Mystery Spacecraft From Florida",
+      "dek": "Space.com reports four radar satellites and one unidentified spacecraft flew on the 126th Falcon 9 flight of the year; Fox News carried live coverage.",
+      "summary": "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft into orbit from Florida aboard a Falcon 9 rocket, according to Space.com. The flight marked the 126th Falcon 9 mission of the year. Fox News separately offered live video coverage of the Earth observation satellite launch from Florida.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 58,
+      "rank_score": 68.34,
+      "corroboration_note": "Both outlets agree that SpaceX launched a Falcon 9 from Florida carrying Earth-observing satellites. What is uncertain or disputed includes the identity and purpose of the mystery spacecraft, the exact launch time and orbit, and whether the two reports explicitly describe the identical mission.",
+      "why_it_matters": "The 126th Falcon 9 flight underscores SpaceX's high launch cadence, while the undisclosed spacecraft adds uncertainty about the mission's full purpose.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+      "published_at": "2026-12-04T13:41:46+00:00",
+      "image_url": "assets/news/9df437d9a6c871b3.webp",
+      "image_source_url": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
+      "image_credit": "Space.com",
+      "article_path": "data/articles/9df437d9a6c871b3.json",
+      "word_count": 171,
+      "updated_at": "2026-12-04T21:09:27.301840+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 1,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 50,
+          "Lean Right": 0,
+          "Right": 50
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Right",
+        "outlet_lean_score": 1.0,
+        "top_outlets": [
+          {
+            "publisher": "Space.com",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Fox News",
+            "lean": "Right"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Right",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "The headlines are near-identical wire-style announcements of the same launch event. Space.com adds detail about a mystery spacecraft and annual flight count, while Fox News emphasizes live video coverage; neither outlet applies political or ideological framing.",
+        "loaded_language": [
+          "mystery spacecraft",
+          "WATCH LIVE",
+          "workhorse Falcon 9"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Space.com",
+            "tone": "Neutral",
+            "note": "Reports four radar satellites plus an unidentified spacecraft and cites the 126th Falcon 9 flight of the year."
+          },
+          {
+            "publisher": "Fox News",
+            "tone": "Neutral",
+            "note": "Presents the Florida satellite launch as a live, watchable breaking-news video event."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "publisher": "Space.com",
+          "lean": "Center",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409264363112",
+          "publisher": "Fox News",
+          "lean": "Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITDhxeVNoM2FrOTBwQjhWRmkxYm9ia3dZMV9ycXEzbHhHNENFU2F0a0lzVHZlclo2NGpPUHJzd3lWOGx0QzJOcDh4WWN1aUttNDNHTWdR?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "8b9f76efdca7a74e",
+      "title": "Tesla Shareholders Met Musk but Heard Nothing on SpaceX Merger",
+      "dek": "Elon Musk did not address a potential SpaceX merger at Thursday's Tesla shareholder meeting, leaving investors focused instead on robotaxis and long-term visions.",
+      "summary": "Tesla shareholders gathered at the Gigafactory in Austin on Thursday seeking clarity on a possible merger with SpaceX, but Elon Musk did not address the deal. Board chair Robyn Denholm said a special committee is focused on shareholder interests, while investors asked about robotaxis and post-scarcity scenarios instead.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 70,
+      "rank_score": 65.29,
+      "corroboration_note": "Both outlets agree Musk did not discuss the SpaceX merger and that shareholders were disappointed. They disagree on characterization: The Verge frames the session as fawning and cites a $3.7 trillion valuation and gag order, while Yahoo Finance reports the silence factually. The merger's existence, value, and terms remain unconfirmed.",
+      "why_it_matters": "The silence leaves a potentially transformative corporate combination unresolved, while the shareholder focus on robotaxis shows where investor attention is actually concentrated.",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "published_at": "2026-12-04T00:06:00+00:00",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195793/ANDREW_HAWKINS.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+      "image_source_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/author_profile_images/195793/ANDREW_HAWKINS.0.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+      "image_credit": "The Verge",
+      "article_path": "data/articles/8b9f76efdca7a74e.json",
+      "word_count": 246,
+      "updated_at": "2026-12-04T21:09:27.302271+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 50,
+          "Center": 50,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -0.5,
+        "top_outlets": [
+          {
+            "publisher": "The Verge",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Lean Left",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "The Verge uses characterizations like \"fawning\" and \"lavish praise\" to frame the session as uncritical hero worship, while Yahoo Finance reports Musk's silence as a straightforward disappointment. The outlets agree on the core fact but differ sharply in interpretive tone.",
+        "loaded_language": [
+          "lavish praise",
+          "fawning over",
+          "leaves shareholders in the dark",
+          "came away very disappointed"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "The Verge",
+            "tone": "Critical",
+            "note": "Uses 'fawning' and 'lavish praise' to portray shareholders as uncritically indulging Musk's vision."
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Reports Musk's silence on the merger and shareholder disappointment without characterizing motives."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+          "publisher": "The Verge",
+          "lean": "Lean Left",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXBZdnZhWHJHNDItTUtMTVFINnhwMFlIREZCaXBLbnAzVFY5YzN4RUgyTy13Y3JpUE1JMGpSdmJBckVBeW1IbVFXa0cxZkY0RlBTRE4xNzdtUnJ5S1JJVlZaV2poTUM4cy1MRXdyNEc1d3NJcTFOYVM4QTBGRGNGNWJzYUVkMmNKSElIcktXa0dYeG0wRTRWNUZ6Zw?oc=5"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-04T21:09:33.681022+00:00"
+    },
+    {
+      "id": "f5a120b334611a03",
+      "title": "Musk Calls Nvidia CEO's Senate Hearing 'Fake,' Says His Own Would Be Entertaining",
+      "dek": "Elon Musk dismissed Jensen Huang's recent congressional hearing as political theater on X, while saying he would make his own testimony entertaining.",
+      "summary": "Elon Musk called Nvidia CEO Jensen Huang's recent Senate hearing 'fake,' accusing lawmakers of seeking soundbites. Writing on X, Musk said he would make his own testimony 'highly entertaining' if called. The comment came as reports noted Huang was frequently interrupted during the hearing.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 42,
+      "rank_score": 63.7,
+      "corroboration_note": "All three outlets agree Musk called the hearing 'fake' and quoted his X post. Business Insider and Forbes confirm Huang was interrupted during the hearing. It is uncertain which senators participated, what the hearing covered, or who the 'handful of tech figures' defending Huang are.",
+      "why_it_matters": "The exchange highlights Musk's willingness to publicly defend fellow tech leaders and criticize congressional oversight. It also signals his openness to turning a potential congressional appearance into a media spectacle.",
+      "url": "https://www.businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12",
+      "published_at": "2026-12-04T11:38:00+00:00",
+      "image_url": "assets/news/f5a120b334611a03.webp",
+      "image_source_url": "https://i.insider.com/6af51d89b2c29afb4e56a085?width=2000&format=jpeg&auto=webp",
+      "image_credit": "Business Insider",
+      "article_path": "data/articles/f5a120b334611a03.json",
+      "word_count": 253,
+      "updated_at": "2026-12-04T21:09:27.301507+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 3,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 33,
+          "Center": 67,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": -0.33,
+        "top_outlets": [
+          {
+            "publisher": "Business Insider",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "Forbes",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Benzinga",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 3 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "The headlines are near-identical factual wire copy centered on Musk's 'fake' characterization. Business Insider adds context about interruptions and Musk's reply to Benji Taylor, Forbes mentions unnamed tech figures defending Huang, and Benzinga includes Nvidia's ticker, with no heavy editorializing.",
+        "loaded_language": [
+          "fake",
+          "fake 'hearings'",
+          "Just politicians looking for soundbites",
+          "highly entertaining"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Business Insider",
+            "tone": "Neutral",
+            "note": "Reports Musk's X post verbatim and notes senators interrupted Huang mid-answer."
+          },
+          {
+            "publisher": "Forbes",
+            "tone": "Neutral",
+            "note": "Frames Musk's comment alongside unnamed tech figures defending Nvidia's CEO."
+          },
+          {
+            "publisher": "Benzinga",
+            "tone": "Neutral",
+            "note": "Pairs Musk's 'fake' claim with Nvidia's stock ticker in a markets-focused headline."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12",
+          "publisher": "Business Insider",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGJDSGxUd3FydjVPOUhVWHRGbDQ3b0hKYnVnYWQ2X2tzS0NnNTN5ckl6TjJvN2JUSUpQTEpJaXk5R19rOHVXeG9uRDg5SWhxME9uTHgxc183MHpmRk5zcTUxM0djaXhRWXI3SkowUHVwMnhGWjdOaW1OQVpBNl95NVB5bXhWbXUza3pLRkpDeFh4dHM?oc=5"
+        },
+        {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/musk-mocks-senate-grilling-of-jensen-huang-as-nvidia-ceo-draws-some-support-from-tech-leaders/",
+          "publisher": "Forbes",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYmhON2JkcHZtWlJEYUdPRlNjMGpXcURiZnk2eGltNVpBZ1hCZVdxckJJT0ZwdWN6TkIyZzhWQWx0VFpqVHlMaE00Wm8tX0FhRjBZaVQyWUxyTEZkSEkyVllnWlpWVUNwNGZLZUUyd3VQcmdlRlQzVk1jVzJSVmdCcTF0aFNRZ3JtZ20zVS1KUDN1b1ZmQm9Wdk1XVVowQlliWWNBMUdmTFVBdnRtZmNQSFdIOHRUMmFyZk1mZUtSSHRFVk55bmtaUDhDOVRsTnItNDV6TWp0MzdnQllzbWNUcA?oc=5"
+        },
+        {
+          "url": "https://www.benzinga.com/news/politics/26/12/63861634/elon-musk-jensen-huang-senate-hearings-fake-promises-highly-entertaining-testimony",
+          "publisher": "Benzinga",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUTdMQ21zQl9RQWYzYzFzYl9xVi0zNFlxamRkVlMxQkhsRVdvZEw2VUxRR3EtZzBJczF4eHJiZGpiS1E2aFdJVjZDdmtGZGJySldSZm00SWQ3U3ZDM01VVGl2Z1NpVTVsNXNFZGVBc0JpcG00TmlSanNjWkgwS2FxcGsyWDJFcktwYzhRWi1mbFgzeE5JUGgxc1d2YzM1WmFidzc1WkVaUm5JVTFMTzhoRTB0djN2a1I0YnN3NlRIYjFPaU5xS2Y1TUlBSG9oazdZVVE?oc=5"
+        }
+      ]
+    }
+  ],
+  "new_packages_this_run": 7,
+  "archive_count": 7,
+  "lead_story_id": "0c2a70b2afa502ad",
+  "edition_slots": [],
   "front_page_minimum": 7,
-  "front_page_maximum": null,
-  "ai_status": "pending",
-  "edition_slots": []
+  "front_page_maximum": null
 }
