@@ -1,0 +1,260 @@
+/* The Musk Signal — newsroom cards, article pages, and image treatment */
+
+.brand-mark {
+  font-size: 14px !important;
+  line-height: 1;
+  color: #c5c9c5;
+  display: inline-block;
+  transform: translateY(-1px);
+}
+
+.ticker-symbol {
+  font-size: 13px !important;
+  line-height: 1;
+}
+
+.mini-asterisk {
+  font-size: 12px;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: 0;
+  margin-right: 5px;
+  color: #cbd0cc;
+}
+
+/* Remove any decorative after on lead */
+.lead-card:after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ——— Article page ——— */
+.article-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 46px 7vw 105px;
+  min-height: 70vh;
+}
+
+.article-utility {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.article-content {
+  max-width: 790px;
+  margin: 54px auto 0;
+}
+
+.article-kicker {
+  font: 10px var(--mono);
+  letter-spacing: 0.13em;
+  color: #aab8c5;
+}
+
+.article-content h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.07;
+  letter-spacing: -0.065em;
+  color: #e0e3df;
+  margin: 22px 0 19px;
+  font-weight: 750;
+}
+
+.article-deck {
+  font-size: clamp(17px, 2vw, 21px);
+  line-height: 1.72;
+  color: #b8c0bd;
+  max-width: 750px;
+  margin: 0 0 8px;
+}
+
+.article-byline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+  margin: 29px 0;
+  color: #98a4a4;
+  font: 9px var(--mono);
+  letter-spacing: 0.08em;
+}
+
+/* Image sits directly under title / deck / byline — top third of the reading experience */
+.article-image {
+  margin: 30px 0 38px;
+}
+
+.article-image img {
+  display: block;
+  width: 100%;
+  max-height: 490px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.article-image figcaption,
+.editorial-note {
+  font: 10px/1.8 var(--mono);
+  color: #879294;
+  margin-top: 9px;
+}
+
+.article-intro {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #d0d5d1;
+  padding: 0 0 18px;
+}
+
+.article-section {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.article-section h2,
+.article-callout h2 {
+  font-size: 22px;
+  letter-spacing: -0.035em;
+  color: #dce1dd;
+  margin: 0 0 14px;
+  font-weight: 650;
+}
+
+.article-section p,
+.article-callout p,
+.article-section li,
+.article-callout li {
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: #b9c2bf;
+}
+
+.article-section ul,
+.article-callout ul {
+  padding-left: 20px;
+}
+
+.article-callout {
+  padding: 24px;
+  margin: 25px 0;
+  background: #191f22;
+  border-left: 2px solid #aab8c5;
+}
+
+/* Why it matters / importance block at bottom */
+.article-importance {
+  margin-top: 36px;
+  padding: 28px 24px;
+  background: linear-gradient(135deg, #1a1f23, #161a1d);
+  border: 1px solid var(--line);
+}
+
+.article-importance h2 {
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  color: #dce1dd;
+  margin: 0 0 12px;
+}
+
+.article-importance p {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: #b9c2bf;
+  margin: 0;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0 !important;
+}
+
+.timeline li {
+  border-left: 1px solid #536064;
+  padding: 0 0 19px 20px;
+  position: relative;
+}
+
+.timeline li:before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 6px;
+  width: 7px;
+  height: 7px;
+  background: #aab8c5;
+  border-radius: 50%;
+}
+
+.timeline time {
+  font: 9px var(--mono);
+  color: #aab8c5;
+}
+
+.source-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  color: #c5cecb;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.15s ease;
+}
+
+.source-item span:last-child {
+  font: 9px var(--mono);
+  color: #9cabad;
+  white-space: nowrap;
+}
+
+.source-item:hover {
+  color: #eef1ed;
+}
+
+.article-disclaimer {
+  font-size: 11px;
+  line-height: 1.85;
+  color: #818d8e;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 30px;
+}
+
+/* Focus states */
+.story-link:focus-visible,
+.lead-hitarea:focus-visible {
+  outline: 2px solid #aab8c5;
+  outline-offset: 4px;
+}
+
+/* Image clarity */
+.lead-image-wrap img,
+.story-image img,
+.article-image img {
+  image-rendering: -webkit-optimize-contrast;
+}
+
+@media (max-width: 600px) {
+  .brand-mark { font-size: 12px !important; }
+  .ticker-symbol { font-size: 11px !important; }
+  .lead-hitarea { padding: 25px; min-height: 240px; }
+  .article-shell { padding: 28px 6vw 72px; }
+  .article-utility { align-items: flex-start; flex-direction: column; }
+  .article-content { margin-top: 36px; }
+  .article-content h1 { font-size: 36px; }
+  .article-byline { flex-direction: column; }
+  .source-item { font-size: 11px; }
+  .article-section p,
+  .article-callout p,
+  .article-section li,
+  .article-callout li { font-size: 13.5px; }
+}

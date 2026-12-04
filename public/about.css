@@ -1,0 +1,17 @@
+.about-main{max-width:1120px;margin:0 auto;padding:88px 10vw 100px;min-height:70vh}
+.about-main>h1{font-size:clamp(58px,9vw,112px);line-height:.9;letter-spacing:-.085em;margin:34px 0 26px;font-weight:800}
+.about-main>h1 em{font-style:normal;color:#aeb4b5}
+.about-lede{max-width:760px;color:#b3bcbd;font-size:17px;line-height:1.85;margin:0 0 64px}
+.about-panel{display:grid;grid-template-columns:minmax(150px,.65fr) 2fr;gap:36px;border-top:1px solid var(--line);padding:30px 0 34px}
+.about-panel-index{font:9px var(--mono);letter-spacing:.13em;color:#9ca8aa;padding-top:8px}
+.about-panel h2{font-size:clamp(23px,3vw,34px);letter-spacing:-.055em;margin:0 0 16px;color:#e4e7e1}
+.about-panel p{max-width:740px;color:#a6afb1;font-size:13px;line-height:1.9;margin:0 0 14px}
+.about-run-by{font-size:21px!important;color:#e7e9e4!important;font-weight:700;letter-spacing:-.03em}
+.about-small-note{font:10px/1.7 var(--mono)!important;color:#858f91!important;letter-spacing:.02em}
+.discord-button{display:inline-flex;align-items:center;gap:14px;margin:12px 0 14px;padding:15px 19px;border:1px solid #66757c;background:#1b2226;color:#e8ece8;text-decoration:none;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;transition:background .2s,border-color .2s,transform .2s}
+.discord-button:hover{background:#242e33;border-color:#aab8c5;transform:translateY(-1px)}
+.discord-mark{font-size:17px;color:#c5d0d2}
+.about-back{border-top:1px solid var(--line);padding-top:24px;margin-top:18px}
+.about-footer-link{color:#92999d;text-decoration:none}.about-footer-link:hover{color:#e9e9e5}
+[hidden]{display:none!important}
+@media(max-width:700px){.about-main{padding:64px 7vw 75px}.about-lede{font-size:15px;margin-bottom:42px}.about-panel{grid-template-columns:1fr;gap:12px;padding:24px 0 28px}.about-panel-index{padding-top:0}}
