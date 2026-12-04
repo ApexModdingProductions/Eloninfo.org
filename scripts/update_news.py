@@ -6,6 +6,7 @@ import hashlib
 import calendar
 import time
 import io
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from html.parser import HTMLParser
@@ -32,6 +33,8 @@ REASONING_EFFORT = (os.getenv("NVIDIA_REASONING_EFFORT", "high").strip().lower()
 ENDPOINT = "https://integrate.api.nvidia.com/v1/chat/completions"
 MAX_LEADS = int(os.getenv("MAX_ITEMS") or "18")
 MAX_ARTICLE_FETCH = int(os.getenv("MAX_ARTICLE_FETCH") or "8")
+MAX_RESEARCH_PAGES = int(os.getenv("MAX_RESEARCH_PAGES") or "32")
+RESEARCH_FETCH_WORKERS = int(os.getenv("RESEARCH_FETCH_WORKERS") or "6")
 MAX_PACKAGES = int(os.getenv("MAX_NEW_STORIES") or "7")
 MAX_BACKFILL = int(os.getenv("MAX_BACKFILL_PER_RUN") or "1")
 MIN_ARTICLE_WORDS = int(os.getenv("MIN_ARTICLE_WORDS") or "1200")
@@ -66,14 +69,16 @@ GOOGLE_NEWS_FEEDS = [
     "https://news.google.com/rss/search?q=" + quote(query) + "&hl=en-US&gl=US&ceid=US:en"
     for query in GOOGLE_NEWS_QUERIES
 ]
+# Do not accept generic mentions of "Twitter" as Musk-related news. This avoids
+# unrelated stories (for example, a celebrity asking Twitter followers a question).
 TERMS = re.compile(
-    r"\b(elon musk|tesla|spacex|starship|xai|neuralink|the boring company|"
-    r"social media platform x|twitter|starlink|grok|cybertruck)\b", re.I
+    r"\b(elon musk|musk|tesla|spacex|starship|xai|neuralink|the boring company|"
+    r"social media platform x|starlink|grok|cybertruck)\b", re.I
 )
 CATEGORY_TERMS = {
     "Tesla": re.compile(r"\b(tesla|cybertruck|model [sy3x]|gigafactory|autopilot|fsd)\b", re.I),
     "SpaceX": re.compile(r"\b(spacex|starship|falcon 9|starlink|dragon capsule)\b", re.I),
-    "xAI": re.compile(r"\b(xai|grok|twitter|platform x|social media platform)\b", re.I),
+    "xAI": re.compile(r"\b(xai|grok|platform x|social media platform x)\b", re.I),
 }
 USER_AGENT = "Mozilla/5.0 (compatible; TheMuskSignalNewsroom/1.0; +https://eloninfo.org)"
 
@@ -497,10 +502,103 @@ class PageParser(HTMLParser):
             self.current_paragraph.append(data)
 
 
+def _walk_jsonld_objects(value):
+    """Yield dictionaries nested in JSON-LD arrays and @graph structures."""
+    if isinstance(value, dict):
+        yield value
+        for nested in value.values():
+            if isinstance(nested, (dict, list)):
+                yield from _walk_jsonld_objects(nested)
+    elif isinstance(value, list):
+        for nested in value:
+            yield from _walk_jsonld_objects(nested)
+
+
+def _jsonld_article_fields(markup):
+    """Extract public Article/NewsArticle body and metadata from JSON-LD."""
+    bodies, headlines, descriptions, images = [], [], [], []
+    script_pattern = re.compile(
+        r'''<script\b[^>]*\btype\s*=\s*["']application/ld\+json["'][^>]*>(.*?)</script\s*>''',
+        re.I | re.S,
+    )
+    for match in script_pattern.finditer(str(markup or "")):
+        raw = html.unescape(match.group(1)).strip()
+        if not raw:
+            continue
+        try:
+            parsed = json.loads(raw)
+        except (TypeError, ValueError):
+            continue
+        for obj in _walk_jsonld_objects(parsed):
+            kind = obj.get("@type", "")
+            if isinstance(kind, list):
+                kind = " ".join(str(x) for x in kind)
+            kind = str(kind).lower()
+            if "article" not in kind and not any(k in obj for k in ("articleBody", "headline")):
+                continue
+            body = obj.get("articleBody")
+            if isinstance(body, str) and len(clean(body)) > 250:
+                bodies.append(body)
+            headline = obj.get("headline") or obj.get("name")
+            if isinstance(headline, str) and headline.strip():
+                headlines.append(clean(headline))
+            description = obj.get("description")
+            if isinstance(description, str) and description.strip():
+                descriptions.append(clean(description))
+            image = obj.get("image")
+            if isinstance(image, dict):
+                image = image.get("url") or image.get("contentUrl")
+            elif isinstance(image, list):
+                first = image[0] if image else ""
+                image = first.get("url") if isinstance(first, dict) else first
+            if isinstance(image, str) and safe_http_url(image):
+                images.append(image)
+    return {
+        "article_body": bodies[0] if bodies else "",
+        "headline": headlines[0] if headlines else "",
+        "description": descriptions[0] if descriptions else "",
+        "image": images[0] if images else "",
+    }
+
+
+def _split_article_body(value, max_chunks=10, chunk_chars=1250):
+    """Turn JSON-LD articleBody text into bounded, readable evidence excerpts."""
+    text = html.unescape(str(value or ""))
+    text = re.sub(r"</?(?:br|p|div|li)\b[^>]*>", "\n", text, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = clean(text)
+    if not text:
+        return []
+    # Split on sentence boundaries, then make moderate chunks so the model receives
+    # real report text without oversized single JSON fields.
+    sentences = re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“‘])', text)
+    chunks, current = [], ""
+    for sentence in sentences:
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        if current and len(current) + len(sentence) + 1 > chunk_chars:
+            chunks.append(current)
+            current = sentence
+        else:
+            current = (current + " " + sentence).strip()
+        if len(chunks) >= max_chunks:
+            break
+    if current and len(chunks) < max_chunks:
+        chunks.append(current)
+    return [chunk for chunk in chunks if len(chunk) >= 80][:max_chunks]
+
+
+def _report_word_count(report):
+    parts = [report.get("description", ""), report.get("article_description", "")]
+    parts.extend(report.get("article_excerpt", []) or [])
+    return len(re.findall(r"\b[\w’'-]+\b", " ".join(clean(x) for x in parts)))
+
+
 def fetch_article(item):
     item = dict(item)
     if not safe_http_url(item.get("url")):
-        item.update({"article_excerpt": [], "image_url": ""})
+        item.update({"article_excerpt": [], "image_url": "", "article_fetch_attempted": True})
         return item
     try:
         response = requests.get(
@@ -508,8 +606,10 @@ def fetch_article(item):
             timeout=(4, int(os.getenv("FETCH_TIMEOUT_SECONDS", "10"))), allow_redirects=True
         )
         response.raise_for_status()
+        page_markup = response.text[:2_400_000]
         parser = PageParser(response.url)
-        parser.feed(response.text[:1_600_000])
+        parser.feed(page_markup)
+        structured = _jsonld_article_fields(page_markup)
         excerpts, seen = [], set()
         for paragraph in parser.paragraphs:
             key = normal_title(paragraph[:180])
@@ -518,11 +618,23 @@ def fetch_article(item):
                 excerpts.append(paragraph[:1300])
             if len(excerpts) >= 8:
                 break
+        # Many publishers expose the article's readable body as schema.org
+        # NewsArticle/Article JSON-LD instead of ordinary <p> tags.
+        if len(excerpts) < 5 and structured.get("article_body"):
+            for paragraph in _split_article_body(structured["article_body"], max_chunks=10):
+                key = normal_title(paragraph[:180])
+                if key and key not in seen:
+                    seen.add(key)
+                    excerpts.append(paragraph[:1300])
+                if len(excerpts) >= 10:
+                    break
         meta_image = (
             parser.meta.get("og:image:secure_url") or parser.meta.get("og:image")
             or parser.meta.get("og:image:url") or parser.meta.get("twitter:image")
             or parser.meta.get("twitter:image:src") or ""
         )
+        if not meta_image:
+            meta_image = structured.get("image", "")
         image = upgrade_image_url(urljoin(response.url, meta_image)) if meta_image else ""
         meta_score = image_url_width_hint(image) if image else 0
         if parser.image_candidates:
@@ -532,17 +644,21 @@ def fetch_article(item):
                 image = best_srcset[1]
         if not image:
             image = upgrade_image_url(item.get("image_url", ""))
-        item["article_title"] = clean(parser.meta.get("og:title") or " ".join(parser.title_parts))[:300]
+        item["article_title"] = clean(parser.meta.get("og:title") or structured.get("headline") or " ".join(parser.title_parts))[:300]
         item["article_description"] = clean(
-            parser.meta.get("og:description") or parser.meta.get("description") or item.get("description", "")
-        )[:1400]
+            parser.meta.get("og:description") or parser.meta.get("description") or structured.get("description") or item.get("description", "")
+        )[:1800]
         item["article_excerpt"] = excerpts
+        item["article_text_words"] = sum(len(re.findall(r"\b[\w’'-]+\b", x)) for x in excerpts)
+        item["article_fetch_attempted"] = True
         item["image_url"] = image
     except Exception as exc:
         print("Article extraction warning:", item.get("url", ""), str(exc)[:220])
         item["article_title"] = item.get("title", "")
         item["article_description"] = item.get("description", "")
         item["article_excerpt"] = []
+        item["article_text_words"] = 0
+        item["article_fetch_attempted"] = True
         item["image_url"] = upgrade_image_url(item.get("image_url", ""))
     return item
 
@@ -649,6 +765,7 @@ def collect_leads():
             unique[index].setdefault("article_excerpt", [])
             unique[index].setdefault("image_url", "")
             unique[index].setdefault("article_description", item.get("description", ""))
+            unique[index]["article_fetch_attempted"] = False
     print(f"Discovery enrichment complete: publisher pages fetched for {min(len(unique), MAX_ARTICLE_FETCH)} of {len(unique)} leads.")
     return unique
 
@@ -721,7 +838,9 @@ def cluster_related_leads(leads, max_related=3):
             "description": item.get("description", ""),
             "article_title": item.get("article_title", ""),
             "article_description": item.get("article_description", ""),
-            "article_excerpt": (item.get("article_excerpt", []) or [])[:5],
+            "article_excerpt": (item.get("article_excerpt", []) or [])[:10],
+            "article_text_words": item.get("article_text_words", 0),
+            "article_fetch_attempted": item.get("article_fetch_attempted", False),
             "image_url": item.get("image_url", "")
         }
         if best_cluster:
@@ -814,6 +933,179 @@ def prepare_candidates(leads, backfills, existing_stories):
     return deduped
 
 
+
+
+def _related_coverage_match(candidate, report):
+    """Conservative headline match for extra same-event publisher coverage."""
+    candidate_text = clean(candidate.get("title", "") + " " + candidate.get("description", ""))
+    report_text = clean(report.get("title", "") + " " + report.get("description", ""))
+    candidate_category = category_for(candidate_text)
+    report_category = category_for(report_text)
+    if candidate_category != report_category:
+        return False
+    left = _topic_tokens(candidate_text)
+    right = _topic_tokens(report_text)
+    shared = left & right
+    union = left | right
+    overlap = len(shared) / max(1, len(union))
+    sequence = SequenceMatcher(None, normal_title(candidate_text), normal_title(report_text)).ratio()
+    if candidate_category == "Other":
+        return len(shared) >= 2 and overlap >= 0.12
+    # Category match plus one distinctive shared event term is acceptable for
+    # narrowly quoted Google News searches; brand names are stopwords above.
+    return (len(shared) >= 1 and overlap >= 0.08) or sequence >= 0.48
+
+
+def discover_targeted_related_coverage(candidates):
+    """Search Google News for additional publisher reports about each selected event."""
+    selected = candidates[:MAX_PACKAGES + MAX_BACKFILL]
+    added = 0
+    for candidate in selected:
+        existing_reports = candidate.setdefault("related_reports", [])
+        known_urls = {candidate.get("url", "")}
+        known_urls.update(
+            report.get("url", "") for report in existing_reports if isinstance(report, dict)
+        )
+        title = clean(candidate.get("title", ""))
+        if not title:
+            continue
+        query = f'"{title[:150]}" when:30d'
+        feed_url = (
+            "https://news.google.com/rss/search?q=" + quote(query)
+            + "&hl=en-US&gl=US&ceid=US:en"
+        )
+        feed = read_feed(feed_url)
+        if not feed:
+            continue
+        new_reports = []
+        seen_publishers = {
+            clean(report.get("source", "")).lower()
+            for report in existing_reports if isinstance(report, dict)
+        }
+        seen_publishers.add(clean(candidate.get("source", "")).lower())
+        for entry in getattr(feed, "entries", []) or []:
+            report_title = clean(entry.get("title", ""))
+            report_url = entry.get("link", "")
+            description = clean(entry.get("summary", ""))[:2000]
+            if not report_title or not safe_http_url(report_url) or report_url in known_urls:
+                continue
+            if not _related_coverage_match(candidate, {"title": report_title, "description": description}):
+                continue
+            source_meta = entry.get("source", {})
+            publisher = clean(source_meta.get("title", "")) if isinstance(source_meta, dict) else ""
+            publisher = publisher or "Google News source"
+            publisher_key = publisher.lower()
+            if publisher_key in seen_publishers:
+                continue
+            report = {
+                "title": report_title,
+                "url": report_url,
+                "published_at": date_to_iso(entry.get("published", ""), entry.get("published_parsed")),
+                "source": publisher,
+                "description": description,
+                "article_title": report_title,
+                "article_description": description,
+                "article_excerpt": [],
+                "article_text_words": 0,
+                "article_fetch_attempted": False,
+                "image_url": extract_feed_image(entry),
+            }
+            new_reports.append(report)
+            known_urls.add(report_url)
+            seen_publishers.add(publisher_key)
+            if len(new_reports) >= 3:
+                break
+        if new_reports:
+            existing_reports.extend(new_reports)
+            added += len(new_reports)
+            print(
+                f"Targeted coverage search: added {len(new_reports)} related publisher reports "
+                f"for {title[:110]}"
+            )
+    print(f"Targeted coverage search complete: {added} additional related reports found.")
+    return candidates
+
+
+def enrich_candidate_reporting(candidates):
+    """Fetch unattempted related publisher pages for the stories actually sent to AI.
+
+    The previous pipeline fetched only the first N raw feed leads before clustering.
+    That often left the supporting publishers for the selected story assignments with
+    headlines/snippets only. This pass enriches the selected assignments after related
+    coverage has been grouped, so the model gets more than a single short RSS excerpt.
+    """
+    selected = candidates[:MAX_PACKAGES + MAX_BACKFILL]
+    targets = {}
+    for candidate in selected:
+        reports = [candidate] + [
+            report for report in (candidate.get("related_reports", []) or [])
+            if isinstance(report, dict)
+        ]
+        for report in reports:
+            url = report.get("url", "")
+            if not safe_http_url(url) or report.get("article_fetch_attempted"):
+                continue
+            if url not in targets:
+                targets[url] = report
+    work = list(targets.items())[:MAX_RESEARCH_PAGES]
+    if not work:
+        print("Research enrichment: all selected source pages were already attempted; no additional fetches required.")
+        return candidates
+
+    print(
+        f"Research enrichment: fetching up to {len(work)} additional publisher pages "
+        f"across the {len(selected)} story assignments selected for AI review."
+    )
+    fetched = {}
+    workers = max(1, min(RESEARCH_FETCH_WORKERS, len(work)))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {
+            pool.submit(fetch_article, dict(report)): (url, report)
+            for url, report in work
+        }
+        for future in as_completed(futures):
+            url, original = futures[future]
+            try:
+                enriched = future.result()
+            except Exception as exc:
+                enriched = dict(original)
+                enriched["article_fetch_attempted"] = True
+                print(f"Research extraction warning for {url}: {str(exc)[:180]}")
+            fetched[url] = enriched
+
+    for candidate in selected:
+        url = candidate.get("url", "")
+        if url in fetched:
+            candidate.update(fetched[url])
+        updated_reports = []
+        for report in candidate.get("related_reports", []) or []:
+            report = dict(report)
+            related_url = report.get("url", "")
+            if related_url in fetched:
+                # Preserve the title/source/date collected from the feed while
+                # replacing only article-derived fields with extracted evidence.
+                enriched = fetched[related_url]
+                for key in ("article_title", "article_description", "article_excerpt",
+                            "article_text_words", "article_fetch_attempted", "image_url"):
+                    if key in enriched and enriched[key] not in (None, "", []):
+                        report[key] = enriched[key]
+                report["article_fetch_attempted"] = True
+            updated_reports.append(report)
+        candidate["related_reports"] = updated_reports
+        reports = [candidate] + updated_reports
+        source_count = len([r for r in reports if safe_http_url(r.get("url"))])
+        evidence_words = sum(_report_word_count(r) for r in reports)
+        excerpt_count = sum(len(r.get("article_excerpt", []) or []) for r in reports)
+        print(
+            f"Research dossier: {candidate.get('title', candidate.get('candidate_id', 'story'))}: "
+            f"{source_count} publisher URLs, {excerpt_count} text excerpts, "
+            f"approximately {evidence_words} source words."
+        )
+    successful = sum(1 for report in fetched.values() if report.get("article_excerpt"))
+    print(f"Research enrichment complete: extracted article text from {successful} of {len(work)} additional publisher pages.")
+    return candidates
+
+
 def extract_json(text):
     """Extract the first valid JSON object, ignoring fences or trailing prose."""
     text = str(text or '').strip()
@@ -891,7 +1183,7 @@ def _request_packages(batch, *, max_tokens=None):
     token_limit = max_tokens or int(os.getenv('NVIDIA_MAX_TOKENS', '7500'))
     prompt = f"""You are the reporting and editorial desk of The Musk Signal, an independent news briefing.
 Create one complete story package for the single candidate assignment. The candidate may include related_reports from other publishers that appear to cover the same underlying event. Use those reports only when they genuinely corroborate this same story; do not combine unrelated events.
-Return ONLY one valid JSON object in this exact shape:
+Return ONLY one valid JSON object in this exact shape. If the dossier is genuinely insufficient, return an empty stories array and explain why in omission_reason:
 {{"stories":[{{
   "candidate_id":"COPY ONE candidate_id EXACTLY from the input",
   "title":"accurate newsroom headline",
@@ -909,7 +1201,7 @@ Return ONLY one valid JSON object in this exact shape:
   "source_urls":["exact supplied URL"],
   "published_at":"date supplied or empty",
   "image_url":"exact supplied image URL or empty"
-}}]}}
+}}],"omission_reason":"empty when a story is returned; otherwise explain the specific evidence gap"}}
 
 EDITORIAL STANDARD:
 - Target 1,400-1,700 words of article body text across 8-10 substantive sections. This should read like an approximately two-and-a-half-page digital news case study, not a brief card summary.
@@ -917,7 +1209,10 @@ EDITORIAL STANDARD:
 - Build a clear narrative: what happened; what is newly reported; who is involved; what the original sources say; how the story developed; relevant verified background; points of agreement and disagreement; what remains unknown; why the development matters; and what to watch next.
 - Use only facts in the supplied headline, description, article excerpts, and source metadata. Attribute claims to publishers when excerpts identify them. Do not invent quotes, numbers, timelines, motives, legal conclusions, facts, or outside context.
 - Give each section a distinct purpose and develop it with 2-3 useful paragraphs. Avoid repeating the same point to reach the word target.
-- If source access is thin, explain the evidence gap. Never fabricate length. If the available reporting cannot support at least 1,200 useful words and 6 substantive sections, omit that candidate rather than padding it.
+- Review the primary report AND every related_reports entry. The primary headline is not the whole dossier; supporting publisher excerpts may contain the facts needed to write the case study.
+- Do not return an empty stories array merely because the primary publisher page is short when related publisher reports add substantive evidence.
+- Use clearly labelled background/context and analysis sections to explain why the sourced development matters. You may add general, stable background knowledge about the companies/products only when it is widely established and not time-sensitive; label it as context, not as a newly reported fact. Do not add unsourced current facts, invented quotes, dates, numbers, or motives.
+- If the combined dossier genuinely cannot support at least 1,200 useful words and 6 substantive sections even after using all related reports and clearly labelled stable context, omit that candidate and provide an omission_reason explaining exactly which evidence is missing. Never fabricate length.
 - Paraphrase and synthesize. Do not reproduce publisher copy or use long quotations.
 - Merge leads about the same event when multiple supplied candidates support it. Choose one candidate_id from that group and include all exact supporting URLs.
 - Corroborated means at least two distinct publishers support the same central claim. A headline alone is not corroboration.
@@ -1016,7 +1311,11 @@ def make_packages(candidates):
                     item["candidate_id"] = expected_id
                 ai_items.append(item)
             if not stories:
-                print(f"AI returned an empty stories array for candidate {position}/{total}.")
+                omission = clean(result.get("omission_reason", "")) if isinstance(result, dict) else ""
+                if omission:
+                    print(f"AI omitted candidate {position}/{total}: {omission[:500]}")
+                else:
+                    print(f"AI returned an empty stories array for candidate {position}/{total}; no omission_reason was supplied.")
         except AIResponseFormatError as exc:
             if len(batch) > 1:
                 midpoint = max(1, len(batch) // 2)
@@ -1275,6 +1574,8 @@ def main():
     if backfills:
         print(f"Preparing {len(backfills)} older archive stories for article-page backfill")
     candidates = prepare_candidates(leads, backfills, existing)
+    candidates = discover_targeted_related_coverage(candidates)
+    candidates = enrich_candidate_reporting(candidates)
     print(f"Newsroom stage 2/4: preparing up to {MAX_PACKAGES} new long-form case studies sequentially…")
     print(f"Newsroom candidate count: {len(candidates)} (new/update leads: {len(leads)}, archive backfills: {len(backfills)}).")
     if not candidates and not existing:
