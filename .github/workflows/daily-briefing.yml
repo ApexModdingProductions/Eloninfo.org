@@ -1,0 +1,158 @@
+name: Daily Musk Signal briefing
+
+on:
+  workflow_dispatch:
+    inputs:
+      requested_by:
+        description: "Who requested this run (provided by the private owner console)"
+        required: false
+        default: "manual"
+        type: string
+      scheduled_run_id:
+        description: "Private owner-console schedule identifier"
+        required: false
+        default: ""
+        type: string
+      max_new_stories:
+        description: "Maximum number of new story packages"
+        required: false
+        default: "7"
+        type: string
+  schedule:
+    # Midnight and noon in America/New_York, covered across EST and EDT.
+    # Python performs the local-time guard so each edition runs only once.
+    - cron: "0 4,5,16,17 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: musk-signal-newsroom
+  cancel-in-progress: false
+
+jobs:
+  generate-briefing:
+    name: Research, write, and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out Eloninfo.org
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install newsroom dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Verify NVIDIA secret exists
+        shell: bash
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          if [[ -z "$NVIDIA_API_KEY" ]]; then
+            echo "::error::Missing repository secret NVIDIA_API_KEY. Add it in Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Run AI newsroom with high reasoning
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_MODEL: "nvidia/nemotron-3.5-super-vl-120b-a12b"
+          NVIDIA_REASONING_EFFORT: "high"
+          NVIDIA_MAX_TOKENS: "32768"
+          NVIDIA_REQUEST_TIMEOUT: "150"
+          NVIDIA_REPAIR_TIMEOUT: "75"
+          NEWSROOM_MAX_SECONDS: "1800"
+          FETCH_TIMEOUT_SECONDS: "12"
+          IMAGE_FETCH_TIMEOUT_SECONDS: "8"
+          MAX_IMAGE_ENRICH_STORIES: "10"
+          IMAGE_TARGET_WIDTH: "1600"
+          DISCOVERY_TIMEOUT_SECONDS: "20"
+          MIN_ARTICLE_WORDS: "1200"
+          MIN_ARTICLE_SECTIONS: "6"
+          MAX_ITEMS: "24"
+          MAX_ARTICLE_FETCH: "10"
+          MAX_NEW_STORIES: ${{ inputs.max_new_stories || '7' }}
+          MAX_BACKFILL_PER_RUN: "1"
+          PYTHONUNBUFFERED: "1"
+        run: python -u scripts/update_news.py
+
+      - name: Validate front page and full article files
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          index_path = Path("public/data/news.json")
+          if not index_path.is_file():
+              raise SystemExit("The newsroom did not create public/data/news.json")
+          data = json.loads(index_path.read_text(encoding="utf-8"))
+          stories = data.get("stories") if isinstance(data, dict) else None
+          if not isinstance(stories, list):
+              raise SystemExit("news.json is missing a valid 'stories' list.")
+
+          if not stories:
+              # Clean-start / first-run case: allow the job to finish so logs are
+              # visible. Nothing will be committed because the site files did not change.
+              msg = (
+                  "The newsroom produced zero stories. "
+                  "This is expected on a clean start when discovery or the AI call "
+                  "returns nothing. Check the 'Run AI newsroom' step logs for "
+                  "GDELT/RSS counts and NVIDIA errors, then re-run the workflow."
+              )
+              print(f"::warning::{msg}")
+              summary_text = (
+                  "## Musk Signal edition validation\n\n"
+                  "- Stories in archive: **0**\n"
+                  "- New packages: **0**\n"
+                  "- Status: empty edition (no publish)\n"
+              )
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write(summary_text)
+              raise SystemExit(0)
+
+          missing = []
+          for story in stories:
+              rel = story.get("article_path", "")
+              if rel:
+                  path = Path("public") / rel
+                  if not path.is_file():
+                      missing.append(rel)
+          if missing:
+              raise SystemExit("Missing full-article JSON files: " + ", ".join(missing[:10]))
+
+          print(f"Validated {len(stories)} front-page/archive stories.")
+          print(f"Lead story: {stories[0].get('title', '(untitled)')}")
+          print(f"New packages this run: {data.get('new_packages_this_run', 0)}")
+
+          summary_text = (
+              "## Musk Signal edition validation\n\n"
+              f"- Stories in archive: **{len(stories)}**\n"
+              f"- New packages: **{data.get('new_packages_this_run', 0)}**\n"
+              f"- Lead headline: **{stories[0].get('title', '(untitled)')}**\n"
+          )
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary_text)
+          PY
+
+      - name: Commit and publish generated stories and images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- public
+          if git diff --cached --quiet; then
+            echo "No generated site files changed; nothing to commit."
+          else
+            git commit -m "Publish Musk Signal newsroom edition"
+            git push
+          fi
