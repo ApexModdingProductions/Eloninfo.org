@@ -19,8 +19,8 @@ on:
         default: "7"
         type: string
   schedule:
-    # Run at 00:00 and 12:00 America/New_York in both EST and EDT.
-    # The Python script discards the two UTC ticks that do not match local time.
+    # Midnight and noon in America/New_York, covered across EST and EDT.
+    # Python performs the local-time guard so each edition runs only once.
     - cron: "0 4,5,16,17 * * *"
 
 permissions:
@@ -34,15 +34,15 @@ jobs:
   generate-briefing:
     name: Research, write, and publish
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     steps:
       - name: Check out Eloninfo.org
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
@@ -68,24 +68,25 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           NVIDIA_MODEL: "nvidia/nemotron-3.5-super-vl-120b-a12b"
           NVIDIA_REASONING_EFFORT: "high"
-          NVIDIA_MAX_TOKENS: "16384"
-          NVIDIA_REQUEST_TIMEOUT: "120"
-          NVIDIA_REPAIR_TIMEOUT: "60"
-          NEWSROOM_MAX_SECONDS: "1500"
-          FETCH_TIMEOUT_SECONDS: "10"
+          NVIDIA_MAX_TOKENS: "32768"
+          NVIDIA_REQUEST_TIMEOUT: "150"
+          NVIDIA_REPAIR_TIMEOUT: "75"
+          NEWSROOM_MAX_SECONDS: "1800"
+          FETCH_TIMEOUT_SECONDS: "12"
           IMAGE_FETCH_TIMEOUT_SECONDS: "8"
           MAX_IMAGE_ENRICH_STORIES: "10"
           IMAGE_TARGET_WIDTH: "1600"
-          DISCOVERY_TIMEOUT_SECONDS: "12"
+          DISCOVERY_TIMEOUT_SECONDS: "20"
           MIN_ARTICLE_WORDS: "1200"
-          MAX_ITEMS: "18"
-          MAX_ARTICLE_FETCH: "8"
+          MIN_ARTICLE_SECTIONS: "6"
+          MAX_ITEMS: "24"
+          MAX_ARTICLE_FETCH: "10"
           MAX_NEW_STORIES: ${{ inputs.max_new_stories || '7' }}
           MAX_BACKFILL_PER_RUN: "1"
           PYTHONUNBUFFERED: "1"
         run: python -u scripts/update_news.py
 
-      - name: Validate generated news index
+      - name: Validate front page and full article files
         run: |
           python - <<'PY'
           import json
@@ -94,11 +95,35 @@ jobs:
           index_path = Path("public/data/news.json")
           if not index_path.is_file():
               raise SystemExit("The newsroom did not create public/data/news.json")
-          with index_path.open(encoding="utf-8") as handle:
-              data = json.load(handle)
-          if not isinstance(data, dict) or not isinstance(data.get("stories"), list):
-              raise SystemExit("news.json must be an object containing a stories array")
-          print(f"Validated news.json: {len(data['stories'])} stories in the archive")
+          data = json.loads(index_path.read_text(encoding="utf-8"))
+          stories = data.get("stories") if isinstance(data, dict) else None
+          if not isinstance(stories, list) or not stories:
+              raise SystemExit("The newsroom produced zero stories. Refusing to publish a blank front page.")
+
+          missing = []
+          for story in stories:
+              rel = story.get("article_path", "")
+              if rel:
+                  path = Path("public") / rel
+                  if not path.is_file():
+                      missing.append(rel)
+          if missing:
+              raise SystemExit("Missing full-article JSON files: " + ", ".join(missing[:10]))
+
+          print(f"Validated {len(stories)} front-page/archive stories.")
+          print(f"Lead story: {stories[0].get('title', '(untitled)')}")
+          print(f"New packages this run: {data.get('new_packages_this_run', 0)}")
+
+          summary = Path("$GITHUB_STEP_SUMMARY")
+          summary_text = (
+              "## Musk Signal edition validation\n\n"
+              f"- Stories in archive: **{len(stories)}**\n"
+              f"- New packages: **{data.get('new_packages_this_run', 0)}**\n"
+              f"- Lead headline: **{stories[0].get('title', '(untitled)')}**\n"
+          )
+          import os
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write(summary_text)
           PY
 
       - name: Commit and publish generated stories and images
