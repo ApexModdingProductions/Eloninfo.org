@@ -1,19 +1,9 @@
-THE MUSK SIGNAL — CLEAN START PACKAGE
+THE MUSK SIGNAL (Elon Info) - https://eloninfo.org
+GitHub: ApexModdingProductions/Eloninfo.org
 
-PUBLIC BRAND: The Musk Signal
-PROJECT / DOMAIN: Elon Info · https://eloninfo.org
-PRIVATE WORKER: musk-signal-owner-api
+1. Copy this package's files over your repo (keep .git). Do NOT overwrite your existing public/data/ folder if it already has stories.
+2. Commit and push to main.
+3. Actions > "Daily Musk Signal briefing" > Run workflow. First edition takes a few minutes.
+4. Actions > "Deploy Musk Signal owner API" > Run workflow (only if the Worker changed).
 
-THIS IS A COMPLETE REPLACEMENT REPOSITORY PACKAGE.
-
-1. Keep the existing GitHub repository ApexModdingProductions/ElonInfo and its main branch. Do not delete the repository itself.
-2. Make the repository PRIVATE before uploading so the newsroom source and GitHub Actions run logs are not public. The published website remains public at eloninfo.org.
-3. The existing NVIDIA_API_KEY GitHub secret is stored separately from repository files and will remain when you replace the files. Do not delete it.
-4. Use GitHub Desktop to replace all old repository files with the contents of this ZIP. Keep the local .git folder so the clone stays connected to the existing repository. Include the hidden .github folder from this ZIP.
-5. Cloudflare Pages must publish only the public/ folder. In the existing ElonInfo Pages project's Build configuration, set the build command to BLANK and the output directory to public. Remove the old pip install and npx wrangler deploy commands from Pages.
-6. No root-level wrangler.toml is included. The private Worker config is backend/cloudflare/wrangler.toml, deployed separately by its GitHub Actions workflow.
-7. No old generated articles are included. public/data/news.json deliberately starts empty for a clean first edition.
-8. settings.html is removed. The private owner console is public/owner-console.html, is unlinked from public navigation, and its operations require Worker authentication.
-
-For the no-terminal upload walkthrough, see UPLOAD-GUIDE.md.
-For deployment, secrets, and workflows, see README.md and backend/cloudflare/README.md.
+Full details: README.md. Worker details: backend/cloudflare/README.md.

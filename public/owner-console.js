@@ -1,5 +1,8 @@
 (() => {
-  const API_BASE = String(window.MUSK_SIGNAL_API_BASE || "").replace(/\/+$/, "");
+  const baseKey = "musk_signal_api_base";
+  const cleanBase = value => String(value || "").trim().replace(/\/+$/, "");
+  const validBase = value => /^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(value);
+  let API_BASE = cleanBase(window.MUSK_SIGNAL_API_BASE) || (validBase(cleanBase(localStorage.getItem(baseKey))) ? cleanBase(localStorage.getItem(baseKey)) : "");
   const tokenKey = "musk_signal_owner_session";
   let token = sessionStorage.getItem(tokenKey) || "";
   const $ = selector => document.querySelector(selector);
@@ -27,7 +30,7 @@
     dashboard.hidden = !signedIn;
   }
   async function request(path, options = {}, useAuth = true) {
-    if (!API_BASE) throw new Error("Owner sign-in is temporarily unavailable. Please try again later.");
+    if (!API_BASE) throw new Error("Enter the Worker URL above (or set MUSK_SIGNAL_API_BASE in site-config.js).");
     const headers = { "Content-Type": "application/json", ...(options.headers || {}) };
     if (useAuth && token) headers.Authorization = `Bearer ${token}`;
     const response = await fetch(`${API_BASE}${path}`, { ...options, headers, mode: "cors" });
@@ -48,7 +51,13 @@
   }
 
   async function login(passcode) {
-    if (!API_BASE) throw new Error("Owner sign-in is temporarily unavailable. Please try again later.");
+    const typed = cleanBase($("#api-base")?.value);
+    if (!API_BASE && typed) {
+      if (!validBase(typed)) throw new Error("The Worker URL must start with https:// and contain no path.");
+      API_BASE = typed;
+      localStorage.setItem(baseKey, typed);
+    }
+    if (!API_BASE) throw new Error("Enter the Worker URL above (or set MUSK_SIGNAL_API_BASE in site-config.js).");
     const result = await request("/api/admin/login", { method: "POST", body: JSON.stringify({ passcode }) }, false);
     token = result.token;
     sessionStorage.setItem(tokenKey, token);
@@ -182,6 +191,21 @@
       await refreshDashboard();
     } catch (error) { message("#dashboard-message", error.message, "error"); }
   });
+
+  /* Connection check: tells the owner what the Worker is missing before they try to sign in. */
+  async function checkWorker() {
+    if (!API_BASE) { $("#api-field").hidden = false; message("#worker-status", "No Worker URL is configured yet.", "error"); return; }
+    try {
+      const response = await fetch(`${API_BASE}/api/health`, { mode: "cors" });
+      const data = await response.json();
+      const missing = Object.entries(data.configured || {}).filter(([key, ok]) => !ok && key !== "analytics" ).map(([key]) => key.replace(/_/g, " "));
+      message("#worker-status", missing.length ? `Worker is online but missing: ${missing.join(", ")}.` : "Worker is online and fully configured.", missing.length ? "error" : "success");
+    } catch (_) {
+      $("#api-field").hidden = false;
+      message("#worker-status", "Could not reach the Worker. Check the URL and that the deploy workflow succeeded.", "error");
+    }
+  }
+  checkWorker();
 
   if (token) {
     setSignedIn(true);

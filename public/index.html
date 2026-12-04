@@ -1,135 +1,77 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#111315">
-  <meta name="description" content="The Musk Signal — an independent, source-led briefing on Elon Musk.">
-  <title>The Musk Signal — The daily intelligence briefing</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111315"><meta name="description" content="The Musk Signal: Elon Musk news twice a day, with who is covering each story and where the coverage leans.">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="The Musk Signal"><meta property="og:title" content="The Musk Signal: Elon Musk news with the bias mapped"><meta property="og:description" content="Fresh Elon Musk coverage at midnight and noon Eastern, sorted by who is covering it and where it leans."><meta property="og:image" content="https://eloninfo.org/favicon.png"><meta name="twitter:card" content="summary">
+  <title>The Musk Signal: Elon Musk news with the bias mapped</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="styles-newsroom.css">
-  <link rel="canonical" href="https://eloninfo.org/">
-  <link rel="icon" type="image/png" href="/favicon.png">
-  <link rel="apple-touch-icon" href="/favicon.png">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="styles-newsroom.css"><link rel="stylesheet" href="styles-bias.css">
+<link rel="canonical" href="https://eloninfo.org/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
-
   <header class="topbar">
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true">✳</span>
-      <span>THE MUSK <b>SIGNAL</b></span>
-    </a>
-    <nav>
-      <a class="active" href="#latest">Briefing</a>
-      <a href="archive.html">Archive</a>
-      <a href="#method">Methodology</a>
-      <a href="about.html">About</a>
-    </nav>
-    <div class="top-meta">
-      <span class="live-dot"></span>
-      <span>SIGNAL ONLINE</span>
-    </div>
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a>
+    <nav aria-label="Primary"><a class="active" href="#latest">Briefing</a><a href="archive.html">Archive</a><a href="#method">Methodology</a><a href="about.html">About</a></nav>
+    <div class="top-meta" role="status"><span class="live-dot"></span><span id="status">Signal online</span></div>
   </header>
-
-  <section class="hero">
-    <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT INTELLIGENCE BRIEFING</div>
-    <h1>The Musk<br><em>Signal</em></h1>
-    <p class="hero-copy">A daily, source-led briefing on Elon Musk and the companies he leads. One lead story. Supporting coverage. Full depth when you open it.</p>
-    <div class="hero-bottom">
-      <span>UPDATED TWICE DAILY · MIDNIGHT + NOON ET</span>
-      <span>SOURCE-LED · AI-ASSISTED</span>
-    </div>
-  </section>
-
-  <div class="ticker">
-    <span><span class="ticker-symbol">✳</span> LIVE NEWSROOM</span>
-    <span id="ticker-status">ESTABLISHING SIGNAL…</span>
-    <span>ELONINFO.ORG</span>
-  </div>
-
   <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> INDEPENDENT INTELLIGENCE / VOL. 001</div>
+      <h1>THE MUSK<br><em>SIGNAL.</em></h1>
+      <p class="hero-copy">The Elon Musk stories that matter, twice a day. Every card shows who is covering it and where the coverage leans.</p>
+      <div class="hero-bottom"><span>TRACKING: TESLA · SPACEX · X · xAI · NEURALINK · THE BORING COMPANY</span><span><span id="updated">Awaiting first briefing</span> · <span id="next-edition">Next briefing at midnight and noon ET</span></span></div>
+    </section>
+    <section class="ticker"><span class="ticker-label">THE DAILY READOUT</span><span>Facts first. Coverage mapped. Hype never.</span><span class="ticker-symbol" aria-hidden="true">✳</span></section>
     <section id="latest" class="section">
       <div class="section-head">
-        <div>
-          <div class="eyebrow">01 / TODAY’S BRIEFING</div>
-          <h2>Front page</h2>
-        </div>
-        <div class="filters">
-          <button class="filter active" data-filter="all">All</button>
-          <button class="filter" data-filter="Tesla">Tesla</button>
-          <button class="filter" data-filter="SpaceX">SpaceX</button>
-          <button class="filter" data-filter="xAI">xAI</button>
-          <button class="filter" data-filter="Other">Other</button>
+        <div><div class="eyebrow">The front page</div><h2>Latest intelligence<span class="period">.</span></h2></div>
+        <div class="filter-stack">
+          <div class="filters" id="filters" role="group" aria-label="Filter by company">
+            <button class="filter active" data-filter="all" aria-pressed="true">All signals</button>
+            <button class="filter" data-filter="Tesla" aria-pressed="false">Tesla</button>
+            <button class="filter" data-filter="SpaceX" aria-pressed="false">SpaceX</button>
+            <button class="filter" data-filter="xAI" aria-pressed="false">xAI / X</button>
+            <button class="filter" data-filter="Other" aria-pressed="false">Other</button>
+          </div>
+          <div class="filters" id="side-filters" role="group" aria-label="Filter by coverage lean">
+            <span class="filter-label">Coverage lean</span>
+            <button class="filter active" data-filter="all" aria-pressed="true">Any</button>
+            <button class="filter" data-filter="left" aria-pressed="false">Left</button>
+            <button class="filter" data-filter="center" aria-pressed="false">Center</button>
+            <button class="filter" data-filter="right" aria-pressed="false">Right</button>
+          </div>
         </div>
       </div>
-
-      <div id="lead" class="lead-card">
-        <div class="loading-orbit"></div>
-        <p>Establishing signal…</p>
-      </div>
-
+      <p id="edition-note" class="edition-note" hidden></p>
+      <div id="lead" class="lead-card" aria-live="polite"><div class="loading-orbit"></div><p>Establishing signal…</p></div>
       <div id="stories" class="story-grid"></div>
+      <button id="more" class="more-button" type="button" hidden>Show more stories</button>
       <div id="empty" class="empty-state" hidden>No stories in this category yet.</div>
-
-      <div class="archive-row">
-        <span id="story-count">0 STORIES INDEXED</span>
-        <a class="back-link" href="archive.html">VIEW THE FULL STORY ARCHIVE ↗</a>
-      </div>
+      <div class="archive-row"><span id="story-count">0 stories indexed</span><a class="back-link" href="archive.html">View the full archive ↗</a></div>
     </section>
-
     <section class="briefing-strip">
-      <div>
-        <div class="eyebrow">THE DAILY BRIEFING</div>
-        <h2>Beyond the headline.</h2>
-        <p>Every story opens into an in-depth briefing built from available source reporting, with background, context, a timeline where supported, and links to original coverage.</p>
-      </div>
-      <div class="briefing-time">
-        <span class="time-icon">◷</span>
-        <strong>12:00 AM + 12:00 PM</strong>
-        <span>MIDNIGHT + NOON · EASTERN TIME</span>
-        <small>Automated via GitHub Actions</small>
-      </div>
+      <div><div class="eyebrow">THE DAILY BRIEFING</div><h2>Beyond the headline.</h2><p>Each story opens into a short briefing, a breakdown of every outlet that covered it with its leaning and tone, and links to the original reporting.</p></div>
+      <div class="briefing-time"><span class="time-icon">◷</span><strong>12:00 AM + 12:00 PM</strong><span>Midnight and noon, Eastern Time</span><small>Updated automatically</small></div>
     </section>
-
     <section id="method" class="method section">
-      <div class="eyebrow">02 / EDITORIAL STANDARD</div>
-      <h2>Signal, not noise<span class="period">.</span></h2>
+      <div class="eyebrow">Method</div><h2>How the bias is mapped<span class="period">.</span></h2>
       <div class="method-grid">
-        <article>
-          <span>01</span>
-          <h3>Find the facts</h3>
-          <p>Searches news indexes and configured publisher feeds for relevant reporting. Every briefing links back to its sources.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Check the record</h3>
-          <p>Looks for independent corroboration and distinguishes confirmed reporting from developing or unverified claims.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Explain the impact</h3>
-          <p>In-depth briefings explain what happened, relevant background, why it matters, and what developments to watch.</p>
-        </article>
+        <article><span>01</span><h3>Find the coverage</h3><p>Searches Google News and publisher feeds, including outlets from the left, center and right, then groups reports about the same event.</p></article>
+        <article><span>02</span><h3>Map who is covering it</h3><p>Counts the outlets on each story and places them on a lean spectrum, so you can see which side of the spectrum is covering it most.</p></article>
+        <article><span>03</span><h3>Read the framing</h3><p>AI compares headlines and excerpts, rates the overall lean and the tone toward Musk, and flags loaded wording. It can be wrong, so every card links to the sources.</p></article>
       </div>
-      <p class="disclaimer">The Musk Signal is an independent, unofficial news aggregation project. It is not affiliated with Elon Musk or any company associated with him. AI-generated summaries can contain errors; consult linked original reporting. A lack of corroboration does not establish that a claim is false.</p>
+      <p class="disclaimer">The Musk Signal is an independent, unofficial news aggregation project. It is not affiliated with Elon Musk or any company associated with him. Outlet leanings are approximate ratings informed by public media-bias sources such as AllSides, Ad Fontes Media and Media Bias/Fact Check; they describe an outlet in general, not the accuracy of a given story. AI-generated summaries and bias readings can contain errors; consult the linked reporting. Lack of corroboration does not mean a claim is false.</p>
     </section>
   </main>
-
-  <footer>
-    <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true">✳</span>
-      <span>THE MUSK <b>SIGNAL</b></span>
-    </a>
-    <span>INDEPENDENT BY DESIGN.</span>
-    <span>© <span id="year"></span> THE MUSK SIGNAL</span>
-  </footer>
-
+  <footer><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a><span>INDEPENDENT BY DESIGN.</span><span>© <span id="year"></span> THE MUSK SIGNAL</span></footer>
   <script src="site-config.js"></script>
   <script src="analytics.js"></script>
+  <script src="common.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

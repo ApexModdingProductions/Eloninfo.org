@@ -22,10 +22,16 @@
       <h1>Control room<span>.</span></h1>
       <p class="login-copy">Sign in to manage publishing, review newsroom health, and view readership analytics.</p>
       <form id="login-form" autocomplete="on">
+        <div id="api-field" hidden>
+          <label for="api-base">WORKER URL</label>
+          <input id="api-base" type="url" inputmode="url" autocomplete="off" placeholder="https://musk-signal-owner-api.your-name.workers.dev">
+          <p class="login-footnote">Saved in this browser only. To make it permanent, set <code>MUSK_SIGNAL_API_BASE</code> in <code>public/site-config.js</code>.</p>
+        </div>
         <label for="passcode">OWNER PASSCODE</label>
         <input id="passcode" name="passcode" type="password" autocomplete="current-password" minlength="14" required placeholder="Enter your owner passcode">
         <button class="owner-button primary" type="submit">SIGN IN <span>↗</span></button>
         <p id="login-message" class="private-message" role="status" aria-live="polite"></p>
+        <p id="worker-status" class="private-message" role="status" aria-live="polite"></p>
       </form>
       <p class="login-footnote">The passcode is verified by the private newsroom service. It is not saved in this browser.</p>
     </section>

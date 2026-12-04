@@ -1,6 +1,6 @@
 name = "musk-signal-owner-api"
 main = "src/index.js"
-compatibility_date = "2026-12-03"
+compatibility_date = "2025-10-01"
 workers_dev = true
 
 # Existing ADMIN_KV namespace supplied for this Elon Info / Musk Signal project.
@@ -26,3 +26,8 @@ GITHUB_OWNER = "ApexModdingProductions"
 GITHUB_REPO = "Eloninfo.org"
 GITHUB_REF = "main"
 GITHUB_WORKFLOW = "daily-briefing.yml"
+# Worker dispatches the newsroom at midnight and noon Eastern as a backup to GitHub cron.
+AUTO_EDITIONS = "true"
+# Optional: extra website origins allowed to call this API (comma separated).
+# eloninfo.org and www.eloninfo.org are both allowed automatically.
+ALLOWED_ORIGINS = ""

@@ -7,5 +7,7 @@
   "new_packages_this_run": 0,
   "archive_count": 0,
   "front_page_minimum": 7,
-  "front_page_maximum": null
+  "front_page_maximum": null,
+  "ai_status": "pending",
+  "edition_slots": []
 }

@@ -9,15 +9,33 @@ const json = (data, status = 200, extraHeaders = {}) => new Response(JSON.string
   headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...extraHeaders }
 });
 
+function allowedOrigins(env) {
+  const origins = new Set();
+  const add = value => {
+    const text = String(value || "").trim().replace(/\/$/, "");
+    if (!text) return;
+    origins.add(text);
+    try {
+      const url = new URL(text);
+      // Treat apex and www as the same website so the owner console works from either.
+      const host = url.hostname.startsWith("www.") ? url.hostname.slice(4) : `www.${url.hostname}`;
+      if (host.split(".").length >= 2) origins.add(`${url.protocol}//${host}${url.port ? `:${url.port}` : ""}`);
+    } catch (_) { /* ignore malformed entries */ }
+  };
+  add(env.SITE_ORIGIN);
+  String(env.ALLOWED_ORIGINS || "").split(",").forEach(add);
+  return origins;
+}
+
 function allowedOrigin(request, env) {
-  const origin = request.headers.get("Origin") || "";
-  return Boolean(env.SITE_ORIGIN && origin === String(env.SITE_ORIGIN).replace(/\/$/, ""));
+  const origin = (request.headers.get("Origin") || "").replace(/\/$/, "");
+  return Boolean(origin && allowedOrigins(env).has(origin));
 }
 
 function corsHeaders(request, env) {
   const headers = { "Vary": "Origin" };
   if (allowedOrigin(request, env)) {
-    headers["Access-Control-Allow-Origin"] = String(env.SITE_ORIGIN).replace(/\/$/, "");
+    headers["Access-Control-Allow-Origin"] = request.headers.get("Origin").replace(/\/$/, "");
     headers["Access-Control-Allow-Methods"] = "GET, POST, OPTIONS";
     headers["Access-Control-Allow-Headers"] = "Content-Type, Authorization";
     headers["Access-Control-Max-Age"] = "86400";
@@ -308,6 +326,64 @@ async function dispatchDueRuns(env) {
   }
 }
 
+// ---- Automatic midnight / noon editions (Eastern Time) -------------------------------------
+// GitHub's own cron is best-effort and is often delayed or skipped. This Worker already wakes
+// every five minutes, so it also asks GitHub to start the newsroom at the top of each
+// midnight and noon window. The Python newsroom publishes each edition once, so a late GitHub
+// cron tick after this dispatch is skipped instead of producing a duplicate.
+export function easternParts(date = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).formatToParts(date);
+  const get = type => parts.find(part => part.type === type)?.value || "00";
+  return { date: `${get("year")}-${get("month")}-${get("day")}`, hour: Number(get("hour")), minute: Number(get("minute")) };
+}
+
+export function editionSlot(date = new Date()) {
+  const eastern = easternParts(date);
+  if (eastern.hour === 0) return `${eastern.date}-00`;
+  if (eastern.hour === 12) return `${eastern.date}-12`;
+  return "";
+}
+
+export async function runAutoEdition(env, now = new Date()) {
+  if (!env.ADMIN_KV || String(env.AUTO_EDITIONS || "true").toLowerCase() === "false") return "disabled";
+  const slot = editionSlot(now);
+  if (!slot) return "outside-window";
+  const key = `auto-edition:${slot}`;
+  if (await env.ADMIN_KV.get(key)) return "already-dispatched";
+  // Claim the slot first so overlapping ticks cannot double-dispatch; release it on failure to retry.
+  await env.ADMIN_KV.put(key, new Date().toISOString(), { expirationTtl: 60 * 60 * 30 });
+  try {
+    await dispatchWorkflow(env, "worker-cron");
+    await audit(env, { event: "auto_edition_dispatched", slot });
+    return "dispatched";
+  } catch (error) {
+    await env.ADMIN_KV.delete(key);
+    await audit(env, { event: "auto_edition_failed", slot, error: String(error.message || error).slice(0, 240) });
+    return "failed";
+  }
+}
+
+function healthReport(env) {
+  return {
+    ok: true,
+    service: "musk-signal-owner-api",
+    time: new Date().toISOString(),
+    // Booleans only: this shows what is configured, never any secret value.
+    configured: {
+      admin_passcode: Boolean(env.ADMIN_PASSCODE && String(env.ADMIN_PASSCODE).length >= 14),
+      session_secret: Boolean(env.SESSION_SECRET && String(env.SESSION_SECRET).length >= 32),
+      github_token: Boolean(env.GITHUB_TOKEN),
+      kv: Boolean(env.ADMIN_KV),
+      analytics: Boolean(env.ANALYTICS),
+      site_origin: Boolean(env.SITE_ORIGIN),
+      auto_editions: String(env.AUTO_EDITIONS || "true").toLowerCase() !== "false"
+    }
+  };
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -317,14 +393,17 @@ export default {
       return new Response(null, { status: 204, headers });
     }
     let response;
-    if (url.pathname === "/api/track" && request.method === "POST") response = await track(request, env);
+    if ((url.pathname === "/" || url.pathname === "/api/health") && request.method === "GET") response = json(healthReport(env));
+    else if (url.pathname === "/api/track" && request.method === "POST") response = await track(request, env);
     else if (url.pathname.startsWith("/api/admin/")) response = await adminRoute(request, env, url.pathname);
     else response = json({ error: "Not found." }, 404);
     const merged = new Headers(response.headers);
     for (const [key, value] of Object.entries(headers)) merged.set(key, value);
     return new Response(response.body, { status: response.status, headers: merged });
   },
-  async scheduled(_event, env, ctx) { ctx.waitUntil(dispatchDueRuns(env)); }
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(Promise.allSettled([runAutoEdition(env), dispatchDueRuns(env)]));
+  }
 };
 
 export class AnalyticsDurableObject {

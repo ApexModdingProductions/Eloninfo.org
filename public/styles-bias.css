@@ -1,0 +1,120 @@
+/* The Musk Signal: bias and coverage layer, headliner layout, and front-page polish.
+   Loaded after styles.css and styles-newsroom.css, so these rules win on equal specificity. */
+:root{
+  --lean-l2:#5f8fd1; --lean-l1:#93b3df; --lean-c0:#a9aea9; --lean-r1:#dba58f; --lean-r2:#c9694f;
+  --lean-bal:#b7a6d8; --lean-un:#5d676b;
+  --ink-soft:#b3bcbc; --line-soft:#262c30;
+}
+html{scroll-padding-top:92px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Header stays reachable while scrolling long card lists. */
+.topbar{position:sticky;top:0;z-index:20}
+.top-meta{text-transform:none;letter-spacing:.04em;font-size:11px}
+
+/* Hero: tighter so the first story is visible sooner. */
+.hero{min-height:0;padding:84px 10vw 34px}
+.hero h1{font-size:clamp(64px,11vw,140px);margin:28px 0 22px}
+.hero-copy{font-size:17px;max-width:540px;color:#b4bbbd}
+.hero-bottom{margin-top:48px;font-size:10px;text-transform:none;letter-spacing:.06em}
+.ticker{font-size:11px;letter-spacing:.06em}
+.section{padding:80px 10vw}
+
+/* Filters */
+.filter-stack{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.filter-label{font:11px var(--mono);color:#8a9396;align-self:center;margin-right:2px}
+.filter{font-size:11px;min-height:34px}
+.filter[aria-pressed="true"]{background:#d7d8d2;color:#171a1b;border-color:#d7d8d2}
+.edition-note{margin:0 0 14px;padding:10px 14px;border:1px solid #4a4f3d;background:#1d2018;color:#cfd3b5;font-size:12px;line-height:1.6}
+.more-button{display:block;margin:22px auto 0;padding:13px 22px;border:1px solid var(--line);background:transparent;color:var(--text);font:12px var(--mono);cursor:pointer;border-radius:2px}
+.more-button[hidden],.edition-note[hidden]{display:none}
+.more-button:hover{border-color:#778186;background:#191d20}
+
+/* Headliner: text and bias on the left, image on the right. */
+.lead-card.featured{padding:0}
+.lead-hitarea{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:center;min-height:0;padding:40px}
+.lead-text{min-width:0}
+.lead-card.featured h3{font-size:clamp(26px,3.4vw,42px);margin:16px 0 14px;max-width:none}
+.lead-dek{font:15px/1.7 var(--sans)!important;color:#c0c7c8!important;margin:0 0 22px;max-width:62ch}
+.lead-hitarea .lead-image-wrap{margin:0;max-width:none;width:100%;aspect-ratio:4/3;align-self:stretch;max-height:420px}
+.lead-hitarea .lead-image-wrap img{height:100%}
+.lead-bottom{margin-top:20px}
+
+/* Cards */
+.story{padding:22px}
+.story h3{font-size:18px;line-height:1.35;margin:20px 0 10px}
+.story p{font-size:13.5px;line-height:1.65;color:var(--ink-soft)}
+.story-meta{font-size:11px;text-transform:none;letter-spacing:.02em}
+.story-bottom{font-size:11px;text-transform:none}
+.read-label{font-size:11px}
+.confidence{text-transform:none;font-size:11px}
+.story-grid{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+
+/* Bias block: the memorable element of every card. */
+.bias{margin:2px 0 16px;padding:14px 0 0;border-top:1px solid var(--line-soft)}
+.bias-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:10px}
+.lean-pill{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 8px;border:1px solid currentColor;border-radius:999px;font:600 12px var(--sans);line-height:1.2;white-space:nowrap}
+.lean-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.lean-pill.l2{color:var(--lean-l2)}.lean-pill.l1{color:var(--lean-l1)}.lean-pill.c0{color:var(--lean-c0)}
+.lean-pill.r1{color:var(--lean-r1)}.lean-pill.r2{color:var(--lean-r2)}.lean-pill.bal{color:var(--lean-bal)}.lean-pill.un{color:#8a9396}
+.tone,.outlet-count{font-size:12px;color:#9aa4a6}
+.tone b{color:#d6dbd8;font-weight:600}
+.outlet-count{margin-left:auto}
+.spectrum{display:flex;gap:2px;height:10px;border-radius:5px;overflow:hidden;background:#20262a}
+.spectrum.large{height:14px}
+.spectrum .seg{min-width:6px}
+.seg.l2,.dot.l2{background:var(--lean-l2)}.seg.l1,.dot.l1{background:var(--lean-l1)}.seg.c0,.dot.c0{background:var(--lean-c0)}
+.seg.r1,.dot.r1{background:var(--lean-r1)}.seg.r2,.dot.r2{background:var(--lean-r2)}.dot.bal{background:var(--lean-bal)}
+.dot.un{background:var(--lean-un)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.spectrum-empty{font-size:12px;color:#7d878a}
+.spectrum-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12px;color:#aab3b4}
+.spectrum-legend span{display:inline-flex;align-items:center;gap:6px}
+.spectrum-legend b{color:#e0e4e1;font-weight:600}
+.spectrum-legend .zero{opacity:.45}
+.bias-cover{margin:10px 0 0!important;font-size:13px!important;line-height:1.5!important;color:#dfe3e0!important}
+.bias-note{font-size:13px!important;line-height:1.7!important;color:#aab3b4!important;margin:10px 0 0!important;max-width:62ch}
+.outlet-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid #2d3438;border-radius:999px;font-size:11.5px;color:#c2c9c9;background:#161a1c}
+.chip.more{color:#8a9396}
+.bias-large{border-top:1px solid #2b3236;padding-top:18px;margin-bottom:6px}
+.bias-large .bias-head{margin-bottom:12px}
+.bias-large .lean-pill{font-size:13px}
+
+/* Article page */
+.article-section p,.article-callout p,.article-section li,.article-callout li{font-size:15px;line-height:1.85}
+.article-byline,.article-kicker{text-transform:none;letter-spacing:.03em;font-size:11px}
+.bias-panel{margin:26px 0;padding:24px;border:1px solid #2f373b;background:#161b1e}
+.bias-panel h2{font-size:22px;letter-spacing:-.03em;margin:0 0 18px;color:#e2e6e3}
+.bias-panel-grid{display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr);gap:28px;align-items:start}
+.bias-kv{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px;color:#9aa4a6}
+.bias-kv b{color:#e0e4e1;font-weight:600}
+.quote{display:inline-block;margin:2px 4px 2px 0;padding:2px 8px;background:#20262a;border-radius:3px;color:#d9ddda;font-size:12.5px}
+.method-note{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line-soft);font-size:12px!important;line-height:1.7!important;color:#838d90!important}
+.coverage-table{border-top:1px solid var(--line)}
+.coverage-row{display:grid;grid-template-columns:minmax(120px,.9fr) minmax(150px,.8fr) minmax(0,2fr) 20px;gap:6px 18px;align-items:start;padding:14px 4px;border-bottom:1px solid var(--line);color:#c5cecb;text-decoration:none;font-size:13px}
+.coverage-row:hover{background:#171c1f;color:#eef1ed}
+.cr-name b{display:block;font-weight:600;color:#e2e6e3}
+.cr-name small{display:block;margin-top:2px;color:#8a9396;font-size:11.5px}
+.cr-lean{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tone-tag{font-size:12px;color:#aab3b4}
+.cr-detail{color:#a9b2b3;line-height:1.55;font-size:12.5px}
+.cr-open{color:#7f898c;text-align:right}
+
+@media (max-width:980px){
+  .lead-hitarea{grid-template-columns:1fr;gap:24px;padding:26px}
+  .lead-hitarea .lead-image-wrap{order:-1;aspect-ratio:16/9;max-height:none}
+  .filter-stack{align-items:flex-start}
+  .bias-panel-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero{padding:60px 7vw 28px}
+  .section{padding:60px 7vw}
+  .story-grid{grid-template-columns:1fr}
+  .coverage-row{grid-template-columns:1fr auto;gap:6px 12px}
+  .cr-detail{grid-column:1/-1}
+  .cr-open{display:none}
+  .bias-panel{padding:18px}
+  .archive-tools{flex-wrap:wrap}
+}

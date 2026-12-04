@@ -1,6 +1,6 @@
 # Upload the clean Musk Signal project to GitHub (no terminal)
 
-This guide replaces the contents of your **existing** `ApexModdingProductions/ElonInfo` repository while keeping the repository itself and its saved GitHub secrets.
+This guide replaces the contents of your **existing** `ApexModdingProductions/Eloninfo.org` repository while keeping the repository itself and its saved GitHub secrets.
 
 ## Before you begin
 
@@ -11,17 +11,17 @@ This guide replaces the contents of your **existing** `ApexModdingProductions/El
 
 Useful pages:
 
-- [Open the ElonInfo repository](https://github.com/ApexModdingProductions/ElonInfo)
-- [Open repository visibility settings](https://github.com/ApexModdingProductions/ElonInfo/settings)
-- [Open repository Actions secrets](https://github.com/ApexModdingProductions/ElonInfo/settings/secrets/actions)
+- [Open the Eloninfo.org repository](https://github.com/ApexModdingProductions/Eloninfo.org)
+- [Open repository visibility settings](https://github.com/ApexModdingProductions/Eloninfo.org/settings)
+- [Open repository Actions secrets](https://github.com/ApexModdingProductions/Eloninfo.org/settings/secrets/actions)
 - [Download GitHub Desktop](https://desktop.github.com/)
 
 ## Recommended replacement method: GitHub Desktop
 
 This is safer than trying to delete dozens of files one at a time in the GitHub website.
 
-1. Install and open [GitHub Desktop](https://desktop.github.com/) and sign in to the GitHub account that owns `ApexModdingProductions/ElonInfo`.
-2. Choose **File → Clone repository**. Select `ApexModdingProductions/ElonInfo`, choose a folder on your computer, and click **Clone**.
+1. Install and open [GitHub Desktop](https://desktop.github.com/) and sign in to the GitHub account that owns `ApexModdingProductions/Eloninfo.org`.
+2. Choose **File → Clone repository**. Select `ApexModdingProductions/Eloninfo.org`, choose a folder on your computer, and click **Clone**.
 3. Download and extract this clean-start ZIP into a separate folder. The extracted folder should contain `.github`, `backend`, `public`, `scripts`, `tests`, `README.md`, and `requirements.txt`.
 4. In File Explorer, open the cloned `ElonInfo` folder. Turn on **View → Show → Hidden items** so you can see the hidden `.git` folder and the new `.github` folder.
 5. Delete the old files and folders from the cloned `ElonInfo` folder, but **keep the hidden `.git` folder**. Do not delete the `.git` folder; it keeps the local folder connected to your existing GitHub repository.

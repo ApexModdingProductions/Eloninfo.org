@@ -6,7 +6,7 @@
   <title>Story archive — The Musk Signal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="styles-newsroom.css">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="styles-newsroom.css"><link rel="stylesheet" href="styles-bias.css">
 </head>
 <body>
   <div class="starfield" aria-hidden="true"></div>
@@ -16,16 +16,18 @@
     <div class="top-meta"><span class="live-dot"></span><span>STORY ARCHIVE</span></div>
   </header>
   <main class="section archive-main">
-    <div class="eyebrow">03 / THE RECORD</div>
+    <div class="eyebrow">The record</div>
     <h2>Complete story archive<span class="period">.</span></h2>
-    <p class="archive-intro">Every published briefing, kept in chronological order. Search the reporting record and open any story to review its full case study and sources.</p>
-    <div class="archive-tools"><input id="archive-search" type="search" placeholder="Search headlines, summaries, or categories…" aria-label="Search archived stories"><span id="archive-count">LOADING ARCHIVE</span></div>
+    <p class="archive-intro">Every published briefing, newest first. Search by headline, company or outlet, filter by coverage lean, and open any story to see who covered it.</p>
+    <div class="archive-tools"><input id="archive-search" type="search" placeholder="Search headlines, companies or outlets" aria-label="Search archived stories"><div class="filters" id="side-filters" role="group" aria-label="Filter by coverage lean"><button class="filter active" data-filter="all" aria-pressed="true">Any lean</button><button class="filter" data-filter="left" aria-pressed="false">Left</button><button class="filter" data-filter="center" aria-pressed="false">Center</button><button class="filter" data-filter="right" aria-pressed="false">Right</button></div><span id="archive-count">Loading archive</span></div>
     <div id="archive-stories" class="story-grid"><div class="empty-state">Loading the story archive…</div></div>
+    <button id="archive-more" class="more-button" type="button" hidden>Show more</button>
     <div class="archive-row"><a class="back-link" href="index.html#latest">← BACK TO THE FRONT PAGE</a><span>THE MUSK SIGNAL / ARCHIVE</span></div>
   </main>
   <footer><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>THE MUSK <b>SIGNAL</b></span></a><span>INDEPENDENT BY DESIGN.</span><span>© <span id="year"></span> THE MUSK SIGNAL</span></footer>
   <script src="site-config.js"></script>
   <script src="analytics.js"></script>
+  <script src="common.js"></script>
   <script src="archive.js"></script>
 </body>
 </html>

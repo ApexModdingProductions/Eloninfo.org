@@ -1,154 +1,118 @@
-const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
-  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-}[char]));
+(() => {
+  const { esc, safeHttpUrl, safeImageUrl, fallbackImageFor, dateFmt, leanClass, leanText, spectrumMarkup } = window.MS;
+  const list = items => Array.isArray(items) ? items.filter(Boolean) : [];
 
-function safeHttpUrl(value) {
-  const raw = String(value || "").trim();
-  if (!raw) return "";
-  try {
-    const parsed = new URL(raw, window.location.href);
-    return (parsed.protocol === "http:" || parsed.protocol === "https:") ? parsed.href : "";
-  } catch (_) {
-    return "";
-  }
-}
-
-function dateFmt(value) {
-  if (!value) return "RECENT";
-  const date = new Date(value);
-  return Number.isNaN(date.getTime()) ? "RECENT" : date.toLocaleDateString("en-US", {
-    month: "long", day: "numeric", year: "numeric"
-  });
-}
-
-function safeTextList(items) {
-  return Array.isArray(items) ? items.filter(Boolean) : [];
-}
-
-function sourceMarkup(sources) {
-  if (!Array.isArray(sources) || !sources.length) {
-    return "<p>No source links were attached to this briefing.</p>";
-  }
-  return sources.map(source => {
-    const url = safeHttpUrl(source.url);
-    if (!url) return "";
-    return `<a class="source-item" href="${esc(url)}" target="_blank" rel="noopener noreferrer"><span>${esc(source.publisher || "Original reporting")}</span><span>OPEN SOURCE ↗</span></a>`;
-  }).join("");
-}
-
-function renderArticle(story, packageData) {
-  const data = packageData || story;
-  const sections = safeTextList(data.sections).map(section => {
-    const paragraphs = safeTextList(section.paragraphs).map(paragraph => `<p>${esc(paragraph)}</p>`).join("");
-    return paragraphs ? `<section class="article-section"><h2>${esc(section.heading || "Reporting details")}</h2>${paragraphs}</section>` : "";
-  }).join("");
-
-  const timelineItems = safeTextList(data.timeline);
-  const timeline = timelineItems.length
-    ? `<section class="article-section"><h2>Timeline</h2><ol class="timeline">${timelineItems.map(item =>
-        `<li><time>${esc(item.date || "Reported sequence")}</time><p>${esc(item.event || "")}</p></li>`
-      ).join("")}</ol></section>`
-    : "";
-
-  const points = safeTextList(data.key_points);
-  const keyPoints = points.length
-    ? `<section class="article-callout"><h2>Key points</h2><ul>${points.map(point => `<li>${esc(point)}</li>`).join("")}</ul></section>`
-    : "";
-
-  const watchItems = safeTextList(data.what_to_watch);
-  const whatToWatch = watchItems.length
-    ? `<section class="article-section"><h2>What to watch next</h2><ul>${watchItems.map(item => `<li>${esc(item)}</li>`).join("")}</ul></section>`
-    : "";
-
-  // Why it matters — the importance summary the user asked for at the bottom
-  const whyItMatters = data.why_it_matters || data.importance || data.impact || "";
-  const importanceBlock = whyItMatters
-    ? `<div class="article-importance"><h2>Why it matters</h2><p>${esc(whyItMatters)}</p></div>`
-    : "";
-
-  const category = String(data.category || story.category || "").toLowerCase();
-  const fallbackImage = category === "spacex" ? "assets/fallback-spacex.svg"
-    : category === "tesla" ? "assets/fallback-tesla.svg"
-    : category === "xai" ? "assets/fallback-xai.svg"
-    : "assets/story-fallback.svg";
-
-  const rawImage = String(data.image_url || story.image_url || "").trim();
-  const imageUrl = safeHttpUrl(rawImage) || (/^assets\/(?:news\/[a-f0-9]{8,40}\.webp|fallback-[a-z]+\.svg|story-fallback\.svg)$/.test(rawImage) ? rawImage : fallbackImage);
-  const imageCredit = data.image_credit || story.image_credit || "The Musk Signal editorial artwork";
-  const imageSource = safeHttpUrl(data.image_source_url || story.image_source_url);
-  const imageCaption = imageSource
-    ? `Image: ${esc(imageCredit)} · <a href="${esc(imageSource)}" target="_blank" rel="noopener noreferrer">Image source ↗</a>`
-    : `Image: ${esc(imageCredit)}`;
-
-  // Image placed directly under title/deck/byline (top third of the reading experience)
-  const image = `<figure class="article-image"><img src="${esc(imageUrl)}" alt="${esc(data.title || story.title || "The Musk Signal story artwork")}" loading="eager" decoding="async" fetchpriority="high" onerror="this.onerror=null;this.src='${fallbackImage}'"><figcaption>${imageCaption}</figcaption></figure>`;
-
-  const sources = sourceMarkup(data.sources || story.sources);
-  const isLongForm = Array.isArray(data.sections) && data.sections.length > 0;
-  const intro = data.summary || story.summary || story.dek || "No summary is available for this archived item.";
-  const shortNotice = isLongForm ? "" : `<div class="article-callout"><h2>Archived briefing</h2><p>This story was saved before the long-form newsroom format was introduced. Its original summary and source links are preserved. Future coverage can add a full article package when more source material becomes available.</p></div>`;
-
-  document.title = `${story.title || "Story briefing"} — The Musk Signal`;
-  document.querySelector("#article").innerHTML = `
-    <div class="article-kicker">${esc(data.category || story.category || "MUSK WATCH").toUpperCase()} · ${dateFmt(data.published_at || story.published_at).toUpperCase()}</div>
-    <h1>${esc(data.title || story.title || "Untitled briefing")}</h1>
-    <p class="article-deck">${esc(data.dek || story.dek || intro)}</p>
-    <div class="article-byline">
-      <span>THE MUSK SIGNAL EDITORIAL DESK</span>
-      <span>ASSESSMENT: ${esc((data.confidence || story.confidence || "DEVELOPING").toUpperCase())}</span>
-      ${data.word_count ? `<span>${Number(data.word_count).toLocaleString()} WORDS</span>` : ""}
-    </div>
-    ${image}
-    <div class="article-intro">${esc(intro)}</div>
-    ${shortNotice}
-    ${keyPoints}
-    ${sections}
-    ${timeline}
-    ${whatToWatch}
-    ${importanceBlock}
-    <section class="article-section">
-      <h2>Sources</h2>
-      ${sources}
-    </section>
-    <p class="article-disclaimer">The Musk Signal is an independent, unofficial news aggregation project. It is not affiliated with Elon Musk or any company associated with him. AI-generated summaries can contain errors; always consult the linked original reporting.</p>
-  `;
-}
-
-async function boot() {
-  document.getElementById("year").textContent = new Date().getFullYear();
-
-  const params = new URLSearchParams(window.location.search);
-  const id = params.get("id");
-  if (!id) {
-    document.querySelector("#article").innerHTML = "<p>No story selected. <a href='index.html'>Return to the front page</a>.</p>";
-    return;
+  function coverageTable(data, story) {
+    const sources = list(data.sources || story.sources);
+    if (!sources.length) return "<p>No source links were attached to this briefing.</p>";
+    return `<div class="coverage-table" role="table" aria-label="Outlets covering this story">${sources.map(source => {
+      const url = safeHttpUrl(source.url);
+      if (!url) return "";
+      const lean = source.lean || "Unrated";
+      const detail = source.framing_note || source.title || "";
+      return `<a class="coverage-row" role="row" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
+        <span class="cr-name" role="cell"><b>${esc(source.publisher || "Original reporting")}</b>${source.note ? `<small>${esc(source.note)}</small>` : ""}</span>
+        <span class="cr-lean" role="cell"><span class="lean-pill ${leanClass(lean)}">${esc(leanText(lean))}</span>${source.tone ? `<span class="tone-tag">${esc(source.tone)}</span>` : ""}</span>
+        <span class="cr-detail" role="cell">${esc(detail)}</span>
+        <span class="cr-open" role="cell" aria-hidden="true">↗</span>
+      </a>`;
+    }).join("")}</div>`;
   }
 
-  try {
-    const indexRes = await fetch("data/news.json", { cache: "no-store" });
-    if (!indexRes.ok) throw new Error("Index unavailable");
-    const index = await indexRes.json();
+  function biasPanel(data, story) {
+    const merged = { ...story, ...data, bias: data.bias || story.bias, coverage: data.coverage || story.coverage };
+    if (!merged.bias || !merged.coverage) {
+      return `<section class="article-callout"><h2>Coverage and bias</h2><p>This story was saved before bias analysis was added, so only its source links are available.</p></section>`;
+    }
+    const bias = merged.bias;
+    const coverage = merged.coverage;
+    const loaded = list(bias.loaded_language);
+    const method = bias.method === "ai"
+      ? "The overall lean and tone are an AI reading of the headlines and excerpts the newsroom collected, so they can be wrong."
+      : "The AI analysis was unavailable for this story, so the lean shown comes only from the outlet ratings below.";
+    return `<section class="bias-panel" aria-labelledby="bias-title">
+      <h2 id="bias-title">Who is covering it, and how</h2>
+      <div class="bias-panel-grid">
+        <div>
+          <div class="bias-kv"><span>Overall lean</span><span class="lean-pill ${leanClass(bias.overall_lean)}">${esc(leanText(bias.overall_lean))}</span></div>
+          <div class="bias-kv"><span>Tone toward Musk</span><b>${esc(bias.tone_toward_musk || "Not assessed")}</b></div>
+          <div class="bias-kv"><span>Analysis confidence</span><b>${esc(bias.confidence || "Low")}</b></div>
+          <div class="bias-kv"><span>Outlets</span><b>${Number(coverage.outlet_count || 0)}</b></div>
+        </div>
+        <div>
+          ${spectrumMarkup(coverage, true)}
+          ${coverage.headline ? `<p class="bias-cover">${esc(coverage.headline)}</p>` : ""}
+        </div>
+      </div>
+      ${bias.framing_note ? `<p class="bias-note"><b>How framing differs.</b> ${esc(bias.framing_note)}</p>` : ""}
+      ${loaded.length ? `<p class="bias-note"><b>Loaded wording spotted.</b> ${loaded.map(p => `<span class="quote">“${esc(p)}”</span>`).join(" ")}</p>` : ""}
+      <p class="method-note">${esc(method)} Outlet leanings are approximate ratings informed by public media-bias sources (AllSides, Ad Fontes Media, Media Bias/Fact Check). They describe an outlet's general positioning, not whether this story is accurate. Outlets that are not in the table are shown as unrated.</p>
+    </section>`;
+  }
+
+  function renderArticle(story, packageData) {
+    const data = packageData || story;
+    const sections = list(data.sections).map(section => {
+      const paragraphs = list(section.paragraphs).map(paragraph => `<p>${esc(paragraph)}</p>`).join("");
+      return paragraphs ? `<section class="article-section"><h2>${esc(section.heading || "Reporting details")}</h2>${paragraphs}</section>` : "";
+    }).join("");
+    const timelineItems = list(data.timeline);
+    const timeline = timelineItems.length ? `<section class="article-section"><h2>Timeline</h2><ol class="timeline">${timelineItems.map(item =>
+      `<li><time>${esc(item.date || "Reported sequence")}</time><p>${esc(item.event || "")}</p></li>`).join("")}</ol></section>` : "";
+    const points = list(data.key_points);
+    const keyPoints = points.length ? `<section class="article-callout"><h2>Key points</h2><ul>${points.map(point => `<li>${esc(point)}</li>`).join("")}</ul></section>` : "";
+    const watch = list(data.what_to_watch);
+    const whatToWatch = watch.length ? `<section class="article-section"><h2>What to watch next</h2><ul>${watch.map(item => `<li>${esc(item)}</li>`).join("")}</ul></section>` : "";
+
+    const fallbackImage = fallbackImageFor({ category: data.category || story.category });
+    const imageUrl = safeImageUrl(data.image_url || story.image_url, story);
+    const imageCredit = data.image_credit || story.image_credit || "The Musk Signal artwork";
+    const imageSource = safeHttpUrl(data.image_source_url || story.image_source_url);
+    const caption = imageSource ? `Image: ${esc(imageCredit)} · <a href="${esc(imageSource)}" target="_blank" rel="noopener noreferrer">Image source ↗</a>` : `Image: ${esc(imageCredit)}`;
+    const intro = data.summary || story.summary || story.dek || "No summary is available for this archived item.";
+    const hasBrief = list(data.sections).length > 0;
+    const title = data.title || story.title || "Untitled briefing";
+
+    document.title = `${title} — The Musk Signal`;
+    document.querySelector("#article").innerHTML = `
+      <div class="article-kicker">${esc(data.category || story.category || "Musk watch")} · ${esc(dateFmt(data.published_at || story.published_at, true))}</div>
+      <h1>${esc(title)}</h1>
+      <p class="article-deck">${esc(data.dek || story.dek || intro)}</p>
+      <div class="article-byline"><span>The Musk Signal editorial desk</span><span>Assessment: ${esc(data.confidence || story.confidence || "Developing")}</span>${data.word_count ? `<span>${Number(data.word_count).toLocaleString()} words</span>` : ""}</div>
+      <figure class="article-image"><img src="${esc(imageUrl)}" alt="${esc(title)}" loading="eager" decoding="async" fetchpriority="high" onerror="this.onerror=null;this.src='${fallbackImage}'"><figcaption>${caption}</figcaption></figure>
+      <section class="article-intro"><p>${esc(intro)}</p></section>
+      ${biasPanel(data, story)}
+      ${data.why_it_matters || story.why_it_matters ? `<section class="article-callout"><h2>Why it matters</h2><p>${esc(data.why_it_matters || story.why_it_matters)}</p></section>` : ""}
+      ${sections}${timeline}${keyPoints}${whatToWatch}
+      ${hasBrief ? "" : `<div class="article-callout"><h2>Short briefing</h2><p>There was not enough source text to write a full briefing for this story. Open the outlets below for the original reporting.</p></div>`}
+      <section class="article-section"><h2>Outlets and sources</h2>${data.corroboration_note || story.corroboration_note ? `<p class="editorial-note">${esc(data.corroboration_note || story.corroboration_note)}</p>` : ""}${coverageTable(data, story)}</section>
+      <p class="article-disclaimer">Editorial note: this is an AI-assisted synthesis of the linked reporting, not a reproduction of any publisher's article. It may omit context or contain errors, so follow the original sources for full reporting. “Corroborated” means at least two distinct publishers reported the story; it is not a guarantee of truth.</p>`;
+  }
+
+  async function loadArticle() {
+    const id = new URLSearchParams(window.location.search).get("id");
+    if (!id) throw new Error("No story ID was provided in this link.");
+    const indexResponse = await fetch(`data/news.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!indexResponse.ok) throw new Error("The story archive is not available right now.");
+    const index = await indexResponse.json();
     const stories = Array.isArray(index.stories) ? index.stories : [];
-    const story = stories.find(s => String(s.id || s.url || s.title) === id);
+    const story = stories.find(item => String(item.id || item.url || item.title || "") === id);
+    if (!story) throw new Error("This story is not in the current archive.");
 
-    if (!story) {
-      document.querySelector("#article").innerHTML = "<p>Story not found. <a href='index.html'>Return to the front page</a>.</p>";
-      return;
-    }
-
-    let packageData = null;
-    if (story.article_path) {
+    let packageData = story;
+    const articlePath = String(story.article_path || "");
+    if (/^data\/articles\/[a-f0-9]{8,40}\.json$/.test(articlePath)) {
       try {
-        const pkgRes = await fetch(story.article_path, { cache: "no-store" });
-        if (pkgRes.ok) packageData = await pkgRes.json();
-      } catch (_) { /* fall back to index data */ }
+        const response = await fetch(`${articlePath}?v=${Date.now()}`, { cache: "no-store" });
+        if (response.ok) packageData = await response.json();
+      } catch (_) { /* the index entry is a usable fallback */ }
     }
-
     renderArticle(story, packageData);
-  } catch (err) {
-    console.error(err);
-    document.querySelector("#article").innerHTML = "<p>Unable to load this briefing. <a href='index.html'>Return to the front page</a>.</p>";
+    window.muskSignalTrack?.("article_view", "/article.html", story.id || id);
   }
-}
 
-boot();
+  document.querySelector("#year").textContent = new Date().getFullYear();
+  loadArticle().catch(() => {
+    document.querySelector("#article").innerHTML = `<div class="article-kicker">Briefing unavailable</div><h1>This story is temporarily unavailable.</h1><p class="article-deck">It may have rolled out of the archive, or the site is mid-update. Return to the front page and try again shortly.</p><a class="back-link" href="index.html#latest">← Back to the front page</a>`;
+  });
+})();
