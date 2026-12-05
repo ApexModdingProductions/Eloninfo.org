@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T21:06:49.466394+00:00",
+  "generated_at": "2026-12-05T05:00:26.790043+00:00",
   "timezone": "America/New_York",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
   "fallback_model": "nvidia/nemotron-3-super-120b-a12b",
   "reasoning_effort": "high",
   "ai_status": "ok",
-  "ai_stories_this_run": 7,
+  "ai_stories_this_run": 2,
   "stories": [
     {
       "id": "0c2a70b2afa502ad",
@@ -15,7 +15,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 84.99,
+      "rank_score": 79.67,
       "corroboration_note": "All outlets agree that Tesla received partial approval and launched a hands-on assisted-driving product in China. They also concur on the AI4 hardware requirement and the May name change to Tesla Assisted Driving. Specific details such as the exact price, the number of eligible configurations, and which features are missing come mainly from Electrek and Bloomberg and are not repeated across every report.",
       "why_it_matters": "The rollout marks Tesla's first major deployment of its advanced driver-assistance system in China, one of its most important markets. The limited, hands-on nature of the approval indicates that fully autonomous operation remains distant.",
       "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
@@ -141,6 +141,108 @@
       ]
     },
     {
+      "id": "dbc25193eb66a3e6",
+      "title": "Hillary Clinton Says She Looks Forward to Prosecuting Elon Musk and DOGE Staffers",
+      "dek": "Former Secretary of State Hillary Clinton said she anticipates legal prosecution for Elon Musk and his Department of Government Efficiency team.",
+      "summary": "Hillary Clinton said she looks forward to the prosecution of Elon Musk and his DOGE staffers, whom she called 'Muskrats,' if laws were broken during the government spending overhaul. Speaking with podcaster Kara Swisher, Clinton suggested Musk and his team could face legal scrutiny. The remarks were reported by New York Post and Fox News on December 5, 2026.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 70,
+      "rank_score": 75.88,
+      "corroboration_note": "Both outlets agree that Clinton anticipates prosecution of Musk and DOGE staffers and used the term 'Muskrats.' What is uncertain is whether any specific laws were allegedly broken, whether an investigation exists, or what conduct Clinton was referencing.",
+      "why_it_matters": "The comments highlight ongoing political and legal scrutiny of Musk's role in the federal Department of Government Efficiency and its spending overhaul. They also suggest that prominent Democrats are framing DOGE's work as potentially unlawful.",
+      "url": "https://nypost.com/2026/12/04/us-news/hillary-clinton-rips-elon-musks-doge-tenure-says-she-looks-forward-to-him-being-prosecuted/",
+      "published_at": "2026-12-05T00:28:08+00:00",
+      "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/400/226/NYPD-PARK-EAST-2025-1.jpg?ve=1&tl=1",
+      "image_source_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/400/226/NYPD-PARK-EAST-2025-1.jpg?ve=1&tl=1",
+      "image_credit": "Fox News",
+      "article_path": "data/articles/dbc25193eb66a3e6.json",
+      "word_count": 264,
+      "updated_at": "2026-12-05T05:01:18.756713+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 1,
+          "Right": 1,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 50,
+          "Right": 50
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 0,
+          "Right-leaning": 2
+        },
+        "covered_most_by": "Right-leaning",
+        "outlet_lean": "Right",
+        "outlet_lean_score": 1.5,
+        "top_outlets": [
+          {
+            "publisher": "New York Post",
+            "lean": "Lean Right"
+          },
+          {
+            "publisher": "Fox News",
+            "lean": "Right"
+          }
+        ],
+        "headline": "Right-leaning outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Lean Right",
+        "lean_basis": "ai",
+        "outlet_lean": "Right",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "The two headlines are near-identical and wire-style, focusing on Clinton's anticipation of prosecution rather than independent analysis. Because both outlets are right-leaning and lead with a Democratic figure threatening Musk, the coverage carries a Lean Right emphasis, though the outlets themselves do not endorse the prosecution call.",
+        "loaded_language": [
+          "condemned Elon Musk and DOGE",
+          "Muskrats",
+          "looks forward to him being prosecuted"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "New York Post",
+            "tone": "Neutral",
+            "note": "Reports Clinton's prosecution comments and use of 'Muskrats' without endorsing them."
+          },
+          {
+            "publisher": "Fox News",
+            "tone": "Neutral",
+            "note": "Highlights Clinton's anticipation of legal scrutiny and her condemnation of Musk and DOGE."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/04/us-news/hillary-clinton-rips-elon-musks-doge-tenure-says-she-looks-forward-to-him-being-prosecuted/",
+          "publisher": "New York Post",
+          "lean": "Lean Right",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.foxnews.com/media/hillary-clinton-looks-forward-prosecution-elon-musk-muskrats-doge",
+          "publisher": "Fox News",
+          "lean": "Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWRxaWJKWG5XNGVGdW1hMUFBRGRhUTNuQ1RSZzZaMHhGREkwQnJGd2xyMDNfdU9RWWhGSXJLR2RfblpHY2FZOHFlZ3pjX1kyMkJUWF9vM1B0UTNaT2ExUjBsUDFjNW9BV0llQ0FVVzdBc1F2STk4VDZsYmFFOUdpWkM1ZU45MUZELTJZQkQwYUtfXzhkWkNXSnlyMA?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-05T05:01:19.733837+00:00"
+    },
+    {
       "id": "64d3d47a0b84c707",
       "title": "Musk Addresses Shareholders as Outlets Differ on Cybertruck, SpaceX and Legal Reaction",
       "dek": "Elon Musk spoke at Tesla's 2026 shareholder meeting, but coverage split between product debates, a SpaceX deal, and reported legal unease.",
@@ -148,7 +250,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 78.72,
+      "rank_score": 72.72,
       "corroboration_note": "All three outlets agree Musk attended and spoke at Tesla's 2026 shareholder meeting. They diverge on what he emphasized: Bloomberg says he avoided SpaceX deal talk, TESLARATI says he debated Cybertruck versus Cybercab, and Electrek implies legal anxiety without specifying the trigger. No outlet provides a full transcript or direct quotes.",
       "why_it_matters": "The meeting touched on Tesla's vehicle roadmap and potential corporate ties to SpaceX, both of which could affect investor confidence and Tesla's strategic direction.",
       "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
@@ -263,7 +365,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 77.22,
+      "rank_score": 71.86,
       "corroboration_note": "Both outlets agree that the FCC authorized SpaceX to deploy up to 1 million satellites for Starmind and that the project involves orbital AI data centers. Yahoo Finance supplies technical details about power and cooling, while CNBC emphasizes a Bernstein analyst claim that shares could nearly double. The launch timeline, costs, and whether the share-price projection will materialize remain uncertain.",
       "why_it_matters": "It marks a regulatory milestone for Musk's plan to move AI computing off-world, potentially easing pressure on Earth's power grids and land use. If realized, it would give SpaceX a new revenue stream in the booming AI infrastructure market.",
       "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
@@ -365,7 +467,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 73.53,
+      "rank_score": 67.71,
       "corroboration_note": "The outlets agree only that the Cybertruck is the subject of December 4, 2026 coverage. Teslarati reports a confirmed v2; the Times supplies no text, so its position is unknowable beyond the headline. The nature of the v2 surprise is undisclosed.",
       "why_it_matters": "A confirmed v2 suggests Tesla is continuing the Cybertruck program, but the lack of details and the contrasting headlines leave the vehicle's actual status uncertain.",
       "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
@@ -467,7 +569,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 58,
-      "rank_score": 68.34,
+      "rank_score": 63.17,
       "corroboration_note": "Both outlets agree that SpaceX launched a Falcon 9 from Florida carrying Earth-observing satellites. What is uncertain or disputed includes the identity and purpose of the mystery spacecraft, the exact launch time and orbit, and whether the two reports explicitly describe the identical mission.",
       "why_it_matters": "The 126th Falcon 9 flight underscores SpaceX's high launch cadence, while the undisclosed spacecraft adds uncertainty about the mission's full purpose.",
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
@@ -561,6 +663,125 @@
       ]
     },
     {
+      "id": "b3fc042977544d6e",
+      "title": "Musk Says Bitcoin Faces No Immediate AI Risk as Crypto Market Falls",
+      "dek": "Elon Musk downplayed AI-related risks to Bitcoin and voiced confidence in its long-term future amid a sharp cryptocurrency sell-off.",
+      "summary": "Elon Musk sought to reassure cryptocurrency investors, saying AI and superintelligence pose no immediate risk to bank accounts or digital assets. His comments came as Bitcoin fell sharply amid fears that AI and quantum computing could compromise cryptography. Speaking at Tesla’s shareholder meeting and on X, Musk defended Bitcoin’s long-term prospects and called it “extremely good engineered scarcity.”",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 62.73,
+      "corroboration_note": "All three outlets agree Musk expressed confidence in Bitcoin’s long-term future and downplayed immediate AI-related risk. They disagree on timing—Yahoo says Friday, Bitcoin Magazine says Thursday—and on venue, citing an X post versus a Tesla shareholder meeting. The severity of the sell-off is also described inconsistently.",
+      "why_it_matters": "Musk’s comments carry outsized influence over cryptocurrency markets, and his intervention comes amid growing investor anxiety about AI and quantum computing threats to digital-asset security.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
+      "published_at": "2026-12-03T23:10:11+00:00",
+      "image_url": "assets/news/b3fc042977544d6e.webp",
+      "image_source_url": "https://bitcoinmagazine.com/wp-content/uploads/2025/12/Elon-Musk-Calls-Bitcoin-a-‘Fundamental-And-‘Physics-Based-Currency.jpg",
+      "image_credit": "Bitcoin Magazine",
+      "article_path": "data/articles/b3fc042977544d6e.json",
+      "word_count": 259,
+      "updated_at": "2026-12-05T05:01:18.755454+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 2
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          },
+          {
+            "publisher": "The Block",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Bitcoin Magazine",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "Coverage is largely wire-style and fact-driven, with no clear partisan slant. Yahoo and The Block use nearly identical headlines, suggesting shared sourcing, while Bitcoin Magazine emphasizes Musk’s praise of Bitcoin’s design.",
+        "loaded_language": [
+          "No Immediate Risk",
+          "Crypto Security Fears Mount",
+          "Despite Crash",
+          "extremely good engineered scarcity"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Reports Musk’s X reassurance alongside market sell-off figures without editorial judgment."
+          },
+          {
+            "publisher": "The Block",
+            "tone": "Neutral",
+            "note": "Headline mirrors wire-style facts; no excerpt provided to assess deeper slant."
+          },
+          {
+            "publisher": "Bitcoin Magazine",
+            "tone": "Favorable",
+            "note": "Highlights Musk’s praise of Bitcoin’s design and frames his comments as a vote of confidence despite the crash."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWU5XeVZhQmhzUUhPRkdiVXo3MWJWRFphd2x4UWxYeENhUTQ1SDBnZ3lqMGRfVGp6aEZVcEtqSnU3WUFxMnBjMjBPcURpS2JDYWZ5Y21XMWp0bWtEd3NrMV9XTjV0U09mRkw1S0JsYmhFWkNLOGtKWTBqZFBpenhmRExjN3M4el9GZ043aU5tMUtNNE1Ua2o5Qw?oc=5"
+        },
+        {
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+          "publisher": "The Block",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUU1ERHo2NGxtbjJwQUlEcVJwUUMwTERNbFRzM2ZLVTlDX0txRm01cXByZGE3QXBfcHRPenNOYVM0dW9oNFBxME5BNDI5SjJMbGluVXRJT1B6RDl1b1lrYkRXMWNVWVExNGdsTmNNdUptZGFtYzlyS3VwNTQ2LXNDUGcwMnlrVkY5RmJGRlpzblpOdzFoak9SSFAzekdJRmE4NzJ4WUpFaGN5R3JfenZ1a0lsSEJQSlpwOUZMQ0h0YVJMd0NSN29lMFRWaXZWb0QtdDdJ?oc=5"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+          "publisher": "Bitcoin Magazine",
+          "lean": "Unrated",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mX08zREZWcHdLSjZMNUE2aGNWOC0xeGVDT1NFTXB5U3ViNkUtS1dEZ2dFYVhLN09ZaVNsd2lhZlhWUmxjdDVWUUo0bENnSE1QYTg2SVVNRE82Ym9maklCNkZMSW5kemRqbUlPZjZUVU14VUdaT0E?oc=5"
+        }
+      ]
+    },
+    {
       "id": "8b9f76efdca7a74e",
       "title": "Tesla Shareholders Met Musk but Heard Nothing on SpaceX Merger",
       "dek": "Elon Musk did not address a potential SpaceX merger at Thursday's Tesla shareholder meeting, leaving investors focused instead on robotaxis and long-term visions.",
@@ -568,7 +789,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 65.29,
+      "rank_score": 61.4,
       "corroboration_note": "Both outlets agree Musk did not discuss the SpaceX merger and that shareholders were disappointed. They disagree on characterization: The Verge frames the session as fawning and cites a $3.7 trillion valuation and gag order, while Yahoo Finance reports the silence factually. The merger's existence, value, and terms remain unconfirmed.",
       "why_it_matters": "The silence leaves a potentially transformative corporate combination unresolved, while the shareholder focus on robotaxis shows where investor attention is actually concentrated.",
       "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
@@ -672,7 +893,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 42,
-      "rank_score": 63.7,
+      "rank_score": 58.74,
       "corroboration_note": "All three outlets agree Musk called the hearing 'fake' and quoted his X post. Business Insider and Forbes confirm Huang was interrupted during the hearing. It is uncertain which senators participated, what the hearing covered, or who the 'handful of tech figures' defending Huang are.",
       "why_it_matters": "The exchange highlights Musk's willingness to publicly defend fellow tech leaders and criticize congressional oversight. It also signals his openness to turning a potential congressional appearance into a media spectacle.",
       "url": "https://www.businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12",
@@ -784,10 +1005,12 @@
       ]
     }
   ],
-  "new_packages_this_run": 7,
-  "archive_count": 7,
+  "new_packages_this_run": 2,
+  "archive_count": 9,
   "lead_story_id": "0c2a70b2afa502ad",
-  "edition_slots": [],
+  "edition_slots": [
+    "2026-12-05-00"
+  ],
   "front_page_minimum": 7,
   "front_page_maximum": null
 }
