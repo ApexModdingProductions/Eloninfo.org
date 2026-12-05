@@ -1,85 +1,78 @@
 {
   "id": "09116fb537cb5143",
-  "title": "Musk Confirms Cybertruck v2 as Outlets Offer Contrasting Frames",
-  "dek": "Elon Musk has confirmed a second-generation Cybertruck, but the two available reports frame the vehicle's future very differently.",
-  "summary": "Elon Musk confirmed that Tesla will produce a Cybertruck v2, according to Teslarati, which said the concept will surprise readers. The New York Times published a piece headlined \"What Was the Cybertruck?\" without supplying article text in the report. The coverage differs sharply on whether the electric pickup is an ongoing program or a finished chapter.",
+  "title": "Musk Confirms Tesla Cybertruck v2, but Details Remain Unclear",
+  "dek": "Elon Musk has confirmed a second-generation Cybertruck, while coverage differs on whether the original vehicle’s era is ending.",
+  "summary": "Elon Musk confirmed that Tesla will release a Cybertruck v2, according to Teslarati, though no specifications or timing were provided. The New York Times ran a past-tense headline asking “What Was the Cybertruck?” without supplying an excerpt. The reports agree a second version is coming but differ sharply in tone and emphasis.",
   "category": "Tesla",
   "confidence": "Corroborated",
-  "importance_score": 60,
-  "corroboration_note": "The outlets agree only that the Cybertruck is the subject of December 4, 2026 coverage. Teslarati reports a confirmed v2; the Times supplies no text, so its position is unknowable beyond the headline. The nature of the v2 surprise is undisclosed.",
-  "why_it_matters": "A confirmed v2 suggests Tesla is continuing the Cybertruck program, but the lack of details and the contrasting headlines leave the vehicle's actual status uncertain.",
+  "importance_score": 55,
+  "corroboration_note": "Both outlets report that Musk confirmed a Cybertruck v2. They do not agree on what it means: Teslarati treats it as forthcoming product news, while the NYT headline treats the original Cybertruck as a past phenomenon. No technical details, dates, or quotes from Musk are available in the supplied text.",
+  "why_it_matters": "The Cybertruck is Tesla’s most polarizing vehicle, so any successor signals how the company plans to address production, design, or demand challenges. However, no specifications or timing were provided in the supplied reports.",
   "sections": [
     {
-      "heading": "Musk's Confirmation",
+      "heading": "What Was Reported",
       "paragraphs": [
-        "Teslarati reported on December 4, 2026 that Elon Musk confirmed Tesla will release a Cybertruck v2. The outlet characterized the announcement as unexpected, saying the idea behind the new version would surprise readers. It did not say what form the surprise would take.",
-        "The report did not include details about the vehicle's design, specifications, production timeline, or price. It also did not quote Musk directly beyond the confirmation itself, nor did it explain how v2 would differ from the first-generation truck."
+        "Teslarati reported on December 4 that CEO Elon Musk confirmed Tesla will release a Cybertruck v2, adding that the entire idea will surprise people. The outlet’s snippet did not include specifications, a launch date, pricing, or a description of what will change from the current model. It also listed unrelated Tesla stories about driver-assistance approval in China and an Austin robotaxi geofence expansion. The New York Times published on December 5 with the headline “What Was the Cybertruck?” and supplied no article text, excerpt, or snippet."
       ]
     },
     {
-      "heading": "The New York Times Frame",
+      "heading": "How Outlets Framed It",
       "paragraphs": [
-        "The New York Times published a piece the same morning under the headline \"What Was the Cybertruck?\" No snippet or article text accompanied the report in the material provided.",
-        "Because the Times text is absent, it is impossible to determine whether the article is critical, nostalgic, or analytical. The headline alone uses past tense, which contrasts with Teslarati's forward-looking announcement."
+        "Teslarati’s framing is promotional and forward-looking, presenting Musk’s confirmation as news that defies expectations and appeals to Tesla enthusiasts. The Times’ past-tense phrasing treats the Cybertruck as a finished or historical subject, which can read as skeptical, elegiac, or simply retrospective. Because the Times provided no body text, it is impossible to tell whether the article is critical, nostalgic, or purely analytical. The two outlets therefore emphasize opposite timeframes: one looks ahead to a new version, the other looks back at the original."
       ]
     },
     {
-      "heading": "Points of Agreement and Dispute",
+      "heading": "What Is Unknown",
       "paragraphs": [
-        "Both outlets are addressing the Cybertruck's future on the same day, but they draw opposite impressions. Teslarati presents a confirmed sequel as news, while the Times headline treats the original vehicle as a subject of retrospectives, suggesting one outlet sees a future and the other sees a legacy.",
-        "No independent confirmation of Musk's statement appears in the supplied material beyond Teslarati's report, and no technical details about v2 are available from either source. The current Cybertruck's production status is also not addressed."
-      ]
-    },
-    {
-      "heading": "Other Headlines on the Same Page",
-      "paragraphs": [
-        "The Teslarati page excerpt also listed other Tesla headlines, including partial approval for Tesla Assisted Driving in China and an expansion of the Austin Robotaxi geofence. Those items are separate from the Cybertruck v2 report and are not described in detail. They appear to be navigation links or related stories on the same page rather than evidence about the Cybertruck v2."
+        "The reports leave several questions unanswered: what Cybertruck v2 will look like, when it might arrive, whether the current model will continue to be sold, and what the Times article actually argues. Neither report quotes Musk directly or describes the design changes he hinted at. Readers should treat the confirmation of a second version as real but treat all specifics as absent from the supplied coverage."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Elon Musk confirmed Tesla will have a Cybertruck v2",
-    "Teslarati said the v2 idea will surprise readers",
-    "The New York Times ran a headline asking \"What Was the Cybertruck?\"",
-    "No design, timing, or pricing details for v2 were provided"
+    "Elon Musk confirmed Tesla will produce a Cybertruck v2.",
+    "Teslarati says the v2 concept will surprise people.",
+    "The New York Times framed the story with a past-tense headline: “What Was the Cybertruck?”",
+    "No specifications, pricing, launch date, or direct quotes were reported."
   ],
   "what_to_watch": [
-    "Official Tesla specifications or launch timing for Cybertruck v2",
-    "Whether Tesla comments on the New York Times framing or the original Cybertruck's future"
+    "Official Tesla announcement of Cybertruck v2 specifications.",
+    "Whether Tesla discontinues or updates the current Cybertruck.",
+    "Further reporting from The New York Times on its retrospective angle."
   ],
   "sources": [
     {
-      "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-      "publisher": "TESLARATI",
-      "domain": "teslarati.com",
-      "lean": "Unrated",
-      "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
-      "published_at": "2026-12-04T19:21:40+00:00",
-      "note": "Tesla-focused fan/news site",
-      "tone": "Favorable",
-      "framing_note": "Headline presents Musk's confirmation as exciting and unexpected, using promotional language."
-    },
-    {
-      "url": "https://www.nytimes.com/international/section/magazine?page=6",
+      "url": "https://www.nytimes.com/section/magazine?page=7",
       "publisher": "The New York Times",
       "domain": "nytimes.com",
       "lean": "Lean Left",
       "title": "What Was the Cybertruck?",
-      "published_at": "2026-12-04T05:32:58+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ucTJoYTZJa1ZjY0hfVTdsVEJjaU1fMVgyc3U2VEItQ191OThyQW85WUVWcGtRX1B3M05LTFd0SWtDVjBWUml4MUJVdjZUamMtcTNYR0NITDJma3hJRHl1emJGenN6b2tqWTZGVkFB?oc=5",
+      "published_at": "2026-12-05T14:32:27+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yVUh2T3FXVVZ2SV8zMnZCUzhKTy1nRE5oWEM5aC1lLWktdkI1UzJUQi15M2d0UUlFRDVRTWRieTBKWlVfQ1pMOUlOMWlhZXpmRGJGa3FSbmp5cGM?oc=5",
       "tone": "Critical",
-      "framing_note": "Headline phrases the Cybertruck in past tense, implying the vehicle may be over or failed."
+      "framing_note": "Past-tense headline treats Cybertruck as a finished subject, implying skepticism about its legacy."
+    },
+    {
+      "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
+      "publisher": "Teslarati",
+      "domain": "teslarati.com",
+      "lean": "Unrated",
+      "title": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
+      "published_at": "2026-12-04T19:40:10+00:00",
+      "note": "Tesla-focused fan/news site",
+      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2ZwbGhMWi1GT1BvRktyRTJZb1JVNWtDam4xbzlIU0wtYlh4WURld1RIS2NzaUNNTUt3bDR6NExYSlVRemtYZ3ozZllHOEZMcEpwTzdyOWhNYllOWlVNckVtdGEyeW9RZjUyazNxZUZhS0VjMHNFM01nazJXSk94ZEtuaWN4ZWNJMzlwQ3hn?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Promotional headline presents Musk’s confirmation as surprising and positive news for Tesla fans."
     }
   ],
-  "url": "https://www.teslarati.com/elon-musk-confirms-tesla-cybertruck-v2-isnt-what-you-think/",
-  "published_at": "2026-12-04T19:21:40+00:00",
+  "url": "https://www.nytimes.com/section/magazine?page=7",
+  "published_at": "2026-12-04T19:40:10+00:00",
   "image_url": "assets/news/09116fb537cb5143.webp",
   "image_source_url": "https://www.teslarati.com/wp-content/uploads/2025/04/tesla-cybertruck-cybercab-logo-scaled.jpeg",
-  "image_credit": "TESLARATI",
-  "word_count": 284,
-  "generated_at": "2026-12-04T21:09:27.302013+00:00",
-  "updated_at": "2026-12-04T21:09:27.302013+00:00",
+  "image_credit": "Teslarati",
+  "word_count": 235,
+  "generated_at": "2026-12-05T17:02:14.252465+00:00",
+  "updated_at": "2026-12-05T17:02:14.252465+00:00",
   "coverage": {
     "outlet_count": 2,
     "rated_count": 1,
@@ -108,39 +101,38 @@
     "outlet_lean_score": -1.0,
     "top_outlets": [
       {
-        "publisher": "TESLARATI",
-        "lean": "Unrated"
-      },
-      {
         "publisher": "The New York Times",
         "lean": "Lean Left"
+      },
+      {
+        "publisher": "Teslarati",
+        "lean": "Unrated"
       }
     ],
     "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
   },
   "bias": {
-    "overall_lean": "Center",
+    "overall_lean": "Balanced",
     "lean_basis": "ai",
     "outlet_lean": "Lean Left",
     "tone_toward_musk": "Mixed",
     "confidence": "Medium",
-    "framing_note": "Teslarati frames the news as a promotional, forward-looking confirmation with a surprise element. The New York Times headline treats the Cybertruck in the past tense, suggesting divergent editorial emphasis rather than a shared political slant.",
+    "framing_note": "The New York Times uses a past-tense, retrospective headline (“What Was the Cybertruck?”) that treats the vehicle as a finished subject, while Teslarati uses forward-looking promotional language (“confirms,” “surprise you”) to present v2 as exciting news. The outlets differ on emphasis rather than sharing a consistent political slant.",
     "loaded_language": [
-      "confirms Tesla Cybertruck v2",
+      "What Was the Cybertruck?",
       "isn’t what you think",
-      "surprise you",
-      "What Was the Cybertruck?"
+      "surprise you"
     ],
     "outlet_framing": [
       {
-        "publisher": "TESLARATI",
-        "tone": "Favorable",
-        "note": "Headline presents Musk's confirmation as exciting and unexpected, using promotional language."
-      },
-      {
         "publisher": "The New York Times",
         "tone": "Critical",
-        "note": "Headline phrases the Cybertruck in past tense, implying the vehicle may be over or failed."
+        "note": "Past-tense headline treats Cybertruck as a finished subject, implying skepticism about its legacy."
+      },
+      {
+        "publisher": "Teslarati",
+        "tone": "Favorable",
+        "note": "Promotional headline presents Musk’s confirmation as surprising and positive news for Tesla fans."
       }
     ],
     "method": "ai",
@@ -148,6 +140,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 73.53,
+  "rank_score": 58.38,
   "article_path": "data/articles/09116fb537cb5143.json"
 }
