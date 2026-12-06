@@ -1,51 +1,49 @@
 {
   "id": "d6d22609c3e2b586",
-  "title": "Elon Musk's Father Hospitalized in Rome After Suspected Mini-Stroke",
-  "dek": "Errol Musk, 80, is in intensive care at Policlinico Umberto I in Rome following a suspected transient ischemic attack, hospital officials say.",
-  "summary": "Errol Musk, the 80-year-old father of Elon Musk, was admitted to intensive care at a Rome hospital on Saturday after a suspected mini-stroke. He underwent CT angiography and MRI scans and remains under observation, with officials saying his life is not in danger.",
+  "title": "Elon Musk’s Father Hospitalized in Rome After Suspected Mini-Stroke",
+  "dek": "Errol Musk, 80, is in intensive care at a Rome hospital following a suspected transient ischemic attack, according to a hospital spokesperson.",
+  "summary": "Errol Musk, the 80-year-old father of Elon Musk, was admitted to intensive care in Rome on Saturday after a suspected mini-stroke. He underwent CT angiography and MRI scans and remains under observation, with doctors saying his life is not in danger.",
   "category": "Other",
   "confidence": "Corroborated",
-  "importance_score": 30,
-  "corroboration_note": "All outlets agree that Errol Musk was hospitalized in Rome on Saturday with a suspected mini-stroke and is in intensive care but not in danger. What is uncertain is his longer-term prognosis, whether Elon Musk has commented, and whether additional medical details will be released.",
-  "why_it_matters": "The story concerns the family of a prominent business figure but has no direct bearing on Tesla, SpaceX, or xAI operations.",
+  "importance_score": 35,
+  "corroboration_note": "All three outlets agree that Errol Musk was admitted to intensive care in Rome after a suspected mini-stroke and that his life is not in danger. What remains uncertain is whether the suspected diagnosis is confirmed and whether Elon Musk will comment publicly.",
+  "why_it_matters": "The story concerns a close family member of one of the world’s most prominent business figures, though it has no direct bearing on Tesla, SpaceX, or xAI operations.",
   "sections": [
     {
-      "heading": "Hospital Admission in Rome",
+      "heading": "Hospitalization in Rome",
       "paragraphs": [
-        "Errol Musk, 80, was admitted to intensive care at Policlinico Umberto I in Rome on Saturday after suffering what doctors suspect was a transient ischemic attack, commonly described as a mini-stroke. A spokesperson for the hospital confirmed the admission, saying Musk was taken to the emergency department and then placed in the facility's neurological intensive care unit."
+        "Errol Musk, the 80-year-old father of Elon Musk, was admitted to intensive care at a Rome hospital on Saturday after suffering what doctors suspect was a transient ischemic attack, commonly known as a mini-stroke. He entered through the emergency department and was placed in the neurological intensive care unit at Policlinico Umberto I, according to a hospital spokesperson."
       ]
     },
     {
-      "heading": "Tests and Condition",
+      "heading": "Tests and condition",
       "paragraphs": [
-        "The 80-year-old underwent a CT angiography scan and an MRI examination and remains under observation, according to hospital officials. A spokesperson said his life was not in danger, though the reports provided no detailed prognosis or timeline for his release."
+        "The patient underwent a CT angiography scan and an MRI examination and remained under observation. Hospital spokesperson Maria D'Amico told Reuters that his life was not in danger. The reports did not provide a confirmed final diagnosis beyond the suspected mini-stroke, nor did they say how long he is expected to remain in the hospital."
       ]
     },
     {
-      "heading": "Reporting Across Outlets",
+      "heading": "Reporting timeline",
       "paragraphs": [
-        "CNN, the New York Post, and Reuters published substantially the same account, all drawing on the hospital's statement. CNN attributed details to hospital spokesperson Maria D'Amico, who spoke to Reuters. The New York Post presented the item alongside celebrity and entertainment coverage, while Reuters and CNN used straightforward news framing without commentary on Elon Musk's businesses."
+        "Reuters published first on December 5, 2026, at 14:43 UTC, with CNN and the New York Post following later that afternoon. All three outlets relied on the same hospital spokesperson and described the same sequence: emergency admission, intensive care, imaging tests, and continued observation. The New York Post framed the item within its celebrity-news section, while CNN and Reuters presented it as general news. None reported a public comment from Elon Musk."
       ]
     },
     {
-      "heading": "Connection to Elon Musk",
+      "heading": "What the outlets share",
       "paragraphs": [
-        "The reports identify Errol Musk as the father of Elon Musk, who leads Tesla and SpaceX and owns X. None of the supplied excerpts include a statement from Elon Musk or any response from his companies concerning his father's hospitalization, and no family members beyond Errol were mentioned. The coverage focuses entirely on the elder Musk's health rather than on any corporate developments."
+        "Despite different ownership and audience reputations, the three reports are nearly indistinguishable in substance. Each leads with the hospitalization, cites the suspected mini-stroke, names the Rome hospital, and repeats the spokesperson’s statement that there is no immediate threat to his life. No outlet speculated on the cause or on potential effects for Musk’s businesses."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Errol Musk, 80, was admitted to intensive care in Rome on Saturday",
-    "He suffered a suspected transient ischemic attack, or mini-stroke",
-    "He was placed in the neurological ICU at Policlinico Umberto I",
-    "He underwent CT angiography and MRI scans and remains under observation",
-    "Hospital officials said his life is not in danger"
+    "Errol Musk, 80, was admitted to intensive care in Rome on Saturday after a suspected mini-stroke.",
+    "He was treated at Policlinico Umberto I in the neurological intensive care unit.",
+    "He underwent CT angiography and MRI scans and remains under observation.",
+    "A hospital spokesperson said his life was not in danger."
   ],
   "what_to_watch": [
-    "Any update on Errol Musk's condition or discharge from the hospital",
-    "Whether Elon Musk or his companies issue a public statement",
-    "Further medical details from Policlinico Umberto I"
+    "Confirmation of the suspected diagnosis or a more specific medical update.",
+    "Any public statement from Elon Musk regarding his father’s condition."
   ],
   "sources": [
     {
@@ -56,7 +54,7 @@
       "title": "Elon Musk’s father Errol suffers suspected mini-stroke, hospitalized in Rome",
       "published_at": "2026-12-05T16:47:24+00:00",
       "tone": "Neutral",
-      "framing_note": "Uses 'suffers' in headline; otherwise matches wire facts and places item in celebrity news context."
+      "framing_note": "Headline mirrors wire report; no editorializing beyond standard celebrity-news framing."
     },
     {
       "url": "https://www.cnn.com/2026/12/05/europe/errol-musk-italy-hospital-intl",
@@ -67,7 +65,7 @@
       "published_at": "2026-12-05T15:38:08+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5",
       "tone": "Neutral",
-      "framing_note": "Straightforward health report attributing details to a hospital spokesperson and Reuters."
+      "framing_note": "Straightforward attribution to hospital spokesperson and Reuters; no opinion language."
     },
     {
       "url": "https://www.reuters.com/world/europe/elon-musks-father-errol-hospitalised-rome-after-suspected-mini-stroke-2026-12-05/",
@@ -78,7 +76,7 @@
       "published_at": "2026-12-05T14:43:33+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5",
       "tone": "Neutral",
-      "framing_note": "Wire-style factual headline; no excerpt or snippet provided beyond the headline."
+      "framing_note": "Wire-style factual report; concise and attribution-driven."
     }
   ],
   "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
@@ -86,9 +84,9 @@
   "image_url": "assets/news/d6d22609c3e2b586.webp",
   "image_source_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ferrol-musk-south-african-businessman-151090914.jpg?w%3D1024=",
   "image_credit": "New York Post",
-  "word_count": 216,
-  "generated_at": "2026-12-05T17:02:14.251246+00:00",
-  "updated_at": "2026-12-05T17:02:14.251246+00:00",
+  "word_count": 240,
+  "generated_at": "2026-12-06T17:02:34.473349+00:00",
+  "updated_at": "2026-12-06T17:02:34.473349+00:00",
   "coverage": {
     "outlet_count": 3,
     "rated_count": 3,
@@ -137,25 +135,23 @@
     "outlet_lean": "Balanced",
     "tone_toward_musk": "Neutral",
     "confidence": "High",
-    "framing_note": "The headlines are near-identical wire copy, and all three outlets rely on the same hospital statement, leaving little room for divergent framing or political slant.",
-    "loaded_language": [
-      "suffers suspected mini-stroke"
-    ],
+    "framing_note": "The headlines are near-identical wire copy, and all three outlets lead with the same attributed facts without editorializing. There is no meaningful left-right slant in the coverage.",
+    "loaded_language": [],
     "outlet_framing": [
       {
         "publisher": "New York Post",
         "tone": "Neutral",
-        "note": "Uses 'suffers' in headline; otherwise matches wire facts and places item in celebrity news context."
+        "note": "Headline mirrors wire report; no editorializing beyond standard celebrity-news framing."
       },
       {
         "publisher": "CNN",
         "tone": "Neutral",
-        "note": "Straightforward health report attributing details to a hospital spokesperson and Reuters."
+        "note": "Straightforward attribution to hospital spokesperson and Reuters; no opinion language."
       },
       {
         "publisher": "Reuters",
         "tone": "Neutral",
-        "note": "Wire-style factual headline; no excerpt or snippet provided beyond the headline."
+        "note": "Wire-style factual report; concise and attribution-driven."
       }
     ],
     "method": "ai",
@@ -163,6 +159,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 65.29,
+  "rank_score": 51.88,
   "article_path": "data/articles/d6d22609c3e2b586.json"
 }

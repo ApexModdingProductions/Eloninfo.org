@@ -1,0 +1,133 @@
+{
+  "id": "c8aaa6ef0eb5687f",
+  "title": "Tesla Stock-Price Headlines Contain No News Event Details",
+  "dek": "The supplied Reuters and Wall Street Journal items are generic Tesla stock-page headlines with no article text or reported event.",
+  "summary": "The two reports provide only headlines for Tesla stock-price pages, dated December 6 and December 5, 2026 respectively. Neither includes a snippet, article excerpt, or description of a specific occurrence involving Elon Musk or Tesla. Consequently, no substantive news event can be summarized from the provided material.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 10,
+  "corroboration_note": "Both outlets supply only generic Tesla stock-page headlines and offer no shared facts about an event. It is uncertain whether any news event occurred; nothing is presented that can be corroborated or disputed.",
+  "why_it_matters": "Without article text, there is no verifiable event to assess for market or company significance. The headlines alone do not indicate any action by Musk, Tesla, or regulators.",
+  "sections": [
+    {
+      "heading": "Supplied Report Headlines",
+      "paragraphs": [
+        "Reuters published a headline reading “Tesla Inc (TSLA.O) | Stock Price & Latest News” on December 6, 2026. The Wall Street Journal published “Tesla Inc. (TSLA) Stock Price Today - The Wall Street Journal” on December 5, 2026."
+      ]
+    },
+    {
+      "heading": "Missing Event Details",
+      "paragraphs": [
+        "Neither report contains a snippet, article excerpt, or description of a specific news event. No quotes, figures, or actions by Elon Musk or Tesla are present in the supplied material, so no substantive story can be reconstructed from these inputs alone."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Reuters headline identifies a Tesla stock-price page",
+    "Wall Street Journal headline identifies a Tesla stock-price page",
+    "No article text, snippet, or event details were supplied"
+  ],
+  "what_to_watch": [
+    "Whether later reporting reveals a specific Tesla-related news event",
+    "Full article content from either outlet beyond the stock-page headline"
+  ],
+  "sources": [
+    {
+      "url": "https://www.reuters.com/markets/companies/TSLA.O/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "Tesla Inc (TSLA.O) | Stock Price & Latest News",
+      "published_at": "2026-12-06T16:44:23+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVlA5X1VtZkpsMHdqSUN2bm1IWm1lcmFLVjZqaWFMOEd1X2FpRVoxQ05WOUc2VWV0QVZONE5aazJuLWZSTHNNcHlDSHJKcnhtS3dmaUZhU2tGY29JNWc?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline is a generic stock-page title with no evaluative language."
+    },
+    {
+      "url": "https://www.wsj.com/market-data/stock/tsla",
+      "publisher": "The Wall Street Journal",
+      "domain": "wsj.com",
+      "lean": "Center",
+      "title": "Tesla Inc. (TSLA) Stock Price Today - The Wall Street Journal",
+      "published_at": "2026-12-05T00:59:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yUWpTN1JMd3ZLczRYLXhCN05SUEpaSENjTUwwY1F6RUdZTlp1bldYTFRSVHE3bGtjc1dfck1CRldXdDNLclZIRzhBczZVbkR0YjRQdA?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline is a generic stock-page title with no evaluative language."
+    }
+  ],
+  "url": "https://www.reuters.com/markets/companies/TSLA.O/",
+  "published_at": "2026-12-06T16:44:23+00:00",
+  "image_url": "",
+  "image_source_url": "",
+  "image_credit": "",
+  "word_count": 77,
+  "generated_at": "2026-12-06T17:02:34.474506+00:00",
+  "updated_at": "2026-12-06T17:02:34.474506+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 2,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 2,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Reuters",
+        "lean": "Center"
+      },
+      {
+        "publisher": "The Wall Street Journal",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Low",
+    "framing_note": "The headlines are near-identical wire-style stock-page titles with no editorial framing. No slant toward or against Musk can be detected from the supplied text.",
+    "loaded_language": [],
+    "outlet_framing": [
+      {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Headline is a generic stock-page title with no evaluative language."
+      },
+      {
+        "publisher": "The Wall Street Journal",
+        "tone": "Neutral",
+        "note": "Headline is a generic stock-page title with no evaluative language."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 52.25,
+  "article_path": "data/articles/c8aaa6ef0eb5687f.json",
+  "image_checked_at": "2026-12-06T17:02:34.850518+00:00"
+}
