@@ -1,0 +1,153 @@
+{
+  "id": "d3ae3162f5a10fb3",
+  "title": "Grok Projects Wide 2028 Price Ranges for Cardano and Stellar",
+  "dek": "xAI's chatbot issues bear, base, and bull crypto scenarios as both tokens trade lower.",
+  "summary": "Grok, the AI chatbot tied to Elon Musk's xAI, has generated 2028 price forecasts for Cardano and Stellar, with base cases well above current levels. The reports note recent double-digit declines for both tokens and cite usage and supply concerns, while presenting the predictions as speculative scenarios rather than financial advice.",
+  "category": "xAI",
+  "confidence": "Corroborated",
+  "importance_score": 30,
+  "corroboration_note": "Both outlets agree on the core prediction ranges and recent price drops. They differ slightly in emphasis, with Yahoo highlighting Cardano's usage lag and 24/7 Wall St. noting a modest Stellar preference. The key uncertainty is that Grok's predictions are unverified AI output, not financial forecasts.",
+  "why_it_matters": "It shows how xAI's Grok is being used to generate crypto market speculation, though the predictions are unverified and the outlets carrying them have affiliate incentives.",
+  "sections": [
+    {
+      "heading": "Grok's 2028 Price Scenarios",
+      "paragraphs": [
+        "Grok, the AI chatbot associated with Elon Musk's xAI, has produced bear, base, and bull price scenarios for Cardano and Stellar extending to 2028. According to the reports, the base case puts Cardano between $0.20 and $0.50 and Stellar between $0.15 and $0.40, while a bull case for Cardano could exceed $1. The coverage presents these as AI-generated possibilities, not investment recommendations."
+      ]
+    },
+    {
+      "heading": "Recent Token Performance",
+      "paragraphs": [
+        "Both outlets tie the prediction to recent weakness in the crypto market. Cardano was trading around $0.1178 after dropping 16% in a single day, while Stellar had slipped 7.6% to roughly $0.1051. Yahoo Finance characterizes Cardano's issue as weak usage, noting just $38 million in DeFi deposits despite staking, governance, and scaling upgrades. Stellar is described as facing a supply problem."
+      ]
+    },
+    {
+      "heading": "How the Story Was Presented",
+      "paragraphs": [
+        "Yahoo Finance and 24/7 Wall St. ran nearly identical headlines on the same day, suggesting shared wire or syndicated copy. Both articles include commercial disclosures: Yahoo references a Coinbase link and affiliate compensation, while 24/7 Wall St. includes sponsor and affiliate disclaimers. The framing treats Grok's output as a speculative prompt rather than a verified financial forecast."
+      ]
+    },
+    {
+      "heading": "Limitations and Disclosures",
+      "paragraphs": [
+        "Neither outlet provides independent verification of Grok's methodology, and the reports do not state whether xAI endorsed the predictions. The presence of affiliate links and sponsor content means the outlets may benefit financially from reader engagement with the story."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Grok issued bear, base, and bull 2028 price ranges for Cardano and Stellar.",
+    "Base case: Cardano $0.20-$0.50; Stellar $0.15-$0.40.",
+    "Cardano fell 16% in a day to about $0.1178; Stellar fell 7.6% to about $0.1051.",
+    "Reports cite Cardano's low DeFi usage and Stellar's supply concerns.",
+    "Both outlets carry affiliate or sponsor links alongside the prediction."
+  ],
+  "what_to_watch": [
+    "Whether Cardano or Stellar approach the projected ranges by 2028.",
+    "Any regulatory or platform warnings about AI-generated crypto price predictions.",
+    "Further Grok-based market commentary from xAI."
+  ],
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ai-price-prediction-grok-predicts-211748400.html",
+      "publisher": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "lean": "Center",
+      "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028",
+      "published_at": "2026-12-05T21:17:48+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSzhTTl9WMHZ2ZnRzaUNiYUp6UmxDa1RPckRiMGZrbWo2cTJ3SGxZMVNQYVFuaV9CUUxTN2U2bEV6SzBIUVRtV2Nwdm41aGtjTFpITE5tdGt1VkVLbWtoNU1rQmVrQUlRYmU2UEtjSE5KLVBsV3lsQ19pVjJTRkdhUTNPN1lCVXNrcC1FbE0wSDZEYmdid3Q5Ti1Ed0JTOWM?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports Grok's crypto ranges factually with affiliate disclosure; no endorsement or criticism of Musk."
+    },
+    {
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/ai-price-prediction-grok-predicts-what-cardano-and-stellar-could-be-worth-by-2028/",
+      "publisher": "24/7 Wall St.",
+      "domain": "247wallst.com",
+      "lean": "Unrated",
+      "title": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028",
+      "published_at": "2026-12-05T21:17:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEZMLXJFSms0aVc2OU45U2hNcmM5NEoybHFxeXhsZTluZTY4RVo4eTcwclBXSFZaUUNXOTdxOTRuTXFaV2xpT0lIZ3lvVmdPaVZYWmYteXR0RVJvR285a1JKU3N4SjUzMWRWOGhGZjE0TzlFVl9uMVZuWHBsZHBJdnUwVWRMS0VXWUpmUGt2WFNEallEVTN5V28yZ1JXYkRMSmRvaUJkMzA1WW9iNmpXdjlWSFJpU0FTOWNiME1aOGRlV3hsX0VpNDlUZlQ2ODNZeTlBaHlsWQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Repeats identical headline, calls premise 'sounds nuts,' includes sponsor links."
+    }
+  ],
+  "url": "https://finance.yahoo.com/markets/crypto/articles/ai-price-prediction-grok-predicts-211748400.html",
+  "published_at": "2026-12-05T21:17:00+00:00",
+  "image_url": "https://secure.gravatar.com/avatar/b9146e89619fe1ea3cbbdca1a1f93e73?s=88&d=mm&r=g",
+  "image_source_url": "https://secure.gravatar.com/avatar/b9146e89619fe1ea3cbbdca1a1f93e73?s=88&d=mm&r=g",
+  "image_credit": "24/7 Wall St.",
+  "word_count": 228,
+  "generated_at": "2026-12-06T05:02:17.122631+00:00",
+  "updated_at": "2026-12-06T05:02:17.122631+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 1
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Yahoo Finance",
+        "lean": "Center"
+      },
+      {
+        "publisher": "24/7 Wall St.",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The headlines are near-identical wire copy, and both outlets treat Grok's output as speculative rather than authoritative. Yahoo Finance emphasizes Cardano's usage lag, while 24/7 Wall St. notes a modest preference for Stellar's case.",
+    "loaded_language": [
+      "It sounds nuts",
+      "deepening crypto sell-off",
+      "the gap between bear and bull is enormous",
+      "favoring Stellar's case modestly"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Yahoo Finance",
+        "tone": "Neutral",
+        "note": "Reports Grok's crypto ranges factually with affiliate disclosure; no endorsement or criticism of Musk."
+      },
+      {
+        "publisher": "24/7 Wall St.",
+        "tone": "Neutral",
+        "note": "Repeats identical headline, calls premise 'sounds nuts,' includes sponsor links."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 55.53,
+  "article_path": "data/articles/d3ae3162f5a10fb3.json",
+  "image_checked_at": "2026-12-06T05:02:19.163294+00:00"
+}

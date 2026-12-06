@@ -1,45 +1,69 @@
 {
   "id": "9df437d9a6c871b3",
-  "title": "SpaceX Launches Earth-Observing Satellites and Mystery Spacecraft From Florida",
-  "dek": "Space.com reports four radar satellites and one unidentified spacecraft flew on the 126th Falcon 9 flight of the year; Fox News carried live coverage.",
-  "summary": "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft into orbit from Florida aboard a Falcon 9 rocket, according to Space.com. The flight marked the 126th Falcon 9 mission of the year. Fox News separately offered live video coverage of the Earth observation satellite launch from Florida.",
+  "title": "SpaceX Launches Multiple Satellites as Outlets Disagree on Payload and Launch Site",
+  "dek": "Reports conflict over whether the early December Falcon 9 mission carried NRO intelligence satellites, Canadian Earth-observation radar craft, or a mystery spacecraft, and whether it flew from California or Florida.",
+  "summary": "SpaceX flew a Falcon 9 mission in early December 2026 carrying multiple satellites, though outlets conflict on the payload, launch site, and date. Spaceflight Now reported an NRO intelligence mission from Vandenberg on Dec. 5, while CBS described Canadian MDA Chorus Earth-observation satellites launched Friday, and Space.com cited four radar satellites plus a mystery spacecraft from Florida. Spaceflight Now said the NRO confirmed successful deployment.",
   "category": "SpaceX",
   "confidence": "Corroborated",
-  "importance_score": 58,
-  "corroboration_note": "Both outlets agree that SpaceX launched a Falcon 9 from Florida carrying Earth-observing satellites. What is uncertain or disputed includes the identity and purpose of the mystery spacecraft, the exact launch time and orbit, and whether the two reports explicitly describe the identical mission.",
-  "why_it_matters": "The 126th Falcon 9 flight underscores SpaceX's high launch cadence, while the undisclosed spacecraft adds uncertainty about the mission's full purpose.",
+  "importance_score": 60,
+  "corroboration_note": "All outlets agree a SpaceX Falcon 9 carried multiple satellites in early December, but they disagree on the date (Dec. 4 vs Dec. 5), launch site (Vandenberg vs Florida), payload (NRO spy satellites vs Canadian MDA Chorus Earth-observation craft vs four radar satellites plus a mystery spacecraft), and mission count. Only Spaceflight Now includes a deployment confirmation from the NRO.",
+  "why_it_matters": "The flight adds to SpaceX’s high launch cadence and supports government and commercial Earth-observation or intelligence constellations, though the exact customer and purpose remain unclear from the coverage.",
   "sections": [
     {
-      "heading": "Launch Details",
+      "heading": "What the Reports Say",
       "paragraphs": [
-        "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft into orbit from Florida, according to Space.com. The mission used a Falcon 9 rocket and represented the 126th flight of the year for that launch vehicle. Fox News published a separate live-watch headline describing the event as a SpaceX launch of Earth observation satellites from Florida."
+        "SpaceX flew a Falcon 9 mission in early December 2026 carrying multiple satellites into orbit, but the outlets disagree on the essential details. Spaceflight Now dated the launch to Saturday, Dec. 5, from pad 4E at Vandenberg Space Force Base in California. CBS News placed the launch on Friday, Dec. 4, without naming a site. Space.com said the rocket lifted off from Florida and called it the 126th Falcon 9 flight of the year."
       ]
     },
     {
-      "heading": "How the Outlets Presented It",
+      "heading": "Payload and Customer",
       "paragraphs": [
-        "Space.com's headline singled out the unidentified spacecraft as a distinct element of the payload. Fox News framed the story as a live, watchable breaking-news event focused on the Earth observation satellites. The article excerpts supplied for both outlets consist mainly of newsletter prompts, generic site text, or brief snippets, with no detailed mission narrative."
+        "Spaceflight Now identified the mission as NROL-132, a fifth 2026 flight supporting the National Reconnaissance Office’s low Earth-orbit constellation, and described the payload as intelligence-gathering or spy satellites. CBS News described five satellites, including two Canadian MDA Space “Chorus” Earth-observation craft using cloud-penetrating radar for maritime, disaster-relief, and infrastructure monitoring. Space.com reported four Earth-observing radar satellites plus one mystery spacecraft. Only Spaceflight Now included an update stating the NRO confirmed successful deployment."
       ]
     },
     {
-      "heading": "What Is Confirmed and What Is Not",
+      "heading": "Significance and Uncertainty",
       "paragraphs": [
-        "The outlets agree that SpaceX flew a Falcon 9 from Florida carrying Earth-observing satellites. They do not report the launch time, target orbit, customer, or the identity and purpose of the mystery spacecraft. The supplied text does not explicitly confirm that the Fox News and Space.com stories describe the same launch, though the date and subject matter overlap."
+        "The conflicting accounts leave uncertain whether the reports describe one launch with different characterizations, separate missions flown close together, or sourcing errors. If accurate, the flight underscores SpaceX’s rapid launch cadence and its role in delivering both government intelligence and commercial Earth-observation capacity. Observers will need an official manifest or launch-site confirmation from SpaceX, the NRO, or MDA to resolve the discrepancies."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "SpaceX launched four Earth-observing radar satellites and one mystery spacecraft from Florida (Space.com)",
-    "The flight was the 126th Falcon 9 mission of the year (Space.com)",
-    "Fox News offered live video coverage of the Earth observation satellite launch from Florida"
+    "Spaceflight Now reported an NROL-132 mission from Vandenberg Space Force Base on Dec. 5",
+    "CBS News described two Canadian MDA Chorus radar satellites plus others for Earth observation",
+    "Space.com reported four radar satellites and one mystery spacecraft launching from Florida",
+    "Spaceflight Now said the NRO confirmed successful satellite deployment",
+    "Space.com called it the 126th Falcon 9 flight of the year"
   ],
   "what_to_watch": [
-    "Identity and purpose of the mystery spacecraft",
-    "Confirmation of launch time, target orbit, and mission customer",
-    "Whether additional outlets verify that both reports cover the same mission"
+    "Official confirmation of the launch site and payload manifest from SpaceX or the NRO",
+    "Whether the NRO or MDA Chorus satellites begin operational data delivery",
+    "Any further disclosure of the 'mystery spacecraft' mentioned by Space.com"
   ],
   "sources": [
+    {
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "publisher": "Spaceflight Now",
+      "domain": "spaceflightnow.com",
+      "lean": "Unrated",
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "published_at": "2026-12-05T18:44:12+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports an NRO national-security launch from Vandenberg with NRO deployment confirmation."
+    },
+    {
+      "url": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
+      "publisher": "CBS News",
+      "domain": "cbsnews.com",
+      "lean": "Lean Left",
+      "title": "SpaceX launches 5 satellites, including 2 Canadian Earth observation stations",
+      "published_at": "2026-12-04T15:29:04+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODc0WWhfdzB0VWZRdmdFZFJBUnR1NmFra2JMamVoczZjYVp2MWxEd2xERWJjY0s2TmdOM0JNb0MxNDBoWlMxNmp2UEJ4UmQ1X2VWOUYwRU5qQ0tNN0FDcFNWbks2QWt1aFY4RnNYVHVtaEtNaGwyaHpYb2stTjc4VUt2aE5NT3VNNFVuRTZEWlg4TjVJ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Highlights Canadian MDA Chorus Earth-observation satellites and quotes the company CEO."
+    },
     {
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
       "publisher": "Space.com",
@@ -48,62 +72,55 @@
       "title": "SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video)",
       "published_at": "2026-12-04T13:41:46+00:00",
       "tone": "Neutral",
-      "framing_note": "Reports four radar satellites plus an unidentified spacecraft and cites the 126th Falcon 9 flight of the year."
-    },
-    {
-      "url": "https://www.foxnews.com/video/6409264363112",
-      "publisher": "Fox News",
-      "domain": "foxnews.com",
-      "lean": "Right",
-      "title": "WATCH LIVE: SpaceX launches Earth observation satellites from Florida",
-      "published_at": "2026-12-04T12:12:13+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITDhxeVNoM2FrOTBwQjhWRmkxYm9ia3dZMV9ycXEzbHhHNENFU2F0a0lzVHZlclo2NGpPUHJzd3lWOGx0QzJOcDh4WWN1aUttNDNHTWdR?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Presents the Florida satellite launch as a live, watchable breaking-news video event."
+      "framing_note": "Emphasizes a 'mystery spacecraft' and notes it was the 126th Falcon 9 flight of the year."
     }
   ],
-  "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-  "published_at": "2026-12-04T13:41:46+00:00",
+  "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+  "published_at": "2026-12-05T18:44:12+00:00",
   "image_url": "assets/news/9df437d9a6c871b3.webp",
-  "image_source_url": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
-  "image_credit": "Space.com",
-  "word_count": 171,
-  "generated_at": "2026-12-04T21:09:27.301840+00:00",
-  "updated_at": "2026-12-04T21:09:27.301840+00:00",
+  "image_source_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
+  "image_credit": "Spaceflight Now",
+  "word_count": 210,
+  "generated_at": "2026-12-06T05:02:17.118349+00:00",
+  "updated_at": "2026-12-06T05:02:17.118349+00:00",
   "coverage": {
-    "outlet_count": 2,
+    "outlet_count": 3,
     "rated_count": 2,
     "lean_counts": {
       "Left": 0,
-      "Lean Left": 0,
+      "Lean Left": 1,
       "Center": 1,
       "Lean Right": 0,
-      "Right": 1,
-      "Unrated": 0
+      "Right": 0,
+      "Unrated": 1
     },
     "lean_percents": {
       "Left": 0,
-      "Lean Left": 0,
+      "Lean Left": 50,
       "Center": 50,
       "Lean Right": 0,
-      "Right": 50
+      "Right": 0
     },
     "side_counts": {
-      "Left-leaning": 0,
+      "Left-leaning": 1,
       "Center": 1,
-      "Right-leaning": 1
+      "Right-leaning": 0
     },
     "covered_most_by": "Evenly split",
-    "outlet_lean": "Lean Right",
-    "outlet_lean_score": 1.0,
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
     "top_outlets": [
+      {
+        "publisher": "Spaceflight Now",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "CBS News",
+        "lean": "Lean Left"
+      },
       {
         "publisher": "Space.com",
         "lean": "Center"
-      },
-      {
-        "publisher": "Fox News",
-        "lean": "Right"
       }
     ],
     "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
@@ -111,25 +128,31 @@
   "bias": {
     "overall_lean": "Center",
     "lean_basis": "ai",
-    "outlet_lean": "Lean Right",
+    "outlet_lean": "Lean Left",
     "tone_toward_musk": "Neutral",
     "confidence": "Medium",
-    "framing_note": "The headlines are near-identical wire-style announcements of the same launch event. Space.com adds detail about a mystery spacecraft and annual flight count, while Fox News emphasizes live video coverage; neither outlet applies political or ideological framing.",
+    "framing_note": "Spaceflight Now frames the launch as a national-security NRO mission; CBS emphasizes civilian Earth observation and includes a promotional MDA CEO quote; Space.com highlights a 'mystery spacecraft' and flight cadence. The outlets appear to describe different payloads or missions, suggesting either separate launches or conflicting sourcing rather than a unified political slant.",
     "loaded_language": [
+      "intelligence-gathering satellites",
+      "spy satellites",
       "mystery spacecraft",
-      "WATCH LIVE",
       "workhorse Falcon 9"
     ],
     "outlet_framing": [
       {
-        "publisher": "Space.com",
+        "publisher": "Spaceflight Now",
         "tone": "Neutral",
-        "note": "Reports four radar satellites plus an unidentified spacecraft and cites the 126th Falcon 9 flight of the year."
+        "note": "Reports an NRO national-security launch from Vandenberg with NRO deployment confirmation."
       },
       {
-        "publisher": "Fox News",
+        "publisher": "CBS News",
         "tone": "Neutral",
-        "note": "Presents the Florida satellite launch as a live, watchable breaking-news video event."
+        "note": "Highlights Canadian MDA Chorus Earth-observation satellites and quotes the company CEO."
+      },
+      {
+        "publisher": "Space.com",
+        "tone": "Neutral",
+        "note": "Emphasizes a 'mystery spacecraft' and notes it was the 126th Falcon 9 flight of the year."
       }
     ],
     "method": "ai",
@@ -137,6 +160,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 68.34,
+  "rank_score": 71.27,
   "article_path": "data/articles/9df437d9a6c871b3.json"
 }

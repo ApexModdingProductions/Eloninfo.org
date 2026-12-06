@@ -1,0 +1,143 @@
+{
+  "id": "6df24d237386cbed",
+  "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles Over Acceleration Claims",
+  "dek": "The U.S. auto-safety agency denied a recall petition after concluding that sudden acceleration incidents were likely caused by driver error rather than a vehicle defect.",
+  "summary": "The National Highway Traffic Safety Administration has rejected a petition seeking the recall of an estimated 2.2 million Tesla vehicles over claims of sudden unintended acceleration. The agency concluded the cited incidents were most likely caused by driver error rather than a defect in Tesla's cars. Teslarati framed the decision as a win for Tesla, while Reuters reported it neutrally.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree that the U.S. government rejected a recall petition for about 2.2 million Tesla vehicles over sudden acceleration claims. They concur on the core outcome but differ in characterization: Teslarati calls it a win for Tesla, while Reuters states it factually. No outlet disputes the rejection itself, though details beyond the agency's conclusion are limited.",
+  "why_it_matters": "The decision spares Tesla from a potential recall affecting roughly 2.2 million vehicles and closes this specific regulatory avenue over acceleration claims. It also illustrates how NHTSA weighs driver error against alleged vehicle defects in high-profile petitions.",
+  "sections": [
+    {
+      "heading": "NHTSA Rejects Recall Petition",
+      "paragraphs": [
+        "The National Highway Traffic Safety Administration has denied a petition calling for the recall of an estimated 2.2 million Tesla vehicles. The petition alleged sudden unintended acceleration in Tesla cars and asked the agency to order a recall. Teslarati and Reuters both reported the agency's decision, with Teslarati offering more detail and Reuters issuing a concise headline."
+      ]
+    },
+    {
+      "heading": "Agency Points to Driver Error",
+      "paragraphs": [
+        "NHTSA determined that the incidents cited in the petition were most likely caused by driver error rather than a defect in Tesla's vehicles. Based on that conclusion, the agency rejected the recall request. Teslarati described the outcome as a 'big win' for Tesla, while Reuters presented the rejection in neutral terms."
+      ]
+    },
+    {
+      "heading": "What Comes Next",
+      "paragraphs": [
+        "Tesla avoids a potential recall of roughly 2.2 million vehicles tied to this petition, though the decision does not end all scrutiny of acceleration claims. New petitions, investigations, or legal challenges could still emerge. Regulators, owners, and investors may watch for any follow-up action by NHTSA or additional filings from the petitioners."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "NHTSA rejected a petition to recall an estimated 2.2 million Tesla vehicles.",
+    "The petition concerned claims of sudden unintended acceleration.",
+    "The agency concluded the incidents were most likely due to driver error, not a vehicle defect.",
+    "Teslarati framed the decision as a 'big win' for Tesla; Reuters reported it neutrally."
+  ],
+  "what_to_watch": [
+    "Whether new petitions or investigations into Tesla acceleration claims are filed.",
+    "Any NHTSA follow-up statements or enforcement actions.",
+    "Potential legal challenges to the agency's rejection."
+  ],
+  "sources": [
+    {
+      "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+      "publisher": "TESLARATI",
+      "domain": "teslarati.com",
+      "lean": "Unrated",
+      "title": "Tesla gets a big win regarding 2.2 million vehicle sudden acceleration recall petition",
+      "published_at": "2026-12-05T17:57:59+00:00",
+      "note": "Tesla-focused fan/news site",
+      "tone": "Favorable",
+      "framing_note": "Calls the NHTSA rejection a 'big win' for Tesla, emphasizing victory over the recall petition."
+    },
+    {
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+      "published_at": "2026-12-05T12:34:09+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the petition rejection factually without characterizing it as a win or loss for Tesla."
+    }
+  ],
+  "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+  "published_at": "2026-12-05T17:57:59+00:00",
+  "image_url": "assets/news/6df24d237386cbed.webp",
+  "image_source_url": "https://www.teslarati.com/wp-content/uploads/2023/01/tesla-airport-airplane-e1675190314331.jpeg",
+  "image_credit": "TESLARATI",
+  "word_count": 162,
+  "generated_at": "2026-12-06T05:02:17.124213+00:00",
+  "updated_at": "2026-12-06T05:02:17.124213+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 1
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "TESLARATI",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Reuters",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Mixed",
+    "confidence": "Medium",
+    "framing_note": "Teslarati frames the NHTSA denial as a 'big win' for Tesla, using promotional language that emphasizes the company's victory. Reuters covers the same rejection in neutral wire-service terms, avoiding any characterization of the outcome as a win or loss.",
+    "loaded_language": [
+      "big win",
+      "secured a big win"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "TESLARATI",
+        "tone": "Favorable",
+        "note": "Calls the NHTSA rejection a 'big win' for Tesla, emphasizing victory over the recall petition."
+      },
+      {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Reports the petition rejection factually without characterizing it as a win or loss for Tesla."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 69.01,
+  "article_path": "data/articles/6df24d237386cbed.json"
+}
