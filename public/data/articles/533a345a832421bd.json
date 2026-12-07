@@ -1,46 +1,43 @@
 {
   "id": "533a345a832421bd",
-  "title": "SpaceX Launches Classified NRO Spy Satellites From California",
+  "title": "SpaceX Launches Classified NRO Satellites from California",
   "dek": "SpaceX sent another batch of classified satellites to orbit for the U.S. National Reconnaissance Office on Dec. 5.",
-  "summary": "SpaceX launched classified spy satellites from California for the U.S. National Reconnaissance Office on Dec. 5, according to Space.com. The mission adds to the agency's proliferated satellite intelligence operations, while Fox News provided a live video stream of the event.",
+  "summary": "SpaceX launched a classified satellite mission for the U.S. National Reconnaissance Office from California on Dec. 5, according to Space.com. The launch adds to the agency’s proliferated satellite intelligence operations. Fox News promoted live coverage of the mission but provided no substantive details in the supplied report.",
   "category": "SpaceX",
   "confidence": "Corroborated",
-  "importance_score": 60,
-  "corroboration_note": "Both outlets confirm a SpaceX launch for the National Reconnaissance Office around Dec. 5. They differ in depth: Space.com provided mission context about proliferated intelligence operations, while Fox's supplied text offered only a live-stream prompt with no substantive details. The launch site is described only as California, and no rocket type or satellite count is confirmed.",
-  "why_it_matters": "The mission expands the U.S. intelligence community's orbital surveillance capacity and reinforces SpaceX's role in launching classified national security payloads.",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree that SpaceX flew an NRO mission. Space.com supplies the date, launch location, classified nature, and context about proliferated intelligence operations; Fox News contributes only a live-coverage prompt with no verifiable details in the supplied text.",
+  "why_it_matters": "The mission expands the NRO’s proliferated intelligence satellite constellation and highlights SpaceX’s role in U.S. national security space launch. Because the payload is classified, public details about the satellites’ capabilities remain limited.",
   "sections": [
     {
-      "heading": "Mission Details",
+      "heading": "The Launch",
       "paragraphs": [
-        "SpaceX launched a batch of classified spy satellites from California for the U.S. National Reconnaissance Office on Dec. 5, according to Space.com. The report described the payloads as part of the agency's proliferated satellite intelligence operations, indicating an ongoing expansion of U.S. orbital surveillance capacity. Because the mission is classified, the report did not disclose the number of satellites, their orbits, or their specific capabilities.",
-        "The launch continues SpaceX's work as a launch provider for U.S. national security payloads. The term proliferated suggests the NRO is moving toward a larger, distributed constellation of satellites rather than relying on fewer, larger spacecraft, though the supplied reports do not elaborate on that architecture."
+        "SpaceX launched a classified mission for the U.S. National Reconnaissance Office from California on Dec. 5, according to Space.com, whose headline also noted video and photos accompanied the report. The flight was described as another batch of satellites supporting the agency’s intelligence operations. Fox News covered the event with a live-watch prompt, though its supplied text did not include mission specifics."
       ]
     },
     {
-      "heading": "Outlet Coverage",
+      "heading": "Payload and Program Context",
       "paragraphs": [
-        "Space.com framed the story as a straightforward mission update. Its headline identified the customer, the classified nature of the cargo, and the inclusion of photos, while its snippet focused on the addition to the reconnaissance office's intelligence operations.",
-        "Fox News promoted a live video stream of the mission with a headline announcing the NRO launch. The supplied Fox excerpt did not include reporting on the satellites, the launch site, or the mission timeline; it consisted of general language inviting readers to watch breaking news video."
+        "The satellites carried are classified, so their number, orbits, and capabilities were not disclosed in the supplied reports. Space.com characterized the launch as contributing to the NRO’s proliferated satellite intelligence operations, suggesting an expanding constellation rather than a single standalone spacecraft. The phrase “another batch” implies this was not the first NRO mission of its kind, but no prior launch dates or totals were given. No launch vehicle name, specific launch site within California, or mission designation was provided in either excerpt."
       ]
     },
     {
-      "heading": "What Is Known and Unknown",
+      "heading": "Sourcing and Coverage Limits",
       "paragraphs": [
-        "The two supplied reports agree that SpaceX conducted a launch for the NRO on or around Dec. 5. They do not provide the same level of detail, and neither report names the launch site beyond California, specifies the rocket used, or confirms whether the launch had already occurred at publication time."
+        "Space.com’s report is timestamped Dec. 6 and reads as a standard mission briefing. Fox News’s supplied material consists of a live-coverage prompt and generic site language, with no quotes, technical data, or independent reporting in the excerpt. Because one outlet offers only a promotional frame, the public record for this event rests almost entirely on Space.com’s brief account, leaving the launch’s broader context thinly sourced."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "SpaceX launched classified satellites for the U.S. National Reconnaissance Office from California on Dec. 5",
-    "The payloads support the NRO's proliferated satellite intelligence operations",
-    "Space.com reported the launch with photos; Fox News offered a live video stream",
-    "No satellite count, orbit, or capabilities were disclosed in the supplied reports"
+    "SpaceX launched classified satellites for the U.S. National Reconnaissance Office from California.",
+    "The launch occurred on Dec. 5, per Space.com.",
+    "It was described as another batch supporting the NRO’s proliferated satellite intelligence operations.",
+    "Fox News promoted live coverage but supplied no substantive mission details."
   ],
   "what_to_watch": [
-    "Official NRO or SpaceX confirmation of mission details",
-    "Any further reporting on the satellite constellation's purpose or capabilities",
-    "Future classified NRO launches aboard SpaceX rockets"
+    "Official NRO or SpaceX confirmation of the satellite count and orbital parameters",
+    "Any future launches in the NRO’s proliferated intelligence constellation"
   ],
   "sources": [
     {
@@ -48,10 +45,10 @@
       "publisher": "Space.com",
       "domain": "space.com",
       "lean": "Center",
-      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (photos)",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
       "published_at": "2026-12-06T02:37:57+00:00",
       "tone": "Neutral",
-      "framing_note": "Straightforward mission report identifying the NRO customer and classified payloads without political framing."
+      "framing_note": "Factual mission report identifying classified NRO payload and California launch site."
     },
     {
       "url": "https://www.foxnews.com/video/6409326623112",
@@ -62,7 +59,7 @@
       "published_at": "2026-12-05T21:33:26+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsMlZscWRBb2NMdnh6SXJfbTF6RThCVVg5NXN1MWZxaFN1YW9ocFpaU3BzTG1jNjBPMC1pNmdpQmladDg3bWdmUm9feUlITWNoX2VuS3J3?oc=5",
       "tone": "Neutral",
-      "framing_note": "Promotes a live video stream of the launch; supplied excerpt contains no substantive mission reporting or political slant."
+      "framing_note": "Live-event promotion with no substantive details in supplied excerpt."
     }
   ],
   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
@@ -70,9 +67,9 @@
   "image_url": "assets/news/533a345a832421bd.webp",
   "image_source_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
   "image_credit": "Space.com",
-  "word_count": 252,
-  "generated_at": "2026-12-06T05:02:17.120689+00:00",
-  "updated_at": "2026-12-06T05:02:17.120689+00:00",
+  "word_count": 213,
+  "generated_at": "2026-12-07T05:01:43.982507+00:00",
+  "updated_at": "2026-12-07T05:01:43.982507+00:00",
   "coverage": {
     "outlet_count": 2,
     "rated_count": 2,
@@ -117,22 +114,22 @@
     "outlet_lean": "Lean Right",
     "tone_toward_musk": "Neutral",
     "confidence": "Medium",
-    "framing_note": "Space.com frames the launch as an expansion of U.S. intelligence infrastructure, while Fox treats it primarily as a live video event. Neither outlet applies political framing to Musk or SpaceX; the difference is editorial format rather than ideological slant.",
+    "framing_note": "Space.com uses straightforward, wire-style language focused on the mission and customer. Fox News’s supplied text is promotional and lacks substantive framing, so no meaningful partisan slant can be detected from the provided excerpts.",
     "loaded_language": [
       "classified spy satellites",
-      "proliferated satellite intelligence operations",
-      "WATCH LIVE"
+      "WATCH LIVE",
+      "proliferated satellite intelligence operations"
     ],
     "outlet_framing": [
       {
         "publisher": "Space.com",
         "tone": "Neutral",
-        "note": "Straightforward mission report identifying the NRO customer and classified payloads without political framing."
+        "note": "Factual mission report identifying classified NRO payload and California launch site."
       },
       {
         "publisher": "Fox News",
         "tone": "Neutral",
-        "note": "Promotes a live video stream of the launch; supplied excerpt contains no substantive mission reporting or political slant."
+        "note": "Live-event promotion with no substantive details in supplied excerpt."
       }
     ],
     "method": "ai",
@@ -140,6 +137,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 73.04,
+  "rank_score": 60.33,
   "article_path": "data/articles/533a345a832421bd.json"
 }

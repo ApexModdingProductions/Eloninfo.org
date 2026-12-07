@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:00:33.577241+00:00",
+  "generated_at": "2026-12-07T05:00:25.429050+00:00",
   "timezone": "America/New_York",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
   "fallback_model": "nvidia/nemotron-3-super-120b-a12b",
@@ -8,6 +8,345 @@
   "ai_stories_this_run": 5,
   "stories": [
     {
+      "id": "0b1a45e60c1745b7",
+      "title": "Musk and Gates Reignite Feud Over USAID Cuts and Foreign Aid",
+      "dek": "Bill Gates rejected Elon Musk's claim that USAID cuts caused no deaths, while Musk called Gates a \"scumbag\" and the agency a \"slush fund.\"",
+      "summary": "Elon Musk and Bill Gates have renewed their public dispute over U.S. foreign aid cuts. Musk called Gates a \"scumbag\" on X and labeled USAID a \"slush fund,\" while Gates called Musk's claim that no one died from the cuts \"a horrendous lie\" and cited life-saving health work. A study cited by Yahoo Finance estimates aid cuts could lead to 14 million additional deaths by 2030.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 72.25,
+      "corroboration_note": "All three outlets agree that a public feud between Musk and Gates over USAID and DOGE cuts has reignited, and that Musk used hostile language toward Gates and the agency. They differ in emphasis: Fox Business leads with Musk's insult, Yahoo Finance centers Gates' rebuttal and mortality warnings, and Forbes offers a minimal frame. The exact death toll and the validity of Musk's \"no deaths\" claim remain unverified in the supplied reports.",
+      "why_it_matters": "The dispute involves billions in U.S. foreign aid and potential consequences for HIV, malaria, and tuberculosis programs worldwide. It also highlights the influence of DOGE-led spending cuts on global health.",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+      "published_at": "2026-12-06T16:48:00+00:00",
+      "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
+      "image_source_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
+      "image_credit": "Fox Business",
+      "article_path": "data/articles/0b1a45e60c1745b7.json",
+      "word_count": 238,
+      "updated_at": "2026-12-07T05:01:43.975876+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 3,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 1,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 67,
+          "Lean Right": 33,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.33,
+        "top_outlets": [
+          {
+            "publisher": "Forbes",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Fox Business",
+            "lean": "Lean Right"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 3 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "The outlets treat the same clash differently: Fox Business leads with Musk's insult and \"slush fund\" label, while Yahoo Finance foregrounds Gates' rebuttal and a study warning of millions of deaths. Forbes offers a minimal, neutral frame of a renewed feud without adjudicating the competing claims.",
+        "loaded_language": [
+          "scumbag",
+          "slush fund",
+          "A horrendous lie",
+          "feud erupts"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Forbes",
+            "tone": "Neutral",
+            "note": "Frames the Musk-Gates dispute as a renewed feud over USAID without detailing either side's claims."
+          },
+          {
+            "publisher": "Fox Business",
+            "tone": "Neutral",
+            "note": "Reports Musk called Gates a \"scumbag\" and USAID a \"slush fund\" after Gates criticized DOGE cuts."
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Critical",
+            "note": "Centers Gates calling Musk's no-deaths claim a \"horrendous lie\" and cites a 14-million-death study."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+          "publisher": "Forbes",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZklyMEZJTG5jNHZxU0E5Y2xxVXNoWG4yT1BzZi1LOXpqcTY5a2R0WGV1SndVVHZ1d09mcEQtRzRYaDdDV0Vac0oyaHJ1VzdTVHcwQ04zd1ZRMlNpSlM4djVNVng4TmhRczR4NVBSbE91MEhMVEt3SlVQc2EzTXg5eHVUTU4zU3VCb3RLelduSTVEbF9VY1FkZGJVWVdTUnM4QVdYSzMyOHk5R3RCdkRZUTZtNXJhNzhscEY5dkNqRS00QQ?oc=5"
+        },
+        {
+          "url": "https://www.foxbusiness.com/fox-news-tech/gates-musk-feud-erupts-doge-cuts-usaid-media-funding",
+          "publisher": "Fox Business",
+          "lean": "Lean Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkhMSVhEV19wWWpPMGF3ZTUzbWVRTmNtNndJMm5vRUNlSTk5WEJvdXFGQVVZZzhmbm9kYi1PNTJIU1NzUk51bkVBZ3p4cWw4amJITTl5SEI3ak1Oa041dS0xUzRtTDVUSFU3YjFUZ1Q5SEJBQnN3MDlEaXlzUEpsbU9JWEZ2MjluV0tuNDBlZndFRlFxeW1MN2x30gGfAUFVX3lxTE9kTmZoZ1J1RFhkSmY0TFNOUGRwNnFUUHBmRS1sbUJaS1Z2MWRjQkFqM0lvOGZuVTJUNXl3N3lwX2FBbFYySkRxWGJuLXJPTVVxenNqLUdoRk43VDRReW5MbHUtMTA2R0dlNnE0WF9iRVIyYWtpb3lDbVM4NVZKYzZRUTlyQjFEdy1UcmZIb1owdWlNNzUteWd6dFp1WFBZSQ?oc=5"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/horrendous-lie-bill-gates-dismisses-130000870.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1ZrNUJtc0dNY2FWNlN3amM5VTRKaF9OVkY5YVU1U1hsaFJDUE9NWFhrZDc0ZHBURlpVRC1ZajBadWZaR1VFdl9RR28wcnhqZXFabkZxWkJuSGhQQ2lud0FaRXRVRlpEdlpadUZwMXFqNjVtSHFiT2cyZGd2bjg1Wm83c1Q2TVhxWW9CRG50N2JYc3RTSDZLN0JaN3I?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-07T05:01:45.451663+00:00"
+    },
+    {
+      "id": "4bc578cc0fc035bf",
+      "title": "SpaceX IPO Lockup Set to End Dec. 8, Freeing Nearly 798 Million Shares",
+      "dek": "Up to 797.6 million restricted shares become tradeable after the market closes Tuesday, with shares recently below their IPO price.",
+      "summary": "SpaceX's 180-day IPO lockup expires after the market closes on Tuesday, Dec. 8, allowing up to 797.6 million additional shares to be sold. The stock closed at $132.01 on Friday, below its $135 IPO price and roughly 38% below its June 16 peak. Wednesday, Dec. 9 is the first full trading day for the newly unlocked shares.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 58,
+      "rank_score": 70.1,
+      "corroboration_note": "Both outlets agree on the Dec. 8 lockup expiry, the 797.6 million share count, the Dec. 4 close of $132.01, the $135 IPO price, and the June 16 high of $211.39. The specific \"buy\" price and the post-unlock price direction are not provided; the near-identical text suggests shared or syndicated copy.",
+      "why_it_matters": "The unlock releases a large block of restricted shares into the market, which could affect supply and price near term. It also marks SpaceX's first major post-IPO trading milestone for public investors.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+      "published_at": "2026-12-06T23:58:02+00:00",
+      "image_url": "assets/news/4bc578cc0fc035bf.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/143f98ffcf57456c36c5dfa9213320e64449e540f950e9c6438e6db957f99f6a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F617fe055f7a5dc7a1b8180806df284d5.jpg",
+      "image_credit": "Yahoo Finance",
+      "article_path": "data/articles/4bc578cc0fc035bf.json",
+      "word_count": 240,
+      "updated_at": "2026-12-07T05:01:43.981038+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          },
+          {
+            "publisher": "The Motley Fool",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "High",
+        "framing_note": "The two outlets publish near-identical headlines and snippets, indicating wire-style or syndicated factual coverage rather than divergent political framing. The emphasis is on share mechanics and investor timing, not on Musk's leadership or company controversies.",
+        "loaded_language": [
+          "Here's the Price at Which I Think the Stock Is a Buy"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Reports lockup expiry and share price data with an investment-opinion headline; no partisan framing."
+          },
+          {
+            "publisher": "The Motley Fool",
+            "tone": "Neutral",
+            "note": "Mirrors Yahoo Finance wording, framing the unlock as a buying opportunity based on revenue guidance."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcm9tdWpZMjVYbW5CejFaRDV1c2wydWF6VHIwaVlFVEh6MEFWaURSTlNOTWg4c1NoMkc5Qi1hOUh3QzU0RjV5UXpoUk5fandFX2Q1bEMtNl9ZOWNOTWc2eU1nTTVCSzJ4YTlQSTlMbGtoRTlUeXdtMDJfdG0wMFROcGNmR2taY1V4OVpnT2NpQkpmcW9RWGc?oc=5"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/",
+          "publisher": "The Motley Fool",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0p6ZGJqUjBRUG81WDBlT053UUxxQ1RHaldQQzRhSG9VWHFMb2ZBTUFVVndaZUdqQVRybTB3anVQeXVYQXBhbzF0bWI4dWI4eEljZVJrTlROWXdXN09sWUZfcU9BQ2JRYUVOOXl0bVJIQWhYMFpBTjlrdnVDa2xCNXRQVE9EYjZkRVVKdXRMRUZ1WHRvNjJ1ejlDMEFtTXY1Z1o4V2tlNnY4SFJHSjFsUlFyNGxiak1sVjlESlZjSFNfQ3JaQVk3ck9US29ua00?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d1e4aef8cac8a744",
+      "title": "Musk Endorses Bitcoin Security Amid Quantum Concerns and Price Rebound",
+      "dek": "Elon Musk backed Bitcoin's resistance to quantum and AI encryption risks as the cryptocurrency recovered from a sharp weekly selloff.",
+      "summary": "Elon Musk publicly agreed that Bitcoin is \"extremely safe\" from quantum and AI encryption risks, according to Yahoo Finance, as researchers from Yale and NYU completed a quantum-resistant transaction on the live network. The endorsement followed Bitcoin's sharpest weekly selloff in nearly three years, with the price down 26%. Barron's and Forbes linked Musk's comments to a quick price rebound, though they framed his shift differently.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 69.26,
+      "corroboration_note": "All three outlets agree that Musk made a positive statement about Bitcoin's security and that Bitcoin recently suffered a sharp weekly decline. They disagree on whether this represents a sudden flip in Musk's position and on how much credit his comments deserve for any rebound.",
+      "why_it_matters": "Musk's endorsement carries outsized influence over cryptocurrency markets, and the timing alongside a quantum-computing milestone highlights Bitcoin's evolving security narrative.",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
+      "published_at": "2026-12-06T11:55:14+00:00",
+      "image_url": "assets/news/d1e4aef8cac8a744.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/28a9f6ecd5f39e528b8a684fa17cae7ef2cc956937a3390a56f69f23ac0b2ba8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F8b58ab65f9a85b229088ce19707187f7.jpg",
+      "image_credit": "Yahoo Finance",
+      "article_path": "data/articles/d1e4aef8cac8a744.json",
+      "word_count": 255,
+      "updated_at": "2026-12-07T05:01:43.977725+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 3,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 3,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 3,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Barron's",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Forbes",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (3 of 3 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "High",
+        "framing_note": "Barron's and Yahoo Finance treat Musk's comments as a supportive catalyst for Bitcoin's rebound, while Forbes emphasizes a sudden reversal with the phrase \"suddenly flips.\" All three outlets are rated Center, but verb choice—\"boost,\" \"agrees,\" \"flips\"—creates different impressions of Musk's consistency and influence.",
+        "loaded_language": [
+          "Boost From Elon Musk",
+          "Extremely Safe",
+          "Suddenly Flips",
+          "The Price Will Rebound Quickly"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Barron's",
+            "tone": "Favorable",
+            "note": "Credits Musk with boosting Bitcoin's rebound after an AI encryption scare."
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Reports Musk's endorsement of Bitcoin security alongside a Yale-NYU quantum test and a 26% weekly price drop."
+          },
+          {
+            "publisher": "Forbes",
+            "tone": "Critical",
+            "note": "Frames Musk's support as a sudden flip while quoting an optimistic price rebound."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
+          "publisher": "Barron's",
+          "lean": "Center",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeG4wWGFCNS1pXzRBSHNCT1RsUmtjMDBza05BRGN5LXdNSmRnblA4ejU1NENkZ2RFUG1fOVRpRlZycHJGVmZkXzV4NlVGZ3VpVDYtODV4VV9nTWloX3M4aGtRektQRDYyYlVKcEVGNldYWHptT2Nield5RkN5dmlxQmJWWENSOWVoZ3NSM0V3?oc=5"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-extremely-115514531.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONE13OWE1T1pGbjF3eEVVdGplQjdvNk1Ha05vc0xiVE4tSGFOZjVmYWZJbnNldG1rNDJZWEJSLV9YUGdEZTVkVjhTbWFEZ21pOFc4TVNNQ1E4X1BQbmp5RHhTUHFIcElGbHUydG5OQUdjNE16bU1Kc25VSXBNVkVpYTBncUZKd1RabzJDc3JlY3FhcHVhMWFUTUxObmVGaVYy?oc=5"
+        },
+        {
+          "url": "https://www.forbes.com/sites/digital-assets/2026/12/06/elon-musk-declares-the-ai-singularity-is-here-as-bitcoin-price-goes-into-sudden-free-fall/",
+          "publisher": "Forbes",
+          "lean": "Center",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ec23779aa43abd98",
       "title": "Elon Musk Calls Lewis Hamilton a Hypocrite Over Wealth Comments",
       "dek": "The Tesla and SpaceX CEO responded to Formula 1 driver Lewis Hamilton's remarks about global wealth inequality by calling him a hypocrite on X.",
@@ -15,7 +354,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 50,
-      "rank_score": 66.87,
+      "rank_score": 61.48,
       "corroboration_note": "All five outlets agree that Musk called Hamilton a hypocrite on X after Hamilton criticized wealth inequality at an Abu Dhabi press conference. They also agree Musk posted twice. Details remain thin: outlets do not consistently state whether Musk named his own net worth, whether Hamilton mentioned Musk by name, or whether any F1 or Ferrari representative has commented.",
       "why_it_matters": "The exchange highlights public friction between one of the world's richest people and a high-profile athlete over wealth distribution, playing out on Musk's own platform, X.",
       "url": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
@@ -158,225 +497,6 @@
       ]
     },
     {
-      "id": "533a345a832421bd",
-      "title": "SpaceX Launches Classified NRO Spy Satellites From California",
-      "dek": "SpaceX sent another batch of classified satellites to orbit for the U.S. National Reconnaissance Office on Dec. 5.",
-      "summary": "SpaceX launched classified spy satellites from California for the U.S. National Reconnaissance Office on Dec. 5, according to Space.com. The mission adds to the agency's proliferated satellite intelligence operations, while Fox News provided a live video stream of the event.",
-      "category": "SpaceX",
-      "confidence": "Corroborated",
-      "importance_score": 60,
-      "rank_score": 64.63,
-      "corroboration_note": "Both outlets confirm a SpaceX launch for the National Reconnaissance Office around Dec. 5. They differ in depth: Space.com provided mission context about proliferated intelligence operations, while Fox's supplied text offered only a live-stream prompt with no substantive details. The launch site is described only as California, and no rocket type or satellite count is confirmed.",
-      "why_it_matters": "The mission expands the U.S. intelligence community's orbital surveillance capacity and reinforces SpaceX's role in launching classified national security payloads.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-      "published_at": "2026-12-06T02:37:57+00:00",
-      "image_url": "assets/news/533a345a832421bd.webp",
-      "image_source_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
-      "image_credit": "Space.com",
-      "article_path": "data/articles/533a345a832421bd.json",
-      "word_count": 252,
-      "updated_at": "2026-12-06T05:02:17.120689+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 2,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 1,
-          "Lean Right": 0,
-          "Right": 1,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 50,
-          "Lean Right": 0,
-          "Right": 50
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 1,
-          "Right-leaning": 1
-        },
-        "covered_most_by": "Evenly split",
-        "outlet_lean": "Lean Right",
-        "outlet_lean_score": 1.0,
-        "top_outlets": [
-          {
-            "publisher": "Space.com",
-            "lean": "Center"
-          },
-          {
-            "publisher": "Fox News",
-            "lean": "Right"
-          }
-        ],
-        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Lean Right",
-        "tone_toward_musk": "Neutral",
-        "confidence": "Medium",
-        "framing_note": "Space.com frames the launch as an expansion of U.S. intelligence infrastructure, while Fox treats it primarily as a live video event. Neither outlet applies political framing to Musk or SpaceX; the difference is editorial format rather than ideological slant.",
-        "loaded_language": [
-          "classified spy satellites",
-          "proliferated satellite intelligence operations",
-          "WATCH LIVE"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Space.com",
-            "tone": "Neutral",
-            "note": "Straightforward mission report identifying the NRO customer and classified payloads without political framing."
-          },
-          {
-            "publisher": "Fox News",
-            "tone": "Neutral",
-            "note": "Promotes a live video stream of the launch; supplied excerpt contains no substantive mission reporting or political slant."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-          "publisher": "Space.com",
-          "lean": "Center",
-          "tone": "Neutral"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409326623112",
-          "publisher": "Fox News",
-          "lean": "Right",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsMlZscWRBb2NMdnh6SXJfbTF6RThCVVg5NXN1MWZxaFN1YW9ocFpaU3BzTG1jNjBPMC1pNmdpQmladDg3bWdmUm9feUlITWNoX2VuS3J3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9df437d9a6c871b3",
-      "title": "SpaceX Launches Multiple Satellites as Outlets Disagree on Payload and Launch Site",
-      "dek": "Reports conflict over whether the early December Falcon 9 mission carried NRO intelligence satellites, Canadian Earth-observation radar craft, or a mystery spacecraft, and whether it flew from California or Florida.",
-      "summary": "SpaceX flew a Falcon 9 mission in early December 2026 carrying multiple satellites, though outlets conflict on the payload, launch site, and date. Spaceflight Now reported an NRO intelligence mission from Vandenberg on Dec. 5, while CBS described Canadian MDA Chorus Earth-observation satellites launched Friday, and Space.com cited four radar satellites plus a mystery spacecraft from Florida. Spaceflight Now said the NRO confirmed successful deployment.",
-      "category": "SpaceX",
-      "confidence": "Corroborated",
-      "importance_score": 60,
-      "rank_score": 64.13,
-      "corroboration_note": "All outlets agree a SpaceX Falcon 9 carried multiple satellites in early December, but they disagree on the date (Dec. 4 vs Dec. 5), launch site (Vandenberg vs Florida), payload (NRO spy satellites vs Canadian MDA Chorus Earth-observation craft vs four radar satellites plus a mystery spacecraft), and mission count. Only Spaceflight Now includes a deployment confirmation from the NRO.",
-      "why_it_matters": "The flight adds to SpaceX’s high launch cadence and supports government and commercial Earth-observation or intelligence constellations, though the exact customer and purpose remain unclear from the coverage.",
-      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-      "published_at": "2026-12-05T18:44:12+00:00",
-      "image_url": "assets/news/9df437d9a6c871b3.webp",
-      "image_source_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
-      "image_credit": "Spaceflight Now",
-      "article_path": "data/articles/9df437d9a6c871b3.json",
-      "word_count": 210,
-      "updated_at": "2026-12-06T05:02:17.118349+00:00",
-      "coverage": {
-        "outlet_count": 3,
-        "rated_count": 2,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 1,
-          "Center": 1,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 1
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 50,
-          "Center": 50,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 1,
-          "Center": 1,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "Evenly split",
-        "outlet_lean": "Lean Left",
-        "outlet_lean_score": -0.5,
-        "top_outlets": [
-          {
-            "publisher": "Spaceflight Now",
-            "lean": "Unrated"
-          },
-          {
-            "publisher": "CBS News",
-            "lean": "Lean Left"
-          },
-          {
-            "publisher": "Space.com",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Lean Left",
-        "tone_toward_musk": "Neutral",
-        "confidence": "Medium",
-        "framing_note": "Spaceflight Now frames the launch as a national-security NRO mission; CBS emphasizes civilian Earth observation and includes a promotional MDA CEO quote; Space.com highlights a 'mystery spacecraft' and flight cadence. The outlets appear to describe different payloads or missions, suggesting either separate launches or conflicting sourcing rather than a unified political slant.",
-        "loaded_language": [
-          "intelligence-gathering satellites",
-          "spy satellites",
-          "mystery spacecraft",
-          "workhorse Falcon 9"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Spaceflight Now",
-            "tone": "Neutral",
-            "note": "Reports an NRO national-security launch from Vandenberg with NRO deployment confirmation."
-          },
-          {
-            "publisher": "CBS News",
-            "tone": "Neutral",
-            "note": "Highlights Canadian MDA Chorus Earth-observation satellites and quotes the company CEO."
-          },
-          {
-            "publisher": "Space.com",
-            "tone": "Neutral",
-            "note": "Emphasizes a 'mystery spacecraft' and notes it was the 126th Falcon 9 flight of the year."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-          "publisher": "Spaceflight Now",
-          "lean": "Unrated",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
-          "publisher": "CBS News",
-          "lean": "Lean Left",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODc0WWhfdzB0VWZRdmdFZFJBUnR1NmFra2JMamVoczZjYVp2MWxEd2xERWJjY0s2TmdOM0JNb0MxNDBoWlMxNmp2UEJ4UmQ1X2VWOUYwRU5qQ0tNN0FDcFNWbks2QWt1aFY4RnNYVHVtaEtNaGwyaHpYb2stTjc4VUt2aE5NT3VNNFVuRTZEWlg4TjVJ?oc=5"
-        },
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
-          "publisher": "Space.com",
-          "lean": "Center",
-          "tone": "Neutral"
-        }
-      ]
-    },
-    {
       "id": "0c2a70b2afa502ad",
       "title": "Tesla Launches Assisted Driving in China With Partial Approval",
       "dek": "Tesla has begun offering its FSD-based assisted-driving software in China under partial regulatory approval, priced at $9,600 for eligible AI4-equipped vehicles.",
@@ -384,7 +504,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 63.88,
+      "rank_score": 60.75,
       "corroboration_note": "All outlets agree that Tesla received partial approval and launched a hands-on assisted-driving product in China. They also concur on the AI4 hardware requirement and the May name change to Tesla Assisted Driving. Specific details such as the exact price, the number of eligible configurations, and which features are missing come mainly from Electrek and Bloomberg and are not repeated across every report.",
       "why_it_matters": "The rollout marks Tesla's first major deployment of its advanced driver-assistance system in China, one of its most important markets. The limited, hands-on nature of the approval indicates that fully autonomous operation remains distant.",
       "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
@@ -510,6 +630,225 @@
       ]
     },
     {
+      "id": "533a345a832421bd",
+      "title": "SpaceX Launches Classified NRO Satellites from California",
+      "dek": "SpaceX sent another batch of classified satellites to orbit for the U.S. National Reconnaissance Office on Dec. 5.",
+      "summary": "SpaceX launched a classified satellite mission for the U.S. National Reconnaissance Office from California on Dec. 5, according to Space.com. The launch adds to the agency’s proliferated satellite intelligence operations. Fox News promoted live coverage of the mission but provided no substantive details in the supplied report.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 60.33,
+      "corroboration_note": "Both outlets agree that SpaceX flew an NRO mission. Space.com supplies the date, launch location, classified nature, and context about proliferated intelligence operations; Fox News contributes only a live-coverage prompt with no verifiable details in the supplied text.",
+      "why_it_matters": "The mission expands the NRO’s proliferated intelligence satellite constellation and highlights SpaceX’s role in U.S. national security space launch. Because the payload is classified, public details about the satellites’ capabilities remain limited.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "published_at": "2026-12-06T02:37:57+00:00",
+      "image_url": "assets/news/533a345a832421bd.webp",
+      "image_source_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+      "image_credit": "Space.com",
+      "article_path": "data/articles/533a345a832421bd.json",
+      "word_count": 213,
+      "updated_at": "2026-12-07T05:01:43.982507+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 1,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 50,
+          "Lean Right": 0,
+          "Right": 50
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Right",
+        "outlet_lean_score": 1.0,
+        "top_outlets": [
+          {
+            "publisher": "Space.com",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Fox News",
+            "lean": "Right"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Right",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "Space.com uses straightforward, wire-style language focused on the mission and customer. Fox News’s supplied text is promotional and lacks substantive framing, so no meaningful partisan slant can be detected from the provided excerpts.",
+        "loaded_language": [
+          "classified spy satellites",
+          "WATCH LIVE",
+          "proliferated satellite intelligence operations"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Space.com",
+            "tone": "Neutral",
+            "note": "Factual mission report identifying classified NRO payload and California launch site."
+          },
+          {
+            "publisher": "Fox News",
+            "tone": "Neutral",
+            "note": "Live-event promotion with no substantive details in supplied excerpt."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "publisher": "Space.com",
+          "lean": "Center",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409326623112",
+          "publisher": "Fox News",
+          "lean": "Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsMlZscWRBb2NMdnh6SXJfbTF6RThCVVg5NXN1MWZxaFN1YW9ocFpaU3BzTG1jNjBPMC1pNmdpQmladDg3bWdmUm9feUlITWNoX2VuS3J3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "9df437d9a6c871b3",
+      "title": "SpaceX Launches Multiple Satellites as Outlets Disagree on Payload and Launch Site",
+      "dek": "Reports conflict over whether the early December Falcon 9 mission carried NRO intelligence satellites, Canadian Earth-observation radar craft, or a mystery spacecraft, and whether it flew from California or Florida.",
+      "summary": "SpaceX flew a Falcon 9 mission in early December 2026 carrying multiple satellites, though outlets conflict on the payload, launch site, and date. Spaceflight Now reported an NRO intelligence mission from Vandenberg on Dec. 5, while CBS described Canadian MDA Chorus Earth-observation satellites launched Friday, and Space.com cited four radar satellites plus a mystery spacecraft from Florida. Spaceflight Now said the NRO confirmed successful deployment.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 60,
+      "rank_score": 58.58,
+      "corroboration_note": "All outlets agree a SpaceX Falcon 9 carried multiple satellites in early December, but they disagree on the date (Dec. 4 vs Dec. 5), launch site (Vandenberg vs Florida), payload (NRO spy satellites vs Canadian MDA Chorus Earth-observation craft vs four radar satellites plus a mystery spacecraft), and mission count. Only Spaceflight Now includes a deployment confirmation from the NRO.",
+      "why_it_matters": "The flight adds to SpaceX’s high launch cadence and supports government and commercial Earth-observation or intelligence constellations, though the exact customer and purpose remain unclear from the coverage.",
+      "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+      "published_at": "2026-12-05T18:44:12+00:00",
+      "image_url": "assets/news/9df437d9a6c871b3.webp",
+      "image_source_url": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
+      "image_credit": "Spaceflight Now",
+      "article_path": "data/articles/9df437d9a6c871b3.json",
+      "word_count": 210,
+      "updated_at": "2026-12-06T05:02:17.118349+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 50,
+          "Center": 50,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -0.5,
+        "top_outlets": [
+          {
+            "publisher": "Spaceflight Now",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "CBS News",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "Space.com",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "Spaceflight Now frames the launch as a national-security NRO mission; CBS emphasizes civilian Earth observation and includes a promotional MDA CEO quote; Space.com highlights a 'mystery spacecraft' and flight cadence. The outlets appear to describe different payloads or missions, suggesting either separate launches or conflicting sourcing rather than a unified political slant.",
+        "loaded_language": [
+          "intelligence-gathering satellites",
+          "spy satellites",
+          "mystery spacecraft",
+          "workhorse Falcon 9"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Spaceflight Now",
+            "tone": "Neutral",
+            "note": "Reports an NRO national-security launch from Vandenberg with NRO deployment confirmation."
+          },
+          {
+            "publisher": "CBS News",
+            "tone": "Neutral",
+            "note": "Highlights Canadian MDA Chorus Earth-observation satellites and quotes the company CEO."
+          },
+          {
+            "publisher": "Space.com",
+            "tone": "Neutral",
+            "note": "Emphasizes a 'mystery spacecraft' and notes it was the 126th Falcon 9 flight of the year."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
+          "publisher": "Spaceflight Now",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
+          "publisher": "CBS News",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQODc0WWhfdzB0VWZRdmdFZFJBUnR1NmFra2JMamVoczZjYVp2MWxEd2xERWJjY0s2TmdOM0JNb0MxNDBoWlMxNmp2UEJ4UmQ1X2VWOUYwRU5qQ0tNN0FDcFNWbks2QWt1aFY4RnNYVHVtaEtNaGwyaHpYb2stTjc4VUt2aE5NT3VNNFVuRTZEWlg4TjVJ?oc=5"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+          "publisher": "Space.com",
+          "lean": "Center",
+          "tone": "Neutral"
+        }
+      ]
+    },
+    {
       "id": "6df24d237386cbed",
       "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles Over Acceleration Claims",
       "dek": "The U.S. auto-safety agency denied a recall petition after concluding that sudden acceleration incidents were likely caused by driver error rather than a vehicle defect.",
@@ -517,7 +856,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 61.98,
+      "rank_score": 56.52,
       "corroboration_note": "Both outlets agree that the U.S. government rejected a recall petition for about 2.2 million Tesla vehicles over sudden acceleration claims. They concur on the core outcome but differ in characterization: Teslarati calls it a win for Tesla, while Reuters states it factually. No outlet disputes the rejection itself, though details beyond the agency's conclusion are limited.",
       "why_it_matters": "The decision spares Tesla from a potential recall affecting roughly 2.2 million vehicles and closes this specific regulatory avenue over acceleration claims. It also illustrates how NHTSA weighs driver error against alleged vehicle defects in high-profile petitions.",
       "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
@@ -617,7 +956,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 60.27,
+      "rank_score": 54.69,
       "corroboration_note": "Both outlets agree that Musk criticized or defended Huang in connection with the Senate hearing and that the hearing concerned AI chips, China, and national security. What is uncertain or disputed: the specific claims made at the hearing, the identity of the \"other tech leaders\" named by the Times, whether Huang testified, and whether Musk will actually testify.",
       "why_it_matters": "Musk's intervention ties him to the high-stakes policy debate over AI semiconductors, U.S.-China relations, and national security. It also signals his willingness to insert himself into congressional scrutiny of the broader tech industry.",
       "url": "https://www.yahoo.com/news/politics/articles/just-politicians-looking-soundbites-elon-190012178.html",
@@ -713,84 +1052,85 @@
       ]
     },
     {
-      "id": "3276ecf239a4b53b",
-      "title": "Musk Signals Bitcoin Confidence as Cryptocurrency Selloff Continues",
-      "dek": "Elon Musk replied with a hundred emoji to a post predicting Bitcoin's recovery, even as one outlet framed the market decline as worsening despite his involvement.",
-      "summary": "Elon Musk signaled agreement that Bitcoin can recover from its recent crash, replying with a 💯 emoji to a post arguing for a bounce-back. The Tesla and SpaceX chief executive has told investors he is optimistic about the cryptocurrency, while Bitcoin traded near $43,700 on Friday evening. Barron's characterized the selloff as worsening, suggesting Musk's comments may not be enough to reverse the decline.",
-      "category": "Tesla",
+      "id": "cf190fc94f213080",
+      "title": "SpaceX President Says Welders and Tradespeople Out-Earn Entry-Level Engineers",
+      "dek": "Gwynne Shotwell’s remarks at the Reagan National Defense Forum highlight a shifting pay dynamic between skilled trades and new engineering graduates.",
+      "summary": "SpaceX President Gwynne Shotwell said at the Reagan National Defense Forum that skilled tradespeople at the company’s factories and data centers earn more than entry-level engineers. The comments come as AI companies race to build data centers and the U.S. faces a growing shortage of welders, electricians, and other trades workers.",
+      "category": "SpaceX",
       "confidence": "Corroborated",
-      "importance_score": 65,
-      "rank_score": 56.71,
-      "corroboration_note": "Both outlets agree Musk signaled confidence in Bitcoin's recovery through his emoji reply and recent investor comments. What is uncertain is whether his influence can reverse the price decline, as Barron's suggests the selloff is worsening while Yahoo emphasizes Musk's optimism and downplays an AI security scare.",
-      "why_it_matters": "Musk's public comments continue to move cryptocurrency markets, and the divergence in coverage highlights uncertainty over whether his influence can halt Bitcoin's decline.",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
-      "published_at": "2026-12-05T06:28:00+00:00",
-      "image_url": "assets/news/3276ecf239a4b53b.webp",
-      "image_source_url": "https://s.yimg.com/lo/mysterio/api/bfcdea9f2661b5c1ddd037d220456902ca47cd2cf917c703dafc6cf6cce5c272/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Ff622a97654e7b7b6e0147c0e44b380a6.jpg",
-      "image_credit": "Yahoo Finance",
-      "article_path": "data/articles/3276ecf239a4b53b.json",
-      "word_count": 245,
-      "updated_at": "2026-12-05T17:02:14.252867+00:00",
+      "importance_score": 55,
+      "rank_score": 53.63,
+      "corroboration_note": "Both outlets agree that Shotwell compared trade wages to entry-level engineer pay at the Reagan National Defense Forum and tied it to data-center construction. They differ in emphasis: Business Insider centers SpaceX and AI demand, while Fortune adds Jamie Dimon’s defense-industry comments and the $1.5 trillion capital initiative. Exact pay figures, the number of workers affected, and whether the comparison covers total compensation or base salary are not provided.",
+      "why_it_matters": "The remarks signal that demand for data-center and factory labor is pushing some trade wages above starting engineering salaries, with potential ripple effects for recruiting across aerospace and AI.",
+      "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
+      "published_at": "2026-12-05T21:50:00+00:00",
+      "image_url": "assets/news/cf190fc94f213080.webp",
+      "image_source_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305152656-e1796502222551.jpg?format=webp&w=1600&quality=88",
+      "image_credit": "Fortune",
+      "article_path": "data/articles/cf190fc94f213080.json",
+      "word_count": 196,
+      "updated_at": "2026-12-07T05:01:43.979337+00:00",
       "coverage": {
         "outlet_count": 2,
         "rated_count": 2,
         "lean_counts": {
           "Left": 0,
-          "Lean Left": 0,
-          "Center": 2,
+          "Lean Left": 1,
+          "Center": 1,
           "Lean Right": 0,
           "Right": 0,
           "Unrated": 0
         },
         "lean_percents": {
           "Left": 0,
-          "Lean Left": 0,
-          "Center": 100,
+          "Lean Left": 50,
+          "Center": 50,
           "Lean Right": 0,
           "Right": 0
         },
         "side_counts": {
-          "Left-leaning": 0,
-          "Center": 2,
+          "Left-leaning": 1,
+          "Center": 1,
           "Right-leaning": 0
         },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.0,
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -0.5,
         "top_outlets": [
           {
-            "publisher": "Yahoo Finance",
-            "lean": "Center"
+            "publisher": "Business Insider",
+            "lean": "Lean Left"
           },
           {
-            "publisher": "Barron's",
+            "publisher": "Fortune",
             "lean": "Center"
           }
         ],
-        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
       },
       "bias": {
         "overall_lean": "Center",
         "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Mixed",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Neutral",
         "confidence": "Medium",
-        "framing_note": "Yahoo Finance frames Musk's emoji as a positive signal of confidence and recovery, while Barron's uses the same event to suggest the selloff is worsening despite Musk's involvement. The outlets emphasize opposite implications of Musk's market influence.",
+        "framing_note": "Both outlets rely on nearly identical wire-style facts about Shotwell’s wage comparison, so the coverage is broadly neutral. Business Insider adds informal phrasing and an AI-data-center frame, while Fortune widens the lens to defense contractors and Jamie Dimon’s comments on capital versus labor.",
         "loaded_language": [
-          "Even Elon Musk Can’t Stop It",
-          "agrees Bitcoin can recover from crash",
-          "signaled he thinks the cryptocurrency can bounce back"
+          "make more dough",
+          "blue-collar workers",
+          "great money",
+          "hefty pay"
         ],
         "outlet_framing": [
           {
-            "publisher": "Yahoo Finance",
+            "publisher": "Business Insider",
             "tone": "Neutral",
-            "note": "Emphasizes Musk's optimism and the 💯 emoji without questioning his market impact."
+            "note": "Frames Shotwell’s comment as a direct appeal to blue-collar workers using informal phrasing like “make more dough.”"
           },
           {
-            "publisher": "Barron's",
-            "tone": "Critical",
-            "note": "Frames the selloff as worsening and casts doubt on Musk's ability to reverse it."
+            "publisher": "Fortune",
+            "tone": "Neutral",
+            "note": "Pairs Shotwell’s claim with Jamie Dimon’s defense-contractor labor-shortage remarks and a $1.5 trillion initiative."
           }
         ],
         "method": "ai",
@@ -799,18 +1139,18 @@
       "analysis_method": "ai",
       "sources": [
         {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
-          "publisher": "Yahoo Finance",
-          "lean": "Center",
+          "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
+          "publisher": "Business Insider",
+          "lean": "Lean Left",
           "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5"
+          "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjg3ckJwbVBnR2tjcmNwVWNLd1kxc3RpU2hFaExZNF9xUUZ4dTNqZ284Rk5YbmNweGVIZWdiNVltNml3alZFdVAxRVRuS0daWElRS01CZzNNbEZra0ljYmthTExxRkFCRDh5R19xOE9HT1JWdUZRQ0FCQ1hLLS1mQ1Q1UExEUjRod2N3OFhxc2JOYlFPd0F6VXVIRkJRMnhOUWc?oc=5"
         },
         {
-          "url": "https://www.barrons.com/articles/bitcoin-price-crypto-selloff-death-cross-4a717aec",
-          "publisher": "Barron's",
+          "url": "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/",
+          "publisher": "Fortune",
           "lean": "Center",
-          "tone": "Critical",
-          "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ROMWs4SHNnN1M4SWF5bHk4TDlYR0tER3hTNGRBSG1oTjFhUHM1ejZsamx3TE8wbWtLQkpoSjlnbG9IZXhjLVBFY3Q0M1BYVU04NDhPRVcxWVFsaTlsUnotdC04MHVvcVVMQm1ZZ3BpNzZiY0ZWTmdFUklJMmR2ZzljOE5hMzdVYVE?oc=5"
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3FrdVNUQkE2d0Y3NlhkSkdYWGFzY1o3RWQ1VGZ4Z0s3akdBLV8tdUhybEk3VmFjcjNId1Foa1FCNnJ5V3c5NTQ3Z05BTFd5bTBKdHZ6VGx3MTdMclAxbDJxZFRxTERtMzBqV3BpTjBfMFpsSHMtRnRhcFpRZWRBaGx5SzFKU3RfbktIVFBNWWgwZ3MxZWhfY2dZZHBjR0tPa1Vzc3I1eThLZHMtSUw1S05PcW1rWC1rSXZxLTNaODlwY1ZudHQ4?oc=5"
         }
       ]
     },
@@ -822,7 +1162,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 56.68,
+      "rank_score": 52.88,
       "corroboration_note": "Both outlets agree that Clinton anticipates prosecution of Musk and DOGE staffers and used the term 'Muskrats.' What is uncertain is whether any specific laws were allegedly broken, whether an investigation exists, or what conduct Clinton was referencing.",
       "why_it_matters": "The comments highlight ongoing political and legal scrutiny of Musk's role in the federal Department of Government Efficiency and its spending overhaul. They also suggest that prominent Democrats are framing DOGE's work as potentially unlawful.",
       "url": "https://nypost.com/2026/12/04/us-news/hillary-clinton-rips-elon-musks-doge-tenure-says-she-looks-forward-to-him-being-prosecuted/",
@@ -924,7 +1264,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 55.97,
+      "rank_score": 52.82,
       "corroboration_note": "Both outlets agree that the FCC authorized SpaceX to deploy up to 1 million satellites for Starmind and that the project involves orbital AI data centers. Yahoo Finance supplies technical details about power and cooling, while CNBC emphasizes a Bernstein analyst claim that shares could nearly double. The launch timeline, costs, and whether the share-price projection will materialize remain uncertain.",
       "why_it_matters": "It marks a regulatory milestone for Musk's plan to move AI computing off-world, potentially easing pressure on Earth's power grids and land use. If realized, it would give SpaceX a new revenue stream in the booming AI infrastructure market.",
       "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
@@ -1019,6 +1359,108 @@
       ]
     },
     {
+      "id": "3276ecf239a4b53b",
+      "title": "Musk Signals Bitcoin Confidence as Cryptocurrency Selloff Continues",
+      "dek": "Elon Musk replied with a hundred emoji to a post predicting Bitcoin's recovery, even as one outlet framed the market decline as worsening despite his involvement.",
+      "summary": "Elon Musk signaled agreement that Bitcoin can recover from its recent crash, replying with a 💯 emoji to a post arguing for a bounce-back. The Tesla and SpaceX chief executive has told investors he is optimistic about the cryptocurrency, while Bitcoin traded near $43,700 on Friday evening. Barron's characterized the selloff as worsening, suggesting Musk's comments may not be enough to reverse the decline.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 52.41,
+      "corroboration_note": "Both outlets agree Musk signaled confidence in Bitcoin's recovery through his emoji reply and recent investor comments. What is uncertain is whether his influence can reverse the price decline, as Barron's suggests the selloff is worsening while Yahoo emphasizes Musk's optimism and downplays an AI security scare.",
+      "why_it_matters": "Musk's public comments continue to move cryptocurrency markets, and the divergence in coverage highlights uncertainty over whether his influence can halt Bitcoin's decline.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
+      "published_at": "2026-12-05T06:28:00+00:00",
+      "image_url": "assets/news/3276ecf239a4b53b.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/bfcdea9f2661b5c1ddd037d220456902ca47cd2cf917c703dafc6cf6cce5c272/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Ff622a97654e7b7b6e0147c0e44b380a6.jpg",
+      "image_credit": "Yahoo Finance",
+      "article_path": "data/articles/3276ecf239a4b53b.json",
+      "word_count": 245,
+      "updated_at": "2026-12-05T17:02:14.252867+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Barron's",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "Yahoo Finance frames Musk's emoji as a positive signal of confidence and recovery, while Barron's uses the same event to suggest the selloff is worsening despite Musk's involvement. The outlets emphasize opposite implications of Musk's market influence.",
+        "loaded_language": [
+          "Even Elon Musk Can’t Stop It",
+          "agrees Bitcoin can recover from crash",
+          "signaled he thinks the cryptocurrency can bounce back"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Emphasizes Musk's optimism and the 💯 emoji without questioning his market impact."
+          },
+          {
+            "publisher": "Barron's",
+            "tone": "Critical",
+            "note": "Frames the selloff as worsening and casts doubt on Musk's ability to reverse it."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5"
+        },
+        {
+          "url": "https://www.barrons.com/articles/bitcoin-price-crypto-selloff-death-cross-4a717aec",
+          "publisher": "Barron's",
+          "lean": "Center",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ROMWs4SHNnN1M4SWF5bHk4TDlYR0tER3hTNGRBSG1oTjFhUHM1ejZsamx3TE8wbWtLQkpoSjlnbG9IZXhjLVBFY3Q0M1BYVU04NDhPRVcxWVFsaTlsUnotdC04MHVvcVVMQm1ZZ3BpNzZiY0ZWTmdFUklJMmR2ZzljOE5hMzdVYVE?oc=5"
+        }
+      ]
+    },
+    {
       "id": "64d3d47a0b84c707",
       "title": "Musk Addresses Shareholders as Outlets Differ on Cybertruck, SpaceX and Legal Reaction",
       "dek": "Elon Musk spoke at Tesla's 2026 shareholder meeting, but coverage split between product debates, a SpaceX deal, and reported legal unease.",
@@ -1026,7 +1468,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 54.92,
+      "rank_score": 51.4,
       "corroboration_note": "All three outlets agree Musk attended and spoke at Tesla's 2026 shareholder meeting. They diverge on what he emphasized: Bloomberg says he avoided SpaceX deal talk, TESLARATI says he debated Cybertruck versus Cybercab, and Electrek implies legal anxiety without specifying the trigger. No outlet provides a full transcript or direct quotes.",
       "why_it_matters": "The meeting touched on Tesla's vehicle roadmap and potential corporate ties to SpaceX, both of which could affect investor confidence and Tesla's strategic direction.",
       "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
@@ -1134,218 +1576,6 @@
       ]
     },
     {
-      "id": "c8aaa6ef0eb5687f",
-      "title": "Tesla Stock-Price Headlines Contain No News Event Details",
-      "dek": "The supplied Reuters and Wall Street Journal items are generic Tesla stock-page headlines with no article text or reported event.",
-      "summary": "The two reports provide only headlines for Tesla stock-price pages, dated December 6 and December 5, 2026 respectively. Neither includes a snippet, article excerpt, or description of a specific occurrence involving Elon Musk or Tesla. Consequently, no substantive news event can be summarized from the provided material.",
-      "category": "Tesla",
-      "confidence": "Corroborated",
-      "importance_score": 10,
-      "rank_score": 52.25,
-      "corroboration_note": "Both outlets supply only generic Tesla stock-page headlines and offer no shared facts about an event. It is uncertain whether any news event occurred; nothing is presented that can be corroborated or disputed.",
-      "why_it_matters": "Without article text, there is no verifiable event to assess for market or company significance. The headlines alone do not indicate any action by Musk, Tesla, or regulators.",
-      "url": "https://www.reuters.com/markets/companies/TSLA.O/",
-      "published_at": "2026-12-06T16:44:23+00:00",
-      "image_url": "",
-      "image_source_url": "",
-      "image_credit": "",
-      "article_path": "data/articles/c8aaa6ef0eb5687f.json",
-      "word_count": 77,
-      "updated_at": "2026-12-06T17:02:34.474506+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 2,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 2,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 100,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 2,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.0,
-        "top_outlets": [
-          {
-            "publisher": "Reuters",
-            "lean": "Center"
-          },
-          {
-            "publisher": "The Wall Street Journal",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Neutral",
-        "confidence": "Low",
-        "framing_note": "The headlines are near-identical wire-style stock-page titles with no editorial framing. No slant toward or against Musk can be detected from the supplied text.",
-        "loaded_language": [],
-        "outlet_framing": [
-          {
-            "publisher": "Reuters",
-            "tone": "Neutral",
-            "note": "Headline is a generic stock-page title with no evaluative language."
-          },
-          {
-            "publisher": "The Wall Street Journal",
-            "tone": "Neutral",
-            "note": "Headline is a generic stock-page title with no evaluative language."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.reuters.com/markets/companies/TSLA.O/",
-          "publisher": "Reuters",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVlA5X1VtZkpsMHdqSUN2bm1IWm1lcmFLVjZqaWFMOEd1X2FpRVoxQ05WOUc2VWV0QVZONE5aazJuLWZSTHNNcHlDSHJKcnhtS3dmaUZhU2tGY29JNWc?oc=5"
-        },
-        {
-          "url": "https://www.wsj.com/market-data/stock/tsla",
-          "publisher": "The Wall Street Journal",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yUWpTN1JMd3ZLczRYLXhCN05SUEpaSENjTUwwY1F6RUdZTlp1bldYTFRSVHE3bGtjc1dfck1CRldXdDNLclZIRzhBczZVbkR0YjRQdA?oc=5"
-        }
-      ],
-      "image_checked_at": "2026-12-06T17:02:34.850518+00:00"
-    },
-    {
-      "id": "d6d22609c3e2b586",
-      "title": "Elon Musk’s Father Hospitalized in Rome After Suspected Mini-Stroke",
-      "dek": "Errol Musk, 80, is in intensive care at a Rome hospital following a suspected transient ischemic attack, according to a hospital spokesperson.",
-      "summary": "Errol Musk, the 80-year-old father of Elon Musk, was admitted to intensive care in Rome on Saturday after a suspected mini-stroke. He underwent CT angiography and MRI scans and remains under observation, with doctors saying his life is not in danger.",
-      "category": "Other",
-      "confidence": "Corroborated",
-      "importance_score": 35,
-      "rank_score": 51.88,
-      "corroboration_note": "All three outlets agree that Errol Musk was admitted to intensive care in Rome after a suspected mini-stroke and that his life is not in danger. What remains uncertain is whether the suspected diagnosis is confirmed and whether Elon Musk will comment publicly.",
-      "why_it_matters": "The story concerns a close family member of one of the world’s most prominent business figures, though it has no direct bearing on Tesla, SpaceX, or xAI operations.",
-      "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
-      "published_at": "2026-12-05T16:47:24+00:00",
-      "image_url": "assets/news/d6d22609c3e2b586.webp",
-      "image_source_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ferrol-musk-south-african-businessman-151090914.jpg?w%3D1024=",
-      "image_credit": "New York Post",
-      "article_path": "data/articles/d6d22609c3e2b586.json",
-      "word_count": 240,
-      "updated_at": "2026-12-06T17:02:34.473349+00:00",
-      "coverage": {
-        "outlet_count": 3,
-        "rated_count": 3,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 1,
-          "Center": 1,
-          "Lean Right": 1,
-          "Right": 0,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 33,
-          "Center": 33,
-          "Lean Right": 33,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 1,
-          "Center": 1,
-          "Right-leaning": 1
-        },
-        "covered_most_by": "Evenly split",
-        "outlet_lean": "Balanced",
-        "outlet_lean_score": 0.0,
-        "top_outlets": [
-          {
-            "publisher": "New York Post",
-            "lean": "Lean Right"
-          },
-          {
-            "publisher": "CNN",
-            "lean": "Lean Left"
-          },
-          {
-            "publisher": "Reuters",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Coverage is evenly split across the spectrum (3 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Balanced",
-        "tone_toward_musk": "Neutral",
-        "confidence": "High",
-        "framing_note": "The headlines are near-identical wire copy, and all three outlets lead with the same attributed facts without editorializing. There is no meaningful left-right slant in the coverage.",
-        "loaded_language": [],
-        "outlet_framing": [
-          {
-            "publisher": "New York Post",
-            "tone": "Neutral",
-            "note": "Headline mirrors wire report; no editorializing beyond standard celebrity-news framing."
-          },
-          {
-            "publisher": "CNN",
-            "tone": "Neutral",
-            "note": "Straightforward attribution to hospital spokesperson and Reuters; no opinion language."
-          },
-          {
-            "publisher": "Reuters",
-            "tone": "Neutral",
-            "note": "Wire-style factual report; concise and attribution-driven."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
-          "publisher": "New York Post",
-          "lean": "Lean Right",
-          "tone": "Neutral"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/05/europe/errol-musk-italy-hospital-intl",
-          "publisher": "CNN",
-          "lean": "Lean Left",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5"
-        },
-        {
-          "url": "https://www.reuters.com/world/europe/elon-musks-father-errol-hospitalised-rome-after-suspected-mini-stroke-2026-12-05/",
-          "publisher": "Reuters",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5"
-        }
-      ]
-    },
-    {
       "id": "b3fc042977544d6e",
       "title": "Musk Says Bitcoin Faces No Immediate AI Risk as Crypto Market Falls",
       "dek": "Elon Musk downplayed AI-related risks to Bitcoin and voiced confidence in its long-term future amid a sharp cryptocurrency sell-off.",
@@ -1353,7 +1583,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 51.39,
+      "rank_score": 49.15,
       "corroboration_note": "All three outlets agree Musk expressed confidence in Bitcoin’s long-term future and downplayed immediate AI-related risk. They disagree on timing—Yahoo says Friday, Bitcoin Magazine says Thursday—and on venue, citing an X post versus a Tesla shareholder meeting. The severity of the sell-off is also described inconsistently.",
       "why_it_matters": "Musk’s comments carry outsized influence over cryptocurrency markets, and his intervention comes amid growing investor anxiety about AI and quantum computing threats to digital-asset security.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
@@ -1472,7 +1702,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 49.84,
+      "rank_score": 47.55,
       "corroboration_note": "Both outlets agree Musk did not discuss the SpaceX merger and that shareholders were disappointed. They disagree on characterization: The Verge frames the session as fawning and cites a $3.7 trillion valuation and gag order, while Yahoo Finance reports the silence factually. The merger's existence, value, and terms remain unconfirmed.",
       "why_it_matters": "The silence leaves a potentially transformative corporate combination unresolved, while the shareholder focus on robotaxis shows where investor attention is actually concentrated.",
       "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
@@ -1569,6 +1799,218 @@
       "image_checked_at": "2026-12-04T21:09:33.681022+00:00"
     },
     {
+      "id": "d6d22609c3e2b586",
+      "title": "Elon Musk’s Father Hospitalized in Rome After Suspected Mini-Stroke",
+      "dek": "Errol Musk, 80, is in intensive care at a Rome hospital following a suspected transient ischemic attack, according to a hospital spokesperson.",
+      "summary": "Errol Musk, the 80-year-old father of Elon Musk, was admitted to intensive care in Rome on Saturday after a suspected mini-stroke. He underwent CT angiography and MRI scans and remains under observation, with doctors saying his life is not in danger.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 35,
+      "rank_score": 46.55,
+      "corroboration_note": "All three outlets agree that Errol Musk was admitted to intensive care in Rome after a suspected mini-stroke and that his life is not in danger. What remains uncertain is whether the suspected diagnosis is confirmed and whether Elon Musk will comment publicly.",
+      "why_it_matters": "The story concerns a close family member of one of the world’s most prominent business figures, though it has no direct bearing on Tesla, SpaceX, or xAI operations.",
+      "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
+      "published_at": "2026-12-05T16:47:24+00:00",
+      "image_url": "assets/news/d6d22609c3e2b586.webp",
+      "image_source_url": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ferrol-musk-south-african-businessman-151090914.jpg?w%3D1024=",
+      "image_credit": "New York Post",
+      "article_path": "data/articles/d6d22609c3e2b586.json",
+      "word_count": 240,
+      "updated_at": "2026-12-06T17:02:34.473349+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 3,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 1,
+          "Lean Right": 1,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 33,
+          "Center": 33,
+          "Lean Right": 33,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 1,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Balanced",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "New York Post",
+            "lean": "Lean Right"
+          },
+          {
+            "publisher": "CNN",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "Reuters",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (3 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Balanced",
+        "tone_toward_musk": "Neutral",
+        "confidence": "High",
+        "framing_note": "The headlines are near-identical wire copy, and all three outlets lead with the same attributed facts without editorializing. There is no meaningful left-right slant in the coverage.",
+        "loaded_language": [],
+        "outlet_framing": [
+          {
+            "publisher": "New York Post",
+            "tone": "Neutral",
+            "note": "Headline mirrors wire report; no editorializing beyond standard celebrity-news framing."
+          },
+          {
+            "publisher": "CNN",
+            "tone": "Neutral",
+            "note": "Straightforward attribution to hospital spokesperson and Reuters; no opinion language."
+          },
+          {
+            "publisher": "Reuters",
+            "tone": "Neutral",
+            "note": "Wire-style factual report; concise and attribution-driven."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
+          "publisher": "New York Post",
+          "lean": "Lean Right",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/05/europe/errol-musk-italy-hospital-intl",
+          "publisher": "CNN",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/elon-musks-father-errol-hospitalised-rome-after-suspected-mini-stroke-2026-12-05/",
+          "publisher": "Reuters",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXdUcVk3QXZjSUQxcDFfV3JGVXR0OC1sQ0VBWTdGSFJHZE11ZVBTU19wOWxTR3IwODBpSTFWMFNIRm5DX2QtcGJHQlhvekpVdGRsZ2QzZnRSWGFHWHIwYTh3NndwelBqeDRPeExYU2xGMkVCSV9vYUFOZGR5ZzAzNVp2VDBvaDZKTFg0cnpUN09EamdLNlRRSzNDODY1M1BrVTQ1dEVqWS1oVTVHRldWMHRBMnZaWlkxdnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c8aaa6ef0eb5687f",
+      "title": "Tesla Stock-Price Headlines Contain No News Event Details",
+      "dek": "The supplied Reuters and Wall Street Journal items are generic Tesla stock-page headlines with no article text or reported event.",
+      "summary": "The two reports provide only headlines for Tesla stock-price pages, dated December 6 and December 5, 2026 respectively. Neither includes a snippet, article excerpt, or description of a specific occurrence involving Elon Musk or Tesla. Consequently, no substantive news event can be summarized from the provided material.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 10,
+      "rank_score": 43.46,
+      "corroboration_note": "Both outlets supply only generic Tesla stock-page headlines and offer no shared facts about an event. It is uncertain whether any news event occurred; nothing is presented that can be corroborated or disputed.",
+      "why_it_matters": "Without article text, there is no verifiable event to assess for market or company significance. The headlines alone do not indicate any action by Musk, Tesla, or regulators.",
+      "url": "https://www.reuters.com/markets/companies/TSLA.O/",
+      "published_at": "2026-12-06T16:44:23+00:00",
+      "image_url": "",
+      "image_source_url": "",
+      "image_credit": "",
+      "article_path": "data/articles/c8aaa6ef0eb5687f.json",
+      "word_count": 77,
+      "updated_at": "2026-12-06T17:02:34.474506+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Reuters",
+            "lean": "Center"
+          },
+          {
+            "publisher": "The Wall Street Journal",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Low",
+        "framing_note": "The headlines are near-identical wire-style stock-page titles with no editorial framing. No slant toward or against Musk can be detected from the supplied text.",
+        "loaded_language": [],
+        "outlet_framing": [
+          {
+            "publisher": "Reuters",
+            "tone": "Neutral",
+            "note": "Headline is a generic stock-page title with no evaluative language."
+          },
+          {
+            "publisher": "The Wall Street Journal",
+            "tone": "Neutral",
+            "note": "Headline is a generic stock-page title with no evaluative language."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/markets/companies/TSLA.O/",
+          "publisher": "Reuters",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NVlA5X1VtZkpsMHdqSUN2bm1IWm1lcmFLVjZqaWFMOEd1X2FpRVoxQ05WOUc2VWV0QVZONE5aazJuLWZSTHNNcHlDSHJKcnhtS3dmaUZhU2tGY29JNWc?oc=5"
+        },
+        {
+          "url": "https://www.wsj.com/market-data/stock/tsla",
+          "publisher": "The Wall Street Journal",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yUWpTN1JMd3ZLczRYLXhCN05SUEpaSENjTUwwY1F6RUdZTlp1bldYTFRSVHE3bGtjc1dfck1CRldXdDNLclZIRzhBczZVbkR0YjRQdA?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-06T17:02:34.850518+00:00"
+    },
+    {
       "id": "d3ae3162f5a10fb3",
       "title": "Grok Projects Wide 2028 Price Ranges for Cardano and Stellar",
       "dek": "xAI's chatbot issues bear, base, and bull crypto scenarios as both tokens trade lower.",
@@ -1576,7 +2018,7 @@
       "category": "xAI",
       "confidence": "Corroborated",
       "importance_score": 30,
-      "rank_score": 48.0,
+      "rank_score": 42.15,
       "corroboration_note": "Both outlets agree on the core prediction ranges and recent price drops. They differ slightly in emphasis, with Yahoo highlighting Cardano's usage lag and 24/7 Wall St. noting a modest Stellar preference. The key uncertainty is that Grok's predictions are unverified AI output, not financial forecasts.",
       "why_it_matters": "It shows how xAI's Grok is being used to generate crypto market speculation, though the predictions are unverified and the outlets carrying them have affiliate incentives.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/ai-price-prediction-grok-predicts-211748400.html",
@@ -1680,7 +2122,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 42,
-      "rank_score": 44.05,
+      "rank_score": 41.14,
       "corroboration_note": "All three outlets agree Musk called the hearing 'fake' and quoted his X post. Business Insider and Forbes confirm Huang was interrupted during the hearing. It is uncertain which senators participated, what the hearing covered, or who the 'handful of tech figures' defending Huang are.",
       "why_it_matters": "The exchange highlights Musk's willingness to publicly defend fellow tech leaders and criticize congressional oversight. It also signals his openness to turning a potential congressional appearance into a media spectacle.",
       "url": "https://www.businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12",
@@ -1799,7 +2241,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 40,
-      "rank_score": 41.53,
+      "rank_score": 38.1,
       "corroboration_note": "Both reports center on the Cybertruck, but they disagree in emphasis: Teslarati confirms a future v2, while the Times frames the original in the past tense. It is uncertain whether v2 replaces, supplements, or rebrands the existing truck, and no technical details are confirmed.",
       "why_it_matters": "A Cybertruck v2 could reshape Tesla's pickup lineup, but the lack of details leaves the original model's status unclear.",
       "url": "https://www.nytimes.com/section/magazine?page=5",
@@ -1895,13 +2337,14 @@
     }
   ],
   "new_packages_this_run": 5,
-  "archive_count": 17,
-  "lead_story_id": "ec23779aa43abd98",
+  "archive_count": 21,
+  "lead_story_id": "0b1a45e60c1745b7",
   "edition_slots": [
     "2026-12-05-00",
     "2026-12-05-12",
     "2026-12-06-00",
-    "2026-12-06-12"
+    "2026-12-06-12",
+    "2026-12-07-00"
   ],
   "front_page_minimum": 7,
   "front_page_maximum": null

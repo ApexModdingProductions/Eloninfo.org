@@ -1,0 +1,145 @@
+{
+  "id": "cf190fc94f213080",
+  "title": "SpaceX President Says Welders and Tradespeople Out-Earn Entry-Level Engineers",
+  "dek": "Gwynne Shotwell’s remarks at the Reagan National Defense Forum highlight a shifting pay dynamic between skilled trades and new engineering graduates.",
+  "summary": "SpaceX President Gwynne Shotwell said at the Reagan National Defense Forum that skilled tradespeople at the company’s factories and data centers earn more than entry-level engineers. The comments come as AI companies race to build data centers and the U.S. faces a growing shortage of welders, electricians, and other trades workers.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 55,
+  "corroboration_note": "Both outlets agree that Shotwell compared trade wages to entry-level engineer pay at the Reagan National Defense Forum and tied it to data-center construction. They differ in emphasis: Business Insider centers SpaceX and AI demand, while Fortune adds Jamie Dimon’s defense-industry comments and the $1.5 trillion capital initiative. Exact pay figures, the number of workers affected, and whether the comparison covers total compensation or base salary are not provided.",
+  "why_it_matters": "The remarks signal that demand for data-center and factory labor is pushing some trade wages above starting engineering salaries, with potential ripple effects for recruiting across aerospace and AI.",
+  "sections": [
+    {
+      "heading": "Shotwell’s Wage Comparison",
+      "paragraphs": [
+        "At the Reagan National Defense Forum, SpaceX President Gwynne Shotwell said skilled tradespeople working at the company’s factories and data centers—including a facility called Terafab—are earning more than engineers fresh out of college. She tied the remark to artificial intelligence companies racing to build data centers and said SpaceX is willing to pay a premium for blue-collar labor."
+      ]
+    },
+    {
+      "heading": "A Wider Trades Shortage",
+      "paragraphs": [
+        "Fortune places the comment in a broader labor crunch, reporting that the U.S. economy needs hundreds of thousands of skilled trades workers and that the shortfall could reach millions as baby boomers retire. That scarcity is producing “hefty pay” for workers with the right expertise. The same report included JPMorgan CEO Jamie Dimon, who said defense contractors have access to capital through a $1.5 trillion initiative but lack enough welders, electricians, and factory workers."
+      ]
+    },
+    {
+      "heading": "What the Pay Shift Signals",
+      "paragraphs": [
+        "Shotwell’s comparison upends the usual assumption that a new engineering degree pays more than the trades. By noting that welders can out-earn entry-level engineers, the remarks show how data-center construction and advanced manufacturing are changing labor-market economics, at least within SpaceX and the defense-industrial base. It also raises questions about how aerospace and AI firms will compete for technical talent."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Gwynne Shotwell said SpaceX tradespeople at factories and data centers earn more than entry-level engineers.",
+    "The comments were made during an interview at the Reagan National Defense Forum.",
+    "Fortune also reported Jamie Dimon saying defense contractors face a shortage of welders and electricians despite access to capital.",
+    "The U.S. skilled-trades shortfall may reach millions as baby boomers retire."
+  ],
+  "what_to_watch": [
+    "Whether SpaceX’s wage premium for tradespeople holds as more data centers come online.",
+    "How entry-level engineering salaries respond to competition from the trades.",
+    "Whether other defense contractors and AI firms match SpaceX’s pay for skilled workers."
+  ],
+  "sources": [
+    {
+      "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
+      "publisher": "Business Insider",
+      "domain": "businessinsider.com",
+      "lean": "Lean Left",
+      "title": "SpaceX's president says data center welders can now make more than entry-level engineers",
+      "published_at": "2026-12-06T17:24:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjg3ckJwbVBnR2tjcmNwVWNLd1kxc3RpU2hFaExZNF9xUUZ4dTNqZ284Rk5YbmNweGVIZWdiNVltNml3alZFdVAxRVRuS0daWElRS01CZzNNbEZra0ljYmthTExxRkFCRDh5R19xOE9HT1JWdUZRQ0FCQ1hLLS1mQ1Q1UExEUjRod2N3OFhxc2JOYlFPd0F6VXVIRkJRMnhOUWc?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames Shotwell’s comment as a direct appeal to blue-collar workers using informal phrasing like “make more dough.”"
+    },
+    {
+      "url": "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/",
+      "publisher": "Fortune",
+      "domain": "fortune.com",
+      "lean": "Center",
+      "title": "SpaceX president says the company's skilled tradespeople earn more money than starting engineers",
+      "published_at": "2026-12-05T21:50:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS3FrdVNUQkE2d0Y3NlhkSkdYWGFzY1o3RWQ1VGZ4Z0s3akdBLV8tdUhybEk3VmFjcjNId1Foa1FCNnJ5V3c5NTQ3Z05BTFd5bTBKdHZ6VGx3MTdMclAxbDJxZFRxTERtMzBqV3BpTjBfMFpsSHMtRnRhcFpRZWRBaGx5SzFKU3RfbktIVFBNWWgwZ3MxZWhfY2dZZHBjR0tPa1Vzc3I1eThLZHMtSUw1S05PcW1rWC1rSXZxLTNaODlwY1ZudHQ4?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Pairs Shotwell’s claim with Jamie Dimon’s defense-contractor labor-shortage remarks and a $1.5 trillion initiative."
+    }
+  ],
+  "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
+  "published_at": "2026-12-05T21:50:00+00:00",
+  "image_url": "assets/news/cf190fc94f213080.webp",
+  "image_source_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305152656-e1796502222551.jpg?format=webp&w=1600&quality=88",
+  "image_credit": "Fortune",
+  "word_count": 196,
+  "generated_at": "2026-12-07T05:01:43.979337+00:00",
+  "updated_at": "2026-12-07T05:01:43.979337+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 1,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 50,
+      "Center": 50,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 1,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Evenly split",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
+    "top_outlets": [
+      {
+        "publisher": "Business Insider",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "Fortune",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Both outlets rely on nearly identical wire-style facts about Shotwell’s wage comparison, so the coverage is broadly neutral. Business Insider adds informal phrasing and an AI-data-center frame, while Fortune widens the lens to defense contractors and Jamie Dimon’s comments on capital versus labor.",
+    "loaded_language": [
+      "make more dough",
+      "blue-collar workers",
+      "great money",
+      "hefty pay"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Business Insider",
+        "tone": "Neutral",
+        "note": "Frames Shotwell’s comment as a direct appeal to blue-collar workers using informal phrasing like “make more dough.”"
+      },
+      {
+        "publisher": "Fortune",
+        "tone": "Neutral",
+        "note": "Pairs Shotwell’s claim with Jamie Dimon’s defense-contractor labor-shortage remarks and a $1.5 trillion initiative."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 53.63,
+  "article_path": "data/articles/cf190fc94f213080.json"
+}
