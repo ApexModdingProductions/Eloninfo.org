@@ -1,0 +1,122 @@
+{
+  "id": "81c5cb83d3959393",
+  "title": "SpaceX and Tesla End Merger Talks; Analyst Calls Move Negative for Tesla",
+  "dek": "CNBC reports that William Blair's Jed Dorscheimer sees the ended talks as a clear negative for Tesla.",
+  "summary": "CNBC reported that merger talks between SpaceX and Tesla have ended. The report, tied to a \"Squawk on the Street\" segment, features William Blair's Jed Dorscheimer calling the outcome a clear negative for Tesla, with Jefferies' Sheila Kahyaoglu also participating.",
+  "category": "Tesla",
+  "confidence": "Developing",
+  "importance_score": 55,
+  "corroboration_note": "Only CNBC supplied a report. It states that SpaceX-Tesla merger talks ended and that analysts discussed them on CNBC. Uncertain or disputed: the terms of the talks, reasons for ending, independent confirmation, and any broader market impact.",
+  "why_it_matters": "The end of talks removes a potential combination between Tesla and SpaceX. An analyst's negative read for Tesla suggests the market may view the lost deal as a setback for the automaker.",
+  "sections": [
+    {
+      "heading": "What the Report Says",
+      "paragraphs": [
+        "CNBC's report concerns the conclusion of merger talks between SpaceX and Tesla. The story was presented as a market-development item tied to a segment on CNBC's \"Squawk on the Street.\" The headline specifically frames the outcome as a \"clear negative\" for Tesla, citing Jed Dorscheimer of William Blair. The snippet indicates that Dorscheimer appeared alongside Sheila Kahyaoglu of Jefferies to discuss the matter. Beyond that, the supplied excerpt contains no narrative details about the negotiations themselves. The report does not state whether the talks were formal or exploratory, nor does it identify any specific assets or operations that might have been combined."
+      ]
+    },
+    {
+      "heading": "Analyst Commentary Featured",
+      "paragraphs": [
+        "Jed Dorscheimer, identified as an analyst at William Blair, is quoted in the headline as viewing the end of talks as a clear negative for Tesla. Sheila Kahyaoglu of Jefferies is named as a co-participant in the same CNBC discussion. The excerpt does not reproduce Kahyaoglu's remarks, nor does it provide Dorscheimer's full reasoning. The report attributes the negative characterization to William Blair's analyst rather than to CNBC's own editorial voice."
+      ]
+    },
+    {
+      "heading": "Information Gaps in the Supplied Material",
+      "paragraphs": [
+        "The provided CNBC text is thin. After the headline and snippet, the remaining excerpt consists of newsletter signup language and a copyright notice for Versant Media, LLC. It does not disclose when the talks started or ended, what terms were under discussion, why the parties stopped negotiating, or how Tesla and SpaceX responded. With only one outlet's report available, there is no basis to compare framing across multiple newsrooms or to verify independent confirmation of the event. It also does not include stock-price movements, regulatory filings, or statements from either company's leadership."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "SpaceX and Tesla ended merger talks",
+    "Jed Dorscheimer of William Blair called the ending a \"clear negative\" for Tesla",
+    "Sheila Kahyaoglu of Jefferies joined the CNBC discussion",
+    "The discussion aired on CNBC's \"Squawk on the Street\""
+  ],
+  "what_to_watch": [
+    "Official statements from Tesla or SpaceX regarding the ended talks",
+    "Further analyst commentary on the strategic or financial implications",
+    "Any market reaction in Tesla shares"
+  ],
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
+      "publisher": "CNBC",
+      "domain": "cnbc.com",
+      "lean": "Center",
+      "title": "SpaceX merger talks ending is a 'clear negative' for Tesla, says William Blair's Jed Dorscheimer",
+      "published_at": "2026-12-07T16:41:10+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTdaSW1maW51eFBWX0szMlZxMlVsT0dMb25HaVJOV1ZIYWpQUjB3UEdxWlpJUVg1RFdZWEo1ZG1sa20wY3VfcVZ0REFVb19YNjNBc1VWWUc0WkJDLWkyTGp4VHdHTUVrWjdRNWx3TTZ5SEhUNDRxV1J0WWVncFB1NV9jek1PMjNYMU92VUFPV3QwSEsyVWdNUnY5cHdaWUI0aDV5V3NfNzBTOFR1Uk1hT0N4VkVuOTcxSUx3ZzRrTnlsOUZUV2F2R3BsTGhNaEpq?oc=5",
+      "tone": "Critical",
+      "framing_note": "Headline amplifies an analyst's \"clear negative\" verdict for Tesla while snippet neutrally describes a TV segment."
+    }
+  ],
+  "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
+  "published_at": "2026-12-07T16:41:10+00:00",
+  "image_url": "assets/news/81c5cb83d3959393.webp",
+  "image_source_url": "https://image.cnbcfm.com/api/v1/image/108565698-17966601931796660190-50096616481-1080pnbcnews.jpg?v=1796660192&w=1920&h=1080",
+  "image_credit": "CNBC",
+  "word_count": 265,
+  "generated_at": "2026-12-07T17:03:11.237378+00:00",
+  "updated_at": "2026-12-07T17:03:11.237378+00:00",
+  "coverage": {
+    "outlet_count": 1,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "CNBC",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Only CNBC has reported this so far."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Mixed",
+    "confidence": "Medium",
+    "framing_note": "CNBC frames the ended talks through an analyst's \"clear negative\" verdict for Tesla. The underlying snippet is a neutral description of a television segment, and with only one outlet, cross-outlet framing differences cannot be assessed.",
+    "loaded_language": [
+      "clear negative"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "CNBC",
+        "tone": "Critical",
+        "note": "Headline amplifies an analyst's \"clear negative\" verdict for Tesla while snippet neutrally describes a TV segment."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 68.45,
+  "article_path": "data/articles/81c5cb83d3959393.json"
+}
