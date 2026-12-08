@@ -1,0 +1,150 @@
+{
+  "id": "0266d611e2645bd6",
+  "title": "Wall Street Falls on AI Growth Worries as Tesla Shares Tumble",
+  "dek": "U.S. equities declined as concerns about artificial-intelligence growth weighed on AI-related stocks, with Tesla among the sharpest fallers.",
+  "summary": "Wall Street dropped as worries about AI growth mounted, according to Reuters and the Associated Press. Nvidia and other AI stocks helped drag the market lower, while Tesla shares tumbled; AP reported a 10% decline. The reports, published on Dec. 7 and Dec. 8, 2026, did not specify a single catalyst or overall index point losses.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree Wall Street fell and AI growth worries were a factor, and both report Tesla tumbling, with AP specifying 10%. Uncertain are the exact broader market losses, whether Tesla's drop is directly tied to AI concerns, and which other AI stocks were involved.",
+  "why_it_matters": "A double-digit Tesla decline highlights how quickly AI-sector sentiment can affect Musk's largest publicly traded company, while the broader Wall Street pullback shows investor sensitivity to AI growth expectations.",
+  "sections": [
+    {
+      "heading": "Wall Street decline",
+      "paragraphs": [
+        "U.S. stocks fell as worries about artificial-intelligence growth mounted, according to reports from Reuters and the Associated Press. Both outlets characterize the move as a broad Wall Street decline rather than an isolated incident, with AI-related shares at the center of the sell-off."
+      ]
+    },
+    {
+      "heading": "Tesla's sharp drop",
+      "paragraphs": [
+        "Tesla was among the notable decliners. The Associated Press reported that Tesla shares tumbled 10%, while Reuters described the move as a tumble without specifying the percentage. AP also named Nvidia and other AI stocks as factors dragging the market lower."
+      ]
+    },
+    {
+      "heading": "Reporting timeline",
+      "paragraphs": [
+        "The Associated Press published its story on December 7, 2026, and Reuters published on December 8, 2026. Neither report offered specific index point losses or named a single confirmed trigger beyond concerns about AI growth, leaving the precise scope of the decline unclear."
+      ]
+    },
+    {
+      "heading": "What the reports do not say",
+      "paragraphs": [
+        "The two wire stories do not identify which AI companies beyond Nvidia were affected, nor do they explain why AI growth concerns surfaced at that moment. There is no mention of Elon Musk's personal role, company announcements, or regulatory action in either excerpt."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Wall Street indexes declined amid mounting AI growth concerns.",
+    "Nvidia and other AI stocks dragged the market lower, per AP.",
+    "Tesla shares tumbled; AP reported a 10% drop."
+  ],
+  "what_to_watch": [
+    "Whether AI-related equities stabilize in subsequent trading sessions.",
+    "Any company-specific explanation for Tesla's sharp decline.",
+    "Further market reaction to AI-sector growth outlooks."
+  ],
+  "sources": [
+    {
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+      "published_at": "2026-12-08T01:17:52+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports Wall Street decline and Tesla drop without assigning blame or using partisan language."
+    },
+    {
+      "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "publisher": "Associated Press",
+      "domain": "apnews.com",
+      "lean": "Center",
+      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "published_at": "2026-12-07T21:54:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5",
+      "tone": "Neutral",
+      "framing_note": "States AI stocks dragged market lower and specifies Tesla's 10% decline factually."
+    }
+  ],
+  "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+  "published_at": "2026-12-08T01:17:52+00:00",
+  "image_url": "",
+  "image_source_url": "",
+  "image_credit": "",
+  "word_count": 171,
+  "generated_at": "2026-12-08T05:02:17.454202+00:00",
+  "updated_at": "2026-12-08T05:02:17.454202+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 2,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 2,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Reuters",
+        "lean": "Center"
+      },
+      {
+        "publisher": "Associated Press",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
+    "confidence": "High",
+    "framing_note": "The headlines are near-identical wire copy from two major news agencies. Both outlets frame the event as a straightforward market decline driven by AI-sector concerns, with no ideological slant.",
+    "loaded_language": [
+      "AI growth worries mount",
+      "Tesla tumbles",
+      "drag Wall Street lower"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Reports Wall Street decline and Tesla drop without assigning blame or using partisan language."
+      },
+      {
+        "publisher": "Associated Press",
+        "tone": "Neutral",
+        "note": "States AI stocks dragged market lower and specifies Tesla's 10% decline factually."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 74.25,
+  "article_path": "data/articles/0266d611e2645bd6.json",
+  "image_checked_at": "2026-12-08T05:02:18.576904+00:00"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "91fdd4e3e356250b",
+  "title": "Reported SpaceX-Tesla Merger Fails to Launch",
+  "dek": "The Wall Street Journal and Bloomberg report that a proposed merger between Elon Musk's SpaceX and Tesla did not proceed.",
+  "summary": "A proposed merger between SpaceX and Tesla has failed to launch, according to separate reports from The Wall Street Journal and Bloomberg. Bloomberg describes the deal as an \"escape pod\" and says Elon Musk supported it, while The Wall Street Journal uses a straightforward headline. The supplied reports contain no article text, so details about the talks remain unavailable.",
+  "category": "Other",
+  "confidence": "Corroborated",
+  "importance_score": 68,
+  "corroboration_note": "Both outlets agree that a SpaceX-Tesla merger did not proceed. Bloomberg adds that Musk supported it and calls it an \"escape pod,\" while the Journal's framing is plainer. Specific terms, timing, and reasons for failure are not provided in either supplied report.",
+  "why_it_matters": "Combining Tesla and SpaceX would have united two of Musk's largest companies under one corporate structure, so the deal's failure affects how investors view his empire. It also leaves both companies on separate financial and strategic paths.",
+  "sections": [
+    {
+      "heading": "What the Reports Say",
+      "paragraphs": [
+        "The Wall Street Journal reported that a SpaceX-Tesla merger failed to launch. Bloomberg published a similar report the same day, describing the proposed combination as Tesla's \"SpaceX Escape Pod\" and noting that Elon Musk supported it."
+      ]
+    },
+    {
+      "heading": "How the Outlets Frame It",
+      "paragraphs": [
+        "The Journal's headline is plain and declarative. Bloomberg's wording adds a metaphorical layer, suggesting the deal may have been viewed as a lifeline, though both outlets present the outcome as a failure rather than a success."
+      ]
+    },
+    {
+      "heading": "What Remains Unclear",
+      "paragraphs": [
+        "The supplied reports do not include article text, so the timing, terms, parties involved, and reasons for the failure are not available. Readers should treat the existence of the talks as reported but unverified beyond these headlines."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "A proposed SpaceX-Tesla merger failed to launch",
+    "Bloomberg reports Elon Musk supported the deal",
+    "Bloomberg characterizes the deal as an \"escape pod\""
+  ],
+  "what_to_watch": [
+    "Official statements from Tesla or SpaceX regarding merger discussions",
+    "Any related disclosures in SEC filings or shareholder communications",
+    "Future financing or restructuring plans at either company"
+  ],
+  "sources": [
+    {
+      "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000",
+      "publisher": "The Wall Street Journal",
+      "domain": "wsj.com",
+      "lean": "Center",
+      "title": "SpaceX-Tesla Merger Fails to Launch",
+      "published_at": "2026-12-07T21:28:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTXZ5RUhVQ0E5b3FSa3VOSDF0OGVpcWs0bzhKUmhueWFlQS1MVWZXSFJPMlJ0NW94cnplQzFsVGo1STktbXJtX1M4WE9qWDdDNEZlbjRJTUhldDJhRldWeFI0bDBqNERmQXowUmZaSXpUbjJDQUp4ejJBZmRobnNFeFY0d3A2Zw?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Plain headline stating the merger failed to launch."
+    },
+    {
+      "url": "https://www.bloomberg.com/opinion/articles/2026-12-07/tesla-s-spacex-escape-pod-fails-to-launch-despite-musk-support",
+      "publisher": "Bloomberg",
+      "domain": "bloomberg.com",
+      "lean": "Center",
+      "title": "Tesla’s SpaceX Escape Pod Fails to Launch Despite Musk Support",
+      "published_at": "2026-12-07T16:44:06+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzZ2NVZRb3VfR3VEQTFmMkpmY1ZJRV85R3piTVl6aURmRmpLWjExR0NOQWRQYm5KUHhvcmJtT204dWR6S2F1czVhZWVXWDV4UWo5cmJfVEs1UndCeTg1T2Q0blo4NmhhclFtRHNGX29RZWd2aXFJWTRzbXBZVjlwc2szUzVrb2szR1BXd3h6MGdjWnNTdzUzUW1DclNkOFQ4WHlQbktkTFJEMEl5cEhRdG9CcnZRV1U?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Calls the deal an \"escape pod\" and notes Musk support despite failure."
+    }
+  ],
+  "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000",
+  "published_at": "2026-12-07T21:28:00+00:00",
+  "image_url": "",
+  "image_source_url": "",
+  "image_credit": "",
+  "word_count": 109,
+  "generated_at": "2026-12-08T05:02:17.457447+00:00",
+  "updated_at": "2026-12-08T05:02:17.457447+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 2,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 100,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 2,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "The Wall Street Journal",
+        "lean": "Center"
+      },
+      {
+        "publisher": "Bloomberg",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Both headlines are factual and wire-like, showing no clear ideological slant. Bloomberg's \"escape pod\" metaphor implies the deal was a last resort, while the Journal's wording is neutral; neither outlet is overtly favorable or hostile.",
+    "loaded_language": [
+      "Escape Pod"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "The Wall Street Journal",
+        "tone": "Neutral",
+        "note": "Plain headline stating the merger failed to launch."
+      },
+      {
+        "publisher": "Bloomberg",
+        "tone": "Neutral",
+        "note": "Calls the deal an \"escape pod\" and notes Musk support despite failure."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.76,
+  "article_path": "data/articles/91fdd4e3e356250b.json",
+  "image_checked_at": "2026-12-08T05:02:18.984778+00:00"
+}
