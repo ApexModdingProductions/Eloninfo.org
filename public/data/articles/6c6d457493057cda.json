@@ -1,0 +1,164 @@
+{
+  "id": "6c6d457493057cda",
+  "title": "Tesla and SpaceX End Merger Talks Over Valuation Disagreement",
+  "dek": "Tesla says it is abandoning plans to merge with SpaceX after the two companies failed to agree on deal terms.",
+  "summary": "Tesla and SpaceX have called off merger negotiations after failing to agree on valuation and other deal terms, according to a securities filing. The two Elon Musk-led companies had been discussing what would have been the largest corporate tie-up in history. All three outlets report the same outcome with no conflicting facts.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 78,
+  "corroboration_note": "All three outlets agree that Tesla and SpaceX ended merger talks over valuation and deal terms. The specific valuation gap, SpaceX's position, and Musk's reaction are not disclosed in the supplied reports.",
+  "why_it_matters": "A merger would have united Musk's two largest companies and created the biggest corporate deal in history; its collapse leaves both firms independent and removes a major potential restructuring from the market.",
+  "sections": [
+    {
+      "heading": "Merger Talks End",
+      "paragraphs": [
+        "Tesla and SpaceX have ended negotiations to merge, with Tesla saying it is abandoning the plan because the two companies could not agree on deal terms. The development was disclosed in a securities filing on Monday, according to Breitbart's report. Axios and The Washington Post ran comparable headlines confirming that the talks are over.",
+        "The three outlets publish on consecutive days, with Breitbart and The Washington Post posting on December 7 and Axios following on December 8. None of the supplied excerpts quotes regulators, shareholders, or independent analysts. The headlines do not attribute the filing to a specific regulator beyond noting it was a securities filing, and no outlet provides a link to the document itself."
+      ]
+    },
+    {
+      "heading": "What the Deal Would Have Been",
+      "paragraphs": [
+        "The two companies are both led by Elon Musk, and Breitbart characterized the potential combination as the biggest corporate tie-up of all time. The reports do not state the proposed valuation, the structure of the deal, or which specific terms proved unacceptable.",
+        "Because the talks have been called off, there is no announced path to revive the merger based on the material supplied. The reports also do not indicate whether the companies will continue collaborating in other areas. Neither company has announced a new strategic alternative in the supplied coverage."
+      ]
+    },
+    {
+      "heading": "Company Positions",
+      "paragraphs": [
+        "Tesla is identified as the party abandoning the merger plan. The supplied excerpts do not include a statement from SpaceX or any comment from Musk himself. The coverage treats the collapse as a business disagreement rather than a political or regulatory story, and no outlet assigns blame to either side. The absence of criticism or praise from any outlet suggests the story is being treated as a routine corporate development."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Tesla and SpaceX ended merger talks after failing to agree on terms",
+    "Tesla is abandoning the merger plan, per a Monday securities filing",
+    "The deal would have been the largest corporate tie-up in history",
+    "All three outlets report the same outcome with no conflicting facts"
+  ],
+  "what_to_watch": [
+    "Whether Tesla or SpaceX files additional disclosures about the failed deal",
+    "Any future statements from Elon Musk on the companies' relationship",
+    "Whether the firms pursue other partnerships or collaborations"
+  ],
+  "sources": [
+    {
+      "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+      "publisher": "Axios",
+      "domain": "axios.com",
+      "lean": "Lean Left",
+      "title": "Tesla, SpaceX won't merge after failing to agree to terms",
+      "published_at": "2026-12-08T06:45:58+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KZHBpWWJoY1JzVWN6QV9UWUE2Njk0V1JXRWwtU2daVF9xZkVkUXhBdWJGY0ExUDF2eF9SQXdUZzBMSlQtT01DRXhNNTRZZHJnTDdZMnJHSjJpN2o0QzdQQWhMN20xY3lk?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline stating the companies will not merge after failing to agree on terms."
+    },
+    {
+      "url": "https://www.breitbart.com/news/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms/",
+      "publisher": "Breitbart",
+      "domain": "breitbart.com",
+      "lean": "Right",
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+      "published_at": "2026-12-07T23:46:21+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzdCd3JaXzZXc0Fqb2hJajBmVVRWOVVYa25zcVFrOHk2UllRUFotbGE1ZkttVzJYbW9uMmF4Y2pMTGV1d1dYQTZsWVhQV1pQUFFCOVdlMmNqUnBVSTQ2dHZzV3NkRFB2VmUwYmNxbC1UUGdjY1FGa2RoUUF3c1ZpVkFoTDNRS3ZFNzVSd1pZdDhkZnR0U3Z6T1lYR25JTlF2YnRseQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports Tesla is abandoning the merger and describes the potential deal as the biggest corporate tie-up of all time."
+    },
+    {
+      "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/",
+      "publisher": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "lean": "Lean Left",
+      "title": "Tesla and SpaceX end merger talks after failing to agree on valuation terms",
+      "published_at": "2026-12-07T23:26:34+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXBJTFpaTmNNbFVESDNLVWl2eURhdkdtVG83UEdmTko4TkJ0VGVLUFhxSzAzUl8zcHBBTzZ6RkVMYzFSa282dlFESGVMNGxhMGtDR25lTEg5d3E2TDNqdzZ4WmpNeHJZYkdEWF9pZmhLYmZMRklOUXYtd04wTk9uWlJOSFB1Qm9BUEllRmNwUHNwVnpSVXRJU1IxOU13RjBqRGNNYmRBNE1YVDNuNGpHbUJzUV9lR1p3?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline focuses on the end of talks and disagreement over valuation terms."
+    }
+  ],
+  "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
+  "published_at": "2026-12-07T23:46:21+00:00",
+  "image_url": "assets/news/6c6d457493057cda.webp",
+  "image_source_url": "https://media.breitbart.com/media/2026/12/wi/ap/aptopix-spacex-starship-launch-18186-aptopix-spacex-starship-launch-spacex-mega-rocket-starship-640x335.jpg",
+  "image_credit": "Breitbart",
+  "word_count": 276,
+  "generated_at": "2026-12-08T17:03:43.294387+00:00",
+  "updated_at": "2026-12-08T17:03:43.294387+00:00",
+  "coverage": {
+    "outlet_count": 3,
+    "rated_count": 3,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 2,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 1,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 67,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 33
+    },
+    "side_counts": {
+      "Left-leaning": 2,
+      "Center": 0,
+      "Right-leaning": 1
+    },
+    "covered_most_by": "Left-leaning",
+    "outlet_lean": "Balanced",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Axios",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "Breitbart",
+        "lean": "Right"
+      },
+      {
+        "publisher": "The Washington Post",
+        "lean": "Lean Left"
+      }
+    ],
+    "headline": "Left-leaning outlets are covering this most (2 of 3 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Balanced",
+    "lean_basis": "ai",
+    "outlet_lean": "Balanced",
+    "tone_toward_musk": "Neutral",
+    "confidence": "High",
+    "framing_note": "The headlines are near-identical wire copy across left- and right-leaning outlets, with no meaningful difference in emphasis, sourcing, or slant.",
+    "loaded_language": [
+      "biggest corporate tie-up of all time"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Axios",
+        "tone": "Neutral",
+        "note": "Straightforward headline stating the companies will not merge after failing to agree on terms."
+      },
+      {
+        "publisher": "Breitbart",
+        "tone": "Neutral",
+        "note": "Reports Tesla is abandoning the merger and describes the potential deal as the biggest corporate tie-up of all time."
+      },
+      {
+        "publisher": "The Washington Post",
+        "tone": "Neutral",
+        "note": "Headline focuses on the end of talks and disagreement over valuation terms."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 75.0,
+  "article_path": "data/articles/6c6d457493057cda.json"
+}

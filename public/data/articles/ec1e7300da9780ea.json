@@ -1,0 +1,171 @@
+{
+  "id": "ec1e7300da9780ea",
+  "title": "New York Times Sues Musk-Linked SpaceXSI Over Alleged Grok Training Data Use",
+  "dek": "The Times filed a federal lawsuit in San Francisco alleging its copyrighted work was used without permission to train Elon Musk's Grok AI.",
+  "summary": "The New York Times has sued SpaceX Super Intelligence (SpaceXSI), an artificial intelligence company associated with Elon Musk, in San Francisco federal court. The suit alleges the company misused Times journalism without permission to train its Grok chatbot. TradingView also describes SpaceX's AI division as a significant recent revenue driver.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 68,
+  "corroboration_note": "All three outlets agree that the New York Times sued SpaceXSI or Musk's AI company over the use of its articles to train Grok. What is uncertain: the exact number of works involved, whether SpaceXSI is a separate entity or a SpaceX division, and whether the revenue characterization is accurate, since only TradingView mentions it.",
+  "why_it_matters": "The case could affect how AI companies use copyrighted news content and may expose details about Grok's training data. It also adds legal pressure to Musk's expanding artificial intelligence business.",
+  "sections": [
+    {
+      "heading": "The Lawsuit",
+      "paragraphs": [
+        "The New York Times has sued SpaceX Super Intelligence (SpaceXSI), an artificial intelligence company associated with Elon Musk. TradingView reports that the case was filed in San Francisco federal court late on Monday. The suit alleges that the company used the newspaper's copyrighted material without permission, representing what TradingView calls fresh legal trouble for Musk's AI interests."
+      ]
+    },
+    {
+      "heading": "The Allegation",
+      "paragraphs": [
+        "According to TradingView, the Times alleges that SpaceXSI misused its journalism to train Grok, the AI chatbot operated by SpaceX's artificial intelligence division. The report also describes that AI division as a big driver of the company's revenue recently, a detail absent from the other supplied reports."
+      ]
+    },
+    {
+      "heading": "What Is Unclear",
+      "paragraphs": [
+        "The excerpts do not state how many Times articles are involved, though Unite.AI's headline refers to \"millions\" of Times works. They also do not clarify whether SpaceXSI is a standalone company or a unit within SpaceX, and no response from Musk or his companies is included. Neither Mezha nor Unite.AI provided article text in the supplied reports, so their contribution is limited to the headline-level claim."
+      ]
+    },
+    {
+      "heading": "Coverage Differences",
+      "paragraphs": [
+        "TradingView provided the only detailed account, naming the court, the filing day, and the revenue claim. Mezha and Unite.AI supplied only headlines with no article excerpts, so their reports add no verified details beyond the core allegation that the Times sued over Grok training data. Because two sources are headline-only, readers cannot assess whether those outlets would emphasize the revenue claim or the San Francisco filing differently."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "The New York Times sued SpaceX Super Intelligence (SpaceXSI) in San Francisco federal court.",
+    "The lawsuit was filed late on Monday.",
+    "NYT alleges SpaceXSI misused its copyrighted work without permission to train Grok.",
+    "Grok is operated by SpaceX's artificial intelligence division.",
+    "TradingView describes that AI division as a big recent revenue driver for SpaceX.",
+    "Unite.AI's headline refers to millions of Times works."
+  ],
+  "what_to_watch": [
+    "Whether SpaceXSI or SpaceX files a formal response in court.",
+    "Whether the case proceeds to discovery over Grok's training data.",
+    "Potential impact on Grok's development or SpaceX's AI revenue."
+  ],
+  "sources": [
+    {
+      "url": "https://www.tradingview.com/news/invezz:b724a3103094b:0-musk-s-spacexsi-sued-by-nyt-over-alleged-copyright-misuse-to-train-grok/",
+      "publisher": "TradingView",
+      "domain": "tradingview.com",
+      "lean": "Unrated",
+      "title": "Musk's SpaceXSI sued by NYT over alleged copyright misuse to train Grok",
+      "published_at": "2026-12-08T12:20:41+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMjZ6V3NVQm1adGVVQkZnREVnYm9SN0NCcW1kSlA0RzE4SEtvTnk1ZTlzZEs2djg0dzJKb3FoeDU3bVBMcVhEY1gxcmlPUUZpMTVwVFVqcEUxR3dpY2V0dUkzYnlKTUxvaXVKcG1yMlI0WWRQdDNzUl9XaWRfVjVrdkR1RlNJRlV4bGVXUmtmeTRnd1JRclRXTFJoYWt1S1k2TlVLeldwenZ1UE1FaC1mSjRVQ0tkS3dEd0JMeTBiMHlRZXl4OEZn?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the NYT lawsuit and calls SpaceXSI's AI division a recent revenue driver."
+    },
+    {
+      "url": "https://mezha.ua/en/news/nyt-podala-do-sudu-na-shi-kompaniyu-maska-318039/",
+      "publisher": "Mezha",
+      "domain": "mezha.ua",
+      "lean": "Unrated",
+      "title": "NYT sues Musk's AI company over the use of its articles to train Grok",
+      "published_at": "2026-12-08T12:15:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OSXNJNmVhTTZlWkNqaXdYeWpMQVBGQ0I2WDdmQ29kRnZMNnZYaENFcGZwOFh3R1cxSjRFWTJzTXQ0dGJHTGlVTnc5QmVneGRBeHpSOTgycTd1VDRPdU1JRVY4elFkWTc1U0JVT2x0OWMxM25MSnBzemd1TVJ3ZmvSAYQBQVVfeXFMTVFwTFJ3bk9ycFhQclNGR3N0Zm1ya3FMc1ZJbHUzRlR5OU9TU0xIM3RFUGxEOExkdThlSWZrMGhWVEQyWWotcUlwQ2ZWZExkZS1CMmF2dnZJQV9ZelBIblJDbFRHekZiWU1HZTlnd0I3OFJ4ZXlhM3NISTFQUFhFcUd2M1Fy?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline stating NYT sued Musk's AI company over Grok training data."
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGFsZ0NjOGdGNVpwYXVVRVdOSVNTdFVISzdfNWUzT2NYbTkxaVJpMlBDQXVybzdpMDRIdGk5ZG55SmpGMFNIWVZCT3hnWWZDQmpETnIxWUh4bXdwcTd5dTRRU0l4aHhNZXlIX0NJU0dtVm5JZ3BSUUxmbUJNNjNuaHJBOHpSU05BQzFMbE8tYURJQQ?oc=5",
+      "publisher": "Unite.AI",
+      "domain": "news.google.com",
+      "lean": "Unrated",
+      "title": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok",
+      "published_at": "2026-12-08T07:19:01+00:00",
+      "tone": "Neutral",
+      "framing_note": "Headline frames the suit around alleged use of millions of Times works for Grok."
+    }
+  ],
+  "url": "https://www.tradingview.com/news/invezz:b724a3103094b:0-musk-s-spacexsi-sued-by-nyt-over-alleged-copyright-misuse-to-train-grok/",
+  "published_at": "2026-12-08T12:20:41+00:00",
+  "image_url": "assets/news/ec1e7300da9780ea.webp",
+  "image_source_url": "https://static.tradingview.com/static/images/logo-preview.png",
+  "image_credit": "TradingView",
+  "word_count": 240,
+  "generated_at": "2026-12-08T17:03:43.298440+00:00",
+  "updated_at": "2026-12-08T17:03:43.298440+00:00",
+  "coverage": {
+    "outlet_count": 3,
+    "rated_count": 0,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 3
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "",
+    "outlet_lean": "Unrated",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "TradingView",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Mezha",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Unite.AI",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "3 outlets are covering this; none are in the lean table yet."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Unrated",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The headlines are near-identical wire-style factual copy with no evident ideological slant. TradingView adds context about revenue while Mezha and Unite.AI remain bare headlines, so differences are in detail rather than partisanship.",
+    "loaded_language": [
+      "fresh legal trouble",
+      "misused",
+      "big driver of the company's revenue recently"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "TradingView",
+        "tone": "Neutral",
+        "note": "Reports the NYT lawsuit and calls SpaceXSI's AI division a recent revenue driver."
+      },
+      {
+        "publisher": "Mezha",
+        "tone": "Neutral",
+        "note": "Straightforward headline stating NYT sued Musk's AI company over Grok training data."
+      },
+      {
+        "publisher": "Unite.AI",
+        "tone": "Neutral",
+        "note": "Headline frames the suit around alleged use of millions of Times works for Grok."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 78.86,
+  "article_path": "data/articles/ec1e7300da9780ea.json"
+}

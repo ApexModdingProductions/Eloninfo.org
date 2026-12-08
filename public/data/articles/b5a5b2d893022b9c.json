@@ -1,0 +1,147 @@
+{
+  "id": "b5a5b2d893022b9c",
+  "title": "Tesla-SpaceX Merger Called Off, Outlets Report",
+  "dek": "NPR and Reuters report that a proposed merger involving Elon Musk's companies has been canceled, with no details on terms or timing provided.",
+  "summary": "NPR reported that the merger between Tesla and SpaceX has been called off. Reuters separately described the development as 'The Musk merger is off' in a podcast headline. Both outlets published on December 8, 2026, but supplied no further details.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 60,
+  "corroboration_note": "Both outlets agree the merger is off. NPR specifies Tesla and SpaceX; Reuters uses the vaguer 'Musk merger.' The reason, timing, and terms of the canceled merger are unknown from the supplied reports.",
+  "why_it_matters": "A merger would have combined Tesla and SpaceX under a single corporate structure. Its cancellation ends that possibility, at least for now, though the reports do not explain why it was called off.",
+  "sections": [
+    {
+      "heading": "The Reported Cancellation",
+      "paragraphs": [
+        "NPR reported that the merger between Tesla and SpaceX has been called off. Reuters issued a podcast headline stating 'The Musk merger is off.' Reuters's full headline reads 'PODCAST: The Musk merger is off.' NPR's full headline reads 'The merger between Tesla and SpaceX has been called off.' Both outlets published on December 8, 2026, with NPR posting at 11:52 a.m. UTC and Reuters at 2:32 p.m. UTC. The material provided to this desk includes only headlines and timestamps; no article text, quotations, or further details were supplied."
+      ]
+    },
+    {
+      "heading": "What the Reports Do and Do Not Say",
+      "paragraphs": [
+        "The two outlets agree on the central fact: the merger is off. NPR names the companies involved as Tesla and SpaceX. Reuters refers to it more generally as 'The Musk merger.' Neither report explains why the merger was called off, when it was proposed, or what its terms might have been. The reports do not indicate whether the merger was ever formally announced or how far discussions progressed. No statements from Musk, Tesla, or SpaceX appear in the supplied excerpts."
+      ]
+    },
+    {
+      "heading": "Coverage Emphasis",
+      "paragraphs": [
+        "Reuters framed the item as audio programming, labeling it a podcast. NPR presented it as a straightforward news headline. The timing difference—NPR roughly three hours earlier—suggests sequential reporting rather than simultaneous wire distribution, though the provided excerpts do not establish which outlet broke the story. Neither outlet characterized the cancellation as a victory or defeat for Musk."
+      ]
+    },
+    {
+      "heading": "Attribution and Sourcing",
+      "paragraphs": [
+        "Reuters is rated Center for outlet bias, while NPR is rated Lean Left. Despite those prior ratings, the headlines themselves contain no opinion language, ideological framing, or criticism of Musk or either company. The coverage reads as factual announcement rather than analysis."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "NPR reported the merger between Tesla and SpaceX has been called off",
+    "Reuters ran a podcast headline: 'The Musk merger is off'",
+    "Both outlets published on December 8, 2026",
+    "No reasons, terms, or statements from Musk or the companies were provided"
+  ],
+  "what_to_watch": [
+    "Official statements from Tesla, SpaceX, or Elon Musk",
+    "Regulatory or securities filings related to the proposed combination",
+    "Further reporting on why the merger ended"
+  ],
+  "sources": [
+    {
+      "url": "https://www.reuters.com/podcasts/reuters-morning-bid/musk-merger-is-off-2026-12-08/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "PODCAST: The Musk merger is off",
+      "published_at": "2026-12-08T14:32:18+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGtYSGdqYkplaklaVFYxa19zTWdKWGV6VTZsUS03bGUwZ2kza3BRaVBuV1pyS1FwMzFyN3JGczI1Z2Z0NV92SThCSkZIZkNiSTJGMmVQNk40QmotdjRvT3BKdmhqSVNkc0g1ODEyUVJYbEQ1Vm11OENBSi1EWE9zMnRIY3ZJLW1fWWNz?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline labels item as a podcast and states the merger is off without elaboration."
+    },
+    {
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+      "publisher": "NPR",
+      "domain": "npr.org",
+      "lean": "Lean Left",
+      "title": "The merger between Tesla and SpaceX has been called off",
+      "published_at": "2026-12-08T11:52:28+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3VISXFsNVpNclRSdHZPNDN2LUFRLVNfRV9xM1lyTnQxTTJSQmZsWlFYVUVzUGh6bkRqZ25qTWlLN0RpeTlEWXJwRHJQWUxQT2RGQVlXUTJyNEN4dEVGb1ZDQ2FEX1FQRHZPWHpEOWFwaUNwVEM2NjJwaUoweTdFMUNjdVJNTjU3cUkwMkNkVjZhVkkwbVROaF94UWladTktb3c?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline names Tesla and SpaceX and states the merger has been called off."
+    }
+  ],
+  "url": "https://www.reuters.com/podcasts/reuters-morning-bid/musk-merger-is-off-2026-12-08/",
+  "published_at": "2026-12-08T14:32:18+00:00",
+  "image_url": "",
+  "image_source_url": "",
+  "image_credit": "",
+  "word_count": 273,
+  "generated_at": "2026-12-08T17:03:43.294695+00:00",
+  "updated_at": "2026-12-08T17:03:43.294695+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 1,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 50,
+      "Center": 50,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 1,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Evenly split",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
+    "top_outlets": [
+      {
+        "publisher": "Reuters",
+        "lean": "Center"
+      },
+      {
+        "publisher": "NPR",
+        "lean": "Lean Left"
+      }
+    ],
+    "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The headlines are near-identical in substance and avoid editorializing. Reuters labels the item as a podcast while NPR uses a direct declarative headline, but neither shows partisan slant.",
+    "loaded_language": [],
+    "outlet_framing": [
+      {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Headline labels item as a podcast and states the merger is off without elaboration."
+      },
+      {
+        "publisher": "NPR",
+        "tone": "Neutral",
+        "note": "Straightforward headline names Tesla and SpaceX and states the merger has been called off."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.95,
+  "article_path": "data/articles/b5a5b2d893022b9c.json",
+  "image_checked_at": "2026-12-08T17:03:57.518684+00:00"
+}

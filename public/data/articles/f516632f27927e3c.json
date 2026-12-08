@@ -1,0 +1,325 @@
+{
+  "id": "f516632f27927e3c",
+  "title": "New York Times Sues Musk’s AI Venture Over Grok Copyright Claims",
+  "dek": "The newspaper alleges Grok was trained on its copyrighted articles, adding to its legal campaign against AI companies.",
+  "summary": "The New York Times has sued Elon Musk’s AI venture over its Grok chatbot, alleging the model was trained on millions of the newspaper’s copyrighted articles without permission. The lawsuit echoes similar cases the Times has brought against OpenAI, Microsoft, and Perplexity. Outlets disagree on whether the defendant is SpaceX, SpaceXAI, SpaceXSI, or xAI.",
+  "category": "xAI",
+  "confidence": "Corroborated",
+  "importance_score": 78,
+  "corroboration_note": "All outlets agree the New York Times filed a copyright suit alleging Grok was trained on its articles. They disagree on the defendant’s exact corporate name, and no supplied report includes a statement from Musk’s companies.",
+  "why_it_matters": "The case tests whether AI training on news articles constitutes copyright infringement or fair use. It also escalates legal pressure on Musk’s AI business amid a wave of similar suits by publishers.",
+  "sections": [
+    {
+      "heading": "The Lawsuit",
+      "paragraphs": [
+        "The New York Times has filed a copyright infringement lawsuit against an artificial intelligence venture associated with Elon Musk over its Grok chatbot, according to multiple news outlets. The suit alleges that Grok was trained on copyrighted material from the newspaper without authorization. Headlines disagree on the precise corporate defendant, citing SpaceX, SpaceXAI, SpaceXSI, or xAI."
+      ]
+    },
+    {
+      "heading": "The Newspaper’s Argument",
+      "paragraphs": [
+        "In language cited by TechCrunch, the lawsuit states that generative AI and independent journalism are not mutually exclusive. It argues that AI chatbots offering news-like services depend on copying original journalism created by humans, and that this copying underpins the demand for such products."
+      ]
+    },
+    {
+      "heading": "A Broader Legal Pattern",
+      "paragraphs": [
+        "The action fits a pattern already established by the Times. TechCrunch reported that the newspaper has filed similar lawsuits against OpenAI, Microsoft, and Perplexity, suggesting a coordinated legal campaign over how AI companies use news content for training."
+      ]
+    },
+    {
+      "heading": "What Is Unclear",
+      "paragraphs": [
+        "None of the supplied reports include a response from Musk’s companies, and the outlets do not agree on which legal entity is being sued. Some name SpaceX or a “SpaceXAI” unit, while others say xAI or simply “Grok AI Company,” leaving the corporate target uncertain."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "The New York Times sued Elon Musk’s AI venture over Grok copyright infringement",
+    "The suit alleges Grok was trained on millions of the newspaper’s copyrighted articles",
+    "The Times has filed similar lawsuits against OpenAI, Microsoft, and Perplexity",
+    "The lawsuit argues AI news services depend on copying human-created journalism",
+    "Outlets disagree on the defendant’s name: SpaceX, SpaceXAI, SpaceXSI, or xAI"
+  ],
+  "what_to_watch": [
+    "Whether Musk’s companies file a formal response to the lawsuit",
+    "Court rulings on fair use for AI training in the Times’ other cases",
+    "Whether additional publishers join the copyright campaign against AI developers"
+  ],
+  "sources": [
+    {
+      "url": "https://oodaloop.com/briefs/technology/the-new-york-times-sues-elon-musks-spacexsi-over-grok-ai-training/",
+      "publisher": "OODA Loop",
+      "domain": "oodaloop.com",
+      "lean": "Unrated",
+      "title": "The New York Times Sues Elon Musk’s SpaceXSI Over Grok AI Training",
+      "published_at": "2026-12-08T16:12:36+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGpSakhuY2NEb2ZTNWhTamdobkdhVUQ3RU5qWURIYVlETUR5OWZWSzJUOGN5MVJmNlRfVm16ODBYMTRRLXNEWlZiQ3VFaXg4OUdnMVFqTGYzMnRadXpNcHUycHZVeFZ4cG1ONGpiZVJBcU1iTk1OMmpjWG45ZjhidE1aRGlGb1ZNQ2l5dUVzaVIxY1dMQW5LQ1Rzbi00X1ppS2p4M0p4YUU?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline names SpaceXSI over Grok AI training."
+    },
+    {
+      "url": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
+      "publisher": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "lean": "Lean Left",
+      "title": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
+      "published_at": "2026-12-08T15:40:13+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFFVYkZYZmJDazBYNGVpdkI2X1FyWXREV09sanRDSHVyZ2V4MEowRDJFMmQ4Q01saXF1RDlWVmdDWjJaVzlMZjQwMmpvX2R2bXVoS25rREhtNWtHNnozWGRnZTQ3VW92WFl0aVRfUlZHZGxXM1RhY2s5WDF0RWpXck80SHZ4aGZ2ZlIyMVZNTXlqREVVVmstTjc4bWg5QjZZci1vSTFHaEtlZzhkbjBsVlVtaXhZLXg0S2JCTA?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline uses “alleged copyright violations” and names an AI unit at Musk’s SpaceX."
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement",
+      "publisher": "Bloomberg",
+      "domain": "bloomberg.com",
+      "lean": "Center",
+      "title": "New York Times Sues SpaceX’s AI Unit for Copyright Infringement",
+      "published_at": "2026-12-08T15:07:25+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTVEemRodm42SU1DNnhrU01PT19zcmotano3T2h5UWNWWW9HdmowV193bktfakNvclR4X1hDUFhXV3FHVGxGVS1TNTduR3JZNUlCQmd6S05JTjJxaF9KeHhtYmFxNy1yUmZxbzBoWlowM3BzV3N3SnFGenJzNnUwbWhybjBwR3FQeEJ6SWxGbFBDWHFDMFJ1OUFORlFmS2VNUFk1U2JWbVByV0tWWm9hb1dmeVg?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline on copyright infringement by SpaceX’s AI unit."
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "publisher": "TechCrunch",
+      "domain": "techcrunch.com",
+      "lean": "Lean Left",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMU5pcU9DR0RHN3JtdWRRREktdG1SMjMtaDVrbVpLcWc4ZjctSjFnZW5lX1hreXJoMm9iNVd0bllQLWdzbGhYeU9YMTJOaURzNF8yNVFXTjEwc3RFeFhGR3dwQ0hPMkFDeWdRM2lrMk9VZE0tS25qbnhQUG15SFpyWENCa2NOWDdwRElYQmhTRld5bmdwTGVYVkZvRWh0TW1FMlpnUUp4MzF1eDlKeWxRMjJCSlBsaDVEejVn?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Cites lawsuit language and notes prior Times suits against OpenAI, Microsoft, and Perplexity."
+    },
+    {
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/08/the-new-york-times-wants-certain-grok-models-destroyed/",
+      "publisher": "Forbes",
+      "domain": "forbes.com",
+      "lean": "Center",
+      "title": "New York Times Sues Elon Musk’s SpaceX Over Grok Chatbot",
+      "published_at": "2026-12-08T14:38:47+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjc0WU9DeGRKbG4wRW1wY2hkb1lQVmdKUm1KSGFzemxQMVYwcG5nSmZpSVEtSkxfNE9SSEhnUTVXVlA5WEdnUnJqNmNiRXd2OGtBNlJpdzQtaVVmWUFCbjhGVjFyNFI5SnEzTzBJQVkxcXhHTGl0eTNCUFFLbmJRVnBQM2VSdEF6eXlITHVkeXJtcmFFeldjQXJLdUIyZEpCUUtqVnJ1NlNRVktl?oc=5"
+    },
+    {
+      "url": "https://pressinsider.com/technology/new-york-times-sues-spacexs-ai-unit-over-grok/",
+      "publisher": "PRESS Insider",
+      "domain": "pressinsider.com",
+      "lean": "Unrated",
+      "title": "New York Times sues SpaceX’s AI unit over Grok",
+      "published_at": "2026-12-08T14:35:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTi1sejJIWUluOXZjTk9GS2tUWm1SbnM4LXVFMmdOb2NYX2F5MmdBX1BIUWFDRVMzS2Zxend0SUZxSU5BNXVINldEQ2pBRndvcDExXzhfam1KWk96UHozaWU1bkswVjNiS2ViR2N3bGNqNlRNV0ZreHUzTlQ1UkhSdmUzUmVWaGxkQlE?oc=5"
+    },
+    {
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/new-york-times-elon-musk-spacex-grok-copyright-lawsuit/",
+      "publisher": "TheWrap",
+      "domain": "thewrap.com",
+      "lean": "Unrated",
+      "title": "New York Times Sues Elon Musk’s Grok AI Company for Copyright Infringement",
+      "published_at": "2026-12-08T14:13:15+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTU2TzZfRC1GSTdRTFhLWmp1UE1Fc1JUbWlKOGstOE8tUGtFeFVtcm5tcmk4dmxEVUEtUE9zM3FPZDQ3Y3pBblJGN2VoejNHRjhrcTV4Y29ITF9OVHBPTDFnSUhWQmZ1Rk1NdDVyQlptYjhmZnJNaVRQb2paMmhncVdBb1RxSFRta00yZ0dRTWtGbDdxVkNRY1ZsWFVYZFNZaFdLaWVCdExMVGpvWW5IVUhqcw?oc=5"
+    },
+    {
+      "url": "https://uk.finance.yahoo.com/news/york-times-sues-elon-musk-141315361.html",
+      "publisher": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "lean": "Center",
+      "title": "New York Times Sues Elon Musk’s Grok AI Company for Copyright Infringement",
+      "published_at": "2026-12-08T14:13:15+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YZV9MRDJXSGJSSlFjWlJUZ0NBa0l1TjRYQ3RlTmI1UEZDYlpFTDhIRFdCUHctdUVsT3JwNm9Zd1pLYlJ1dmtHcEEzcnJveEpxbDFLX0l5Ymc0aEpfdmRHUmJjWUJlR2tPLW92SWpiMzF0R3lPVTAteDl1YnE1Y2s?oc=5"
+    },
+    {
+      "url": "https://www.nacionale.com/en/articles/why-is-new-york-times-suing-spacex-grok-copyright-lawsuit",
+      "publisher": "Nacionale",
+      "domain": "nacionale.com",
+      "lean": "Unrated",
+      "title": "Why is the New York Times suing SpaceX? It says Grok was trained on millions of its articles",
+      "published_at": "2026-12-08T11:47:16+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbmx1TFEtMTNkQ0tZc3ZKWnRRcU9KZnNVRnIyN2N0MnllRXhtaVhfTngzLThFSUpXNXhLQU1ieWgzLWhMYTVPOWpBTTN2dk9tREtuTnBCTklZVDFFWkEyaFh2NnZCVl9XUFpCX1E3WWdjSkpzUnk0V254X1poX04xcHhJM0hlWW81YWVBV0IzRmdNa1VKRUxiaG1wNA?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames the story as an explainer asking why the Times is suing SpaceX."
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "publisher": "The Verge",
+      "domain": "theverge.com",
+      "lean": "Lean Left",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "published_at": "2026-12-08T11:35:34+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUgteVZtSGFHLVE4MndQVG5sU1hscFRxdzUxejltRFNmLV92cUpYdnVMcVNBZUdqd3JDZzdqU1BXUUt4c0NxTXhUb3JJakZDQWczUTBpYXF5bFplQkZPRkEwQkJhVHpTY0U4ekVCR1R1elhJV0xIU3ZsX3NSa21Ua1Rna3B5SHdxZFRBS2Z4elRHc3NEdk5EOVh6X2tNVmlrakVr?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Direct headline on SpaceX and Grok copyright infringement."
+    },
+    {
+      "url": "https://inshorts.com/en/amp_news/nyt-sues-musk-s-xai-for-copyright-infringement-over-grok-1796728496666",
+      "publisher": "Inshorts",
+      "domain": "inshorts.com",
+      "lean": "Unrated",
+      "title": "NYT sues Musk's xAI for copyright infringement over Grok",
+      "published_at": "2026-12-08T11:14:56+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFp0SXgtMGtLLTJTa1VkU3d3dy03TWo0RDFRcG5faWczVlJMNWhlNnBpVTdXeHlBczZiSzNGT2tWbUpIMWVfMC03WmJfUDFSaXNlTzVxWFVsQ0huRGxJMFVDV28yMGxoNnd1Rm9aWTktRHpCbWxiMlVpa0U0Z0xFaEVQODNaTXZvdzhWMXJQc2FiR1hfUnZrbGZLQXE3U244STN4X1Z3?oc=5"
+    },
+    {
+      "url": "https://www.independent.co.uk/bulletin/news/new-york-times-grok-musk-b3098668.html",
+      "publisher": "The Independent",
+      "domain": "independent.co.uk",
+      "lean": "Lean Left",
+      "title": "New York Times claims SpaceXSI misused articles to train Grok",
+      "published_at": "2026-12-08T10:55:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHRYel9fUndfWUZRNUN1RndoVnAtZVlTdHZEcWxlTzRKWkJCNk5PQWdxNUdkWHhNMXZ3YVB6dnVBTjZBd3FBZWxVNGdaLWNNYktDakltZlZ3ak9IR1MtZjZSY3JiQWV3UXJqU2dQUWNZRHhfQkdZWWxmNVY5bnQyNTdKMjVZN1otakE?oc=5",
+      "tone": "Critical",
+      "framing_note": "Uses “claims” and “misused articles,” framing the accusation as disputed."
+    },
+    {
+      "url": "https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+      "published_at": "2026-12-08T10:54:54+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNKTTJ5QjB4N1liSTBmcEt5Z3U4bkxSM0xTekNweTJnTW9hS1hlSlluQUF5U25pajkyZ002YU5uY1FMVVlHRll4bjZMSmEtRE9QaFItRWJFb2hLeTB5ZlA5X1hzSHdQWmlrTVhfUWxZajdjSVBaelR2NkxrOXNMZndWXzBPZGZBeFp6dnZneG51WDZVUkxtWm5fdWVBd3hBaklhWUtwUTAtc0hkampLc1gyd3U1Q1E?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Standard wire headline naming SpaceXSI and copyright infringement over AI training."
+    },
+    {
+      "url": "https://www.trendingtopics.eu/new-york-times-lawsuit-spacexsi-grok/",
+      "publisher": "www.trendingtopics.eu",
+      "domain": "trendingtopics.eu",
+      "lean": "Unrated",
+      "title": "The New York Times Sues Musk’s SpaceXSI, Saying Grok Copied Millions of Articles",
+      "published_at": "2026-12-08T10:31:24+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TTkVscnl2dlVVdC1OU1E2NFFJWEhBVzRhQU1VajhuLU5NWTZEOGd4Sk1TYmZWZ2xJajluLXp2NFBzbmdWQVktdjMyczh4ZUFtMFNtTVJ1YUJRVDVlaTlZRi01RmQ5U0FFRXhjYVpUYTZXc3owWFE?oc=5"
+    }
+  ],
+  "url": "https://oodaloop.com/briefs/technology/the-new-york-times-sues-elon-musks-spacexsi-over-grok-ai-training/",
+  "published_at": "2026-12-08T15:01:22+00:00",
+  "image_url": "assets/news/f516632f27927e3c.webp",
+  "image_source_url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg",
+  "image_credit": "TechCrunch",
+  "word_count": 183,
+  "generated_at": "2026-12-08T17:03:43.277793+00:00",
+  "updated_at": "2026-12-08T17:03:43.277793+00:00",
+  "coverage": {
+    "outlet_count": 14,
+    "rated_count": 8,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 4,
+      "Center": 4,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 6
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 50,
+      "Center": 50,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 4,
+      "Center": 4,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Evenly split",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
+    "top_outlets": [
+      {
+        "publisher": "OODA Loop",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "The Washington Post",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "Bloomberg",
+        "lean": "Center"
+      },
+      {
+        "publisher": "TechCrunch",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "Forbes",
+        "lean": "Center"
+      },
+      {
+        "publisher": "PRESS Insider",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "TheWrap",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Yahoo Finance",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Coverage is evenly split across the spectrum (8 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Most outlets run near-identical, wire-style headlines describing a copyright lawsuit over Grok’s training data. A few use more pointed language—The Independent says the Times “claims SpaceXSI misused articles”—but no outlet shows a strong ideological slant.",
+    "loaded_language": [
+      "misused articles",
+      "claims SpaceXSI misused articles",
+      "alleged copyright violations"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "The Washington Post",
+        "tone": "Neutral",
+        "note": "Headline uses “alleged copyright violations” and names an AI unit at Musk’s SpaceX."
+      },
+      {
+        "publisher": "Bloomberg",
+        "tone": "Neutral",
+        "note": "Straightforward headline on copyright infringement by SpaceX’s AI unit."
+      },
+      {
+        "publisher": "TechCrunch",
+        "tone": "Neutral",
+        "note": "Cites lawsuit language and notes prior Times suits against OpenAI, Microsoft, and Perplexity."
+      },
+      {
+        "publisher": "The Independent",
+        "tone": "Critical",
+        "note": "Uses “claims” and “misused articles,” framing the accusation as disputed."
+      },
+      {
+        "publisher": "Nacionale",
+        "tone": "Neutral",
+        "note": "Frames the story as an explainer asking why the Times is suing SpaceX."
+      },
+      {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Standard wire headline naming SpaceXSI and copyright infringement over AI training."
+      },
+      {
+        "publisher": "The Verge",
+        "tone": "Neutral",
+        "note": "Direct headline on SpaceX and Grok copyright infringement."
+      },
+      {
+        "publisher": "OODA Loop",
+        "tone": "Neutral",
+        "note": "Headline names SpaceXSI over Grok AI training."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 129.44,
+  "article_path": "data/articles/f516632f27927e3c.json"
+}
