@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T17:00:34.458308+00:00",
+  "generated_at": "2026-12-09T05:00:30.277684+00:00",
   "timezone": "America/New_York",
   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
   "fallback_model": "nvidia/nemotron-3-super-120b-a12b",
   "reasoning_effort": "high",
   "ai_status": "ok",
-  "ai_stories_this_run": 7,
+  "ai_stories_this_run": 5,
   "stories": [
     {
       "id": "f516632f27927e3c",
@@ -15,7 +15,7 @@
       "category": "xAI",
       "confidence": "Corroborated",
       "importance_score": 78,
-      "rank_score": 129.44,
+      "rank_score": 120.95,
       "corroboration_note": "All outlets agree the New York Times filed a copyright suit alleging Grok was trained on its articles. They disagree on the defendant’s exact corporate name, and no supplied report includes a statement from Musk’s companies.",
       "why_it_matters": "The case tests whether AI training on news articles constitutes copyright infringement or fair use. It also escalates legal pressure on Musk’s AI business amid a wave of similar suits by publishers.",
       "url": "https://oodaloop.com/briefs/technology/the-new-york-times-sues-elon-musks-spacexsi-over-grok-ai-training/",
@@ -249,7 +249,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 85,
-      "rank_score": 116.19,
+      "rank_score": 111.33,
       "corroboration_note": "All outlets agree that Tesla and SpaceX ended merger talks over disagreements on terms, including valuation. It is uncertain whether the talks are permanently dead or merely paused, and the impact on Tesla's valuation remains unclear.",
       "why_it_matters": "A combined Tesla and SpaceX would have concentrated enormous industrial and financial power under one leader. The collapse removes a major potential restructuring of Musk's business empire, at least for now.",
       "url": "https://www.houstonpublicmedia.org/npr/2026/12/07/nx-s1-6067972/tesla-and-spacex-call-off-a-merger-at-least-for-now/",
@@ -474,7 +474,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 108.07,
+      "rank_score": 99.48,
       "corroboration_note": "Outlets agree that Neuralink posted a video of participant Billy controlling a robotic arm with a brain implant and performing tasks such as Jenga and drinking through a straw. Details such as the exact date of the implant surgery, the full list of tasks, and independent medical verification are not confirmed across the supplied reports.",
       "why_it_matters": "The demo shows Neuralink's brain-computer interface moving beyond digital cursor control to physical, real-world manipulation. It could matter for people with severe motor impairments seeking greater independence.",
       "url": "https://ukrmedia.news/en/science-tech/neuralink-paralyzed-man-controls-robotic-arm/",
@@ -685,7 +685,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 78,
-      "rank_score": 88.9,
+      "rank_score": 82.3,
       "corroboration_note": "All outlets agree that Tesla and SpaceX ended merger talks over valuation disagreements and that the deal would have been the largest in history. Details on exact stock prices and the October 20 committee formation appear only in Yahoo Finance and Breitbart respectively, while NBC News and WSJ provide no excerpted details beyond headlines.",
       "why_it_matters": "A combined Tesla-SpaceX would have united Musk's electric vehicle, AI, and satellite businesses under one corporate structure. The collapse leaves both companies independent and highlights valuation challenges in Musk's tightly held empire.",
       "url": "https://www.cnbc.com/video/2026/12/08/spacex-tesla-terminate-merger-talks.html",
@@ -844,6 +844,476 @@
       ]
     },
     {
+      "id": "efec40821b0a9c2e",
+      "title": "Lewis Hamilton Vows to Keep Speaking Out After Elon Musk Calls Him a 'Hypocrite'",
+      "dek": "The Formula 1 champion responded to Musk's criticism by saying he would rather face criticism for speaking up than stay quiet.",
+      "summary": "Elon Musk called Lewis Hamilton a 'hypocrite' after the seven-time Formula 1 champion spoke out about social and humanitarian issues. Hamilton acknowledged his own wealth and privilege but said he would continue to speak up about topics such as child hunger amid billionaire wealth. Outlets differed slightly on whether Musk's criticism was tied to Hamilton's remarks on Gaza or on wealth inequality.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 45,
+      "rank_score": 76.64,
+      "corroboration_note": "All outlets agree Musk called Hamilton a hypocrite and that Hamilton vowed to keep speaking up. They differ on the specific trigger: the Guardian cites Gaza remarks, while the Los Angeles Times and BBC emphasize wealth inequality and children going hungry. Hamilton's net worth figure appears only in the Los Angeles Times.",
+      "why_it_matters": "The exchange highlights tensions between billionaire wealth and public advocacy, with Hamilton using his platform to address inequality despite his own estimated $586 million net worth.",
+      "url": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza",
+      "published_at": "2026-12-09T00:32:00+00:00",
+      "image_url": "assets/news/efec40821b0a9c2e.webp",
+      "image_source_url": "https://ca-times.brightspotcdn.com/dims4/default/5e3f410/2147483647/strip/true/crop/3000x1575+0+213/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F52%2F6e%2F3fd402cf4a328cba84eee52b0531%2Fme-lewis-hamilton-elon-musk-diptych.jpg",
+      "image_credit": "Los Angeles Times",
+      "article_path": "data/articles/efec40821b0a9c2e.json",
+      "word_count": 241,
+      "updated_at": "2026-12-09T05:03:59.733793+00:00",
+      "coverage": {
+        "outlet_count": 5,
+        "rated_count": 4,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 3,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 75,
+          "Center": 25,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 3,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Left-leaning",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -0.75,
+        "top_outlets": [
+          {
+            "publisher": "The Guardian",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "Los Angeles Times",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "BBC News",
+            "lean": "Center"
+          },
+          {
+            "publisher": "The New York Times",
+            "lean": "Lean Left"
+          },
+          {
+            "publisher": "ESPN",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "Left-leaning outlets are covering this most (3 of 4 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Neutral",
+        "confidence": "High",
+        "framing_note": "Most outlets use nearly identical wire-style headlines focused on Hamilton's vow to keep speaking up. The Guardian adds a Gaza-specific angle, while the Los Angeles Times and BBC emphasize wealth inequality, but none of the coverage is strongly hostile or promotional toward Musk.",
+        "loaded_language": [
+          "hypocrite",
+          "hits back",
+          "branded him a 'hypocrite'",
+          "welcomes scrutiny"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "The Guardian",
+            "tone": "Neutral",
+            "note": "Frames Musk's comment as a response to Hamilton's Gaza remarks, adding a geopolitical angle absent elsewhere."
+          },
+          {
+            "publisher": "Los Angeles Times",
+            "tone": "Neutral",
+            "note": "Focuses on wealth inequality and Hamilton's acknowledged privilege, citing his $586 million Forbes estimate."
+          },
+          {
+            "publisher": "BBC News",
+            "tone": "Neutral",
+            "note": "Straightforward report on Hamilton's pledge to keep speaking out on social and humanitarian issues."
+          },
+          {
+            "publisher": "The New York Times",
+            "tone": "Neutral",
+            "note": "Uses 'hits back' in headline but otherwise mirrors standard wire coverage of Hamilton's response."
+          },
+          {
+            "publisher": "ESPN",
+            "tone": "Neutral",
+            "note": "Sports-focused headline emphasizing Hamilton's commitment to keep speaking up."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/sport/2026/dec/08/the-seven-time-formula-one-world-champion-said-he-accepted-scrutiny-of-his-own-wealth-and-urged-people-to-keep-the-focus-on-children-going-hungry-in-gaza",
+          "publisher": "The Guardian",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUjlZUXR6eTdPYy1mT3kzdjRza1V6d2tTTk9DSXFfZ1pTdm9sanZQQ3VkSk1HWEtESkdnTGdXS1VfNXktN1JvbWxyRk1LV2swVVRuNFNpUXVFWGR4bFdzYU9Memh2UFc3QjBhcXlPQ1BZUW1IdjJHZ0lfUC1qZmV4NVdrNDNsWGRPNVhXUlNWNnV0ZmdoYjR0NUJ5MkNDSlIwbmctb2VjZVpUaG9mMi1rbjJuTFFwZWlFVHZHOGFDLWhBaXJ6d3JaMnBfSnpjczZFM21lYjdRQVNLREloUjhHSDdvZWZIdFFmb1VxRlQ4SUdUX1RpUmZCcjhHLXdSYVc0VFFXTWdZcDdvcURvSkRMamE0d3BmN0V0WDNrU3IxNHJuOUtGdHc?oc=5"
+        },
+        {
+          "url": "https://www.latimes.com/sports/story/2026-12-08/lewis-hamilton-elon-musk-hypocrite-trillionaire-child-hunger",
+          "publisher": "Los Angeles Times",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDJjWkpjNko5bnlrVlRxOWJNSmxjYjM3OEJxbnRFMFJNUzIxY280T2JUdDhxWlZBUXBXZjdPNWhUeUt2c2V5M1hCZTBoWHFJcWxwTkFsM3VRVTFZVmpHZGpVOTNSenZzVC1fZ2JhRGJYN2o5NWN6MVdvSHZQR2p6a01mN2Rya2NUcTcwQzZ4dDRweElxWU5xR29BN3JQYXktSmN2Qk9KOVNIOGFO?oc=5"
+        },
+        {
+          "url": "https://www.bbc.com/sport/formula1/articles/cxyvd2n44mjzo",
+          "publisher": "BBC News",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UFVBNXIyclZoSUR0YWZaVXBrb21fS1Q3MGhENjNNc3BZVHNCd3M2SGgtM2ZKVlBGT0ZUU3RaRnBlX3oxY1psa0s4TVp2RURqM1lZSjRpWExJb0pScGpraXgyMlVIMVA1?oc=5"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7847937/2026/12/08/lewis-hamilton-elon-musk-f1/",
+          "publisher": "The New York Times",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMU1ibG5oQXFuTmMxX1FVc2JIVXVFVkhkbnZDaUIzMXVlaHZRalVWRi1JdUpjeGxINzl6cXdFeWFrc3padV9WRFBLa3pCcWpweFlzNUlhdGhoVldpVlFTc1NQMGhMaFVYd0VGYUJkdmhQNmNhb1ZVX1hhdmFGaDFFTWVXYnZmZU0?oc=5"
+        },
+        {
+          "url": "https://www.espn.com/f1/story/_/id/50723366/lewis-hamilton-elon-musk-f1",
+          "publisher": "ESPN",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1icHVEamRLV3VRMnFDWkhfbUFrX2ZwckZUdUk1N09NM0UtcEc1X3NRc0Q5Xy1zcjlaUkZaYjk5eGhtR3BsdDc5SVhDZ280bnBnaTFSU1U2ZGR1WU5teWoyemtJSzhVN2htTzl6WlRXYjZfVXhtakw1X1BnYw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "0fd1904bd4d8702d",
+      "title": "Tesla Releases 2026 Holiday Update With FSD v15 and Grok for Older Vehicles",
+      "dek": "The software bundle, version 2026.44.25, brings an upgraded self-driving stack and xAI's Grok to Intel-chip Model 3 and Model Y cars.",
+      "summary": "Tesla has detailed its 2026 Holiday Update, led by Full Self-Driving v15 and an expansion of Grok to older Model 3 and Model Y vehicles with Intel chips. The package also adds Santa Mode, an XL font, seat and mirror controls, Grok Bots for texting, and other features. Installation follows Tesla's usual over-the-air process.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 60,
+      "rank_score": 72.88,
+      "corroboration_note": "All outlets agree on the core bundle: FSD v15, Grok for older Intel Model 3/Y vehicles, and a December holiday release. Details beyond that vary: Electrek mentions a Roadster game and rear-display toggle, while BASENOR cites parental controls, streaming, and the app-as-controller. The claim that it is one of the largest drops of the year appears only in BASENOR's framing.",
+      "why_it_matters": "It shows Tesla using over-the-air software to add self-driving and AI features to older vehicles, extending their capabilities without new hardware.",
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+      "published_at": "2026-12-08T21:05:33+00:00",
+      "image_url": "assets/news/0fd1904bd4d8702d.webp",
+      "image_source_url": "https://www.basenor.com/cdn/shop/articles/7476152c39169e346ad7342b9a06f97a.jpg?v=1796763934",
+      "image_credit": "BASENOR",
+      "article_path": "data/articles/0fd1904bd4d8702d.json",
+      "word_count": 263,
+      "updated_at": "2026-12-09T05:03:59.747035+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 0,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 3
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 0,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "",
+        "outlet_lean": "Unrated",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Electrek",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "BASENOR",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Electric Vehicles",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "3 outlets are covering this; none are in the lean table yet."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Unrated",
+        "tone_toward_musk": "Neutral",
+        "confidence": "High",
+        "framing_note": "The coverage is near-identical wire-style product reporting across EV-focused outlets, with no evident political slant. Electrek and BASENOR use slightly more enthusiastic language about the update's size, while Electric Vehicles keeps its headline plain.",
+        "loaded_language": [
+          "BREAKING",
+          "one of the largest feature drops the fleet has seen this year",
+          "finally get Grok",
+          "Lands With"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Electrek",
+            "tone": "Neutral",
+            "note": "Fact-focused feature list with mild emphasis on the update's breadth."
+          },
+          {
+            "publisher": "BASENOR",
+            "tone": "Favorable",
+            "note": "Uses breaking-news framing and calls it one of the year's largest drops."
+          },
+          {
+            "publisher": "Electric Vehicles",
+            "tone": "Neutral",
+            "note": "Straightforward headline summarizing FSD v15 and Grok texting addition."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+          "publisher": "Electrek",
+          "lean": "Unrated",
+          "tone": "Neutral"
+        },
+        {
+          "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
+          "publisher": "BASENOR",
+          "lean": "Unrated",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1anRlUjJOcE5BVTAxanFhdTREUExwT0wxVmlrbDA5UHkyS0NfazgxSTVFRFNkaHl6cmNUOUxRYUM0S2VibE5ENVV5ak5hZmVib2x3X2tDenRCcG8xZHFIUjV1a3UyNk1fdGc?oc=5"
+        },
+        {
+          "url": "https://eletric-vehicles.com/tesla/teslas-holiday-update-puts-fsd-v15-in-the-package-adds-grok-texting/",
+          "publisher": "Electric Vehicles",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaS1wTk5iaVNocVFESWtTRkJwSjlnTmpoWWlEX3g5UzM1T29ZTEpPaF9qbFZJRXVtSlctNnhySFBySGpibjdUUno2OVo2STNPMTE2X0RSdll6ZmtxbHR2MmpxSGN2VDk3QzJYaVM0RVo1bi13RzUzanRIN2pTNnVTYjNVRjA5VTRuQ3dPYkQ5VkpsclJ3UUt0aFZnTEtJbEYxb0R6V3pn?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e60720fd28eca4da",
+      "title": "New York Times Sues SpaceX Over Grok AI Training Data",
+      "dek": "The newspaper alleges Elon Musk’s company trained its chatbot on copyrighted articles and reproduces them verbatim.",
+      "summary": "The New York Times has sued Elon Musk’s SpaceX over its AI chatbot Grok, alleging the model was trained by copying the paper’s copyrighted articles and spitting them back out verbatim. The complaint, filed December 7, is the latest in a series of copyright battles over AI training data, following a similar Times suit against OpenAI. The reports do not include SpaceX’s response.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 72.3,
+      "corroboration_note": "Both outlets agree that the New York Times filed a lawsuit against SpaceX over Grok’s alleged use of its copyrighted articles and that the complaint claims the chatbot outputs Times stories “verbatim.” What is uncertain or disputed includes whether Grok is properly characterized as a SpaceX product (Teslarati cites a “SpaceX Super Intelligence” unit) and whether the “verbatim” claim can be independently verified.",
+      "why_it_matters": "The case could shape whether AI companies must pay publishers for training data and sets a precedent for how newsrooms protect copyrighted work in the age of generative AI.",
+      "url": "https://dailycaller.com/2026/12/08/new-york-times-lawsuit-elon-musk-spacex-grok-copyright",
+      "published_at": "2026-12-08T22:43:32+00:00",
+      "image_url": "assets/news/e60720fd28eca4da.webp",
+      "image_source_url": "https://cdn01.dailycaller.com/wp-content/uploads/2026/12/2305778215_7x3_2048x878.jpg",
+      "image_credit": "The Daily Caller",
+      "article_path": "data/articles/e60720fd28eca4da.json",
+      "word_count": 263,
+      "updated_at": "2026-12-09T05:03:59.753366+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 1,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 100
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 0,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Right-leaning",
+        "outlet_lean": "Right",
+        "outlet_lean_score": 2.0,
+        "top_outlets": [
+          {
+            "publisher": "The Daily Caller",
+            "lean": "Right"
+          },
+          {
+            "publisher": "Teslarati",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "Right-leaning outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Lean Right",
+        "lean_basis": "ai",
+        "outlet_lean": "Right",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "The Daily Caller frames the Times as the aggressor, using “hauls … into court” and emphasizing Musk’s wealth and the prior OpenAI suit. Teslarati leads with the technical unit and filing date in a more matter-of-fact way. Both repeat the “verbatim” allegation without independent verification.",
+        "loaded_language": [
+          "trillionaire rocket maker",
+          "Hauls Elon Musk’s SpaceX Into Court",
+          "stole its reporting"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "The Daily Caller",
+            "tone": "Favorable",
+            "note": "Frames NYT as aggressor hauling SpaceX to court; emphasizes 'trillionaire' and prior OpenAI suit."
+          },
+          {
+            "publisher": "Teslarati",
+            "tone": "Neutral",
+            "note": "Reports the complaint and filing date; leads with SpaceX’s 'Super Intelligence' unit."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://dailycaller.com/2026/12/08/new-york-times-lawsuit-elon-musk-spacex-grok-copyright",
+          "publisher": "The Daily Caller",
+          "lean": "Right",
+          "tone": "Favorable"
+        },
+        {
+          "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+          "publisher": "Teslarati",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZjRYNF9zWWp4Q0puc0F3Rl9ySEY4U0pncWZTZFZhb29LSUxYbXZEcXV6ZEUwOWNrWVpubHBpRXJiZF9GSng2MUswQkE3U0pUMzNjVDNZcTVMZlh1cnlHZTJvTFdqaThvVkJGZmFBSlgxSXpBZEFPYU1sWTY0YlhDTFdhYjN5bVg4V2U5R2ZjM21naUM2bGtNZFdJVjhWVnowRXlB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "b21756c8ca45e81e",
+      "title": "SpaceX Share Lockup Expiration Nears Amid Speculative Value Debate",
+      "dek": "MarketWatch explains an upcoming lockup expiration, while Yahoo Finance offers a speculative look at what SpaceX shares could be worth by 2030.",
+      "summary": "MarketWatch reports that a new batch of SpaceX shares is expected to hit the market soon as a lockup expires. Separately, Yahoo Finance published a speculative opinion piece valuing 10 shares at roughly $1,300 today and describing the stock as a coin flip with asymmetric outcomes ahead of 2030.",
+      "category": "SpaceX",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 70.95,
+      "corroboration_note": "Both outlets agree the story concerns SpaceX shares and investor interest in their value. They differ in focus: MarketWatch covers a near-term lockup expiration, while Yahoo Finance offers a speculative 2030 price opinion. It is uncertain whether SpaceX shares trade on NASDAQ or another venue, and no report confirms a traditional IPO.",
+      "why_it_matters": "A lockup expiration can increase the supply of shares available to investors and influence secondary-market pricing. The speculative valuation coverage also signals growing retail interest in SpaceX shares despite the company’s private status.",
+      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d",
+      "published_at": "2026-12-08T20:50:01+00:00",
+      "image_url": "assets/news/b21756c8ca45e81e.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/79adfa6e36deed6d66434c483f8d1b9368b2129e758dbceea25eaae23dd3b23a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc9387321230ac503ae9887315f892e80.jpg",
+      "image_credit": "Yahoo Finance",
+      "article_path": "data/articles/b21756c8ca45e81e.json",
+      "word_count": 203,
+      "updated_at": "2026-12-09T05:03:59.758829+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "MarketWatch",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "MarketWatch uses a straightforward explainer frame about a lockup expiration, while Yahoo Finance uses a speculative, first-person opinion frame about 2030 share value. Both are Center-rated and avoid partisan language, though Yahoo Finance leans into colorful financial metaphor.",
+        "loaded_language": [
+          "coin flip with asymmetric outcomes"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "MarketWatch",
+            "tone": "Neutral",
+            "note": "Explainer headline about an upcoming SpaceX lockup expiration and what investors should know."
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Neutral",
+            "note": "Speculative opinion headline projecting the 2030 value of 10 SpaceX shares."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d",
+          "publisher": "MarketWatch",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamU5WHlzNzdXMWRKb1hmSTFhSGpleGV2THZtN245YWJCYkdOR0FQMTRwVVFCMThxYkNkLXAxbXhTbHJfX2gwclJmWWRCcGd4ZFlNUl9HUkdiTGxxNWYzdGVHVi1qbTlNTTNjUFBnVXFNc2ZIRk9FUlZpc3VNS3M2R1phODVHLUdrRWU5Y2xXY3BjcHpadkRIRlB6Vmw0U3JOSTBCZFJjaFhMUlFMZXl2WjBmNUZtenoxaXdrQlpmc2pXdlE5M2NoTklmOXRUSTF4UExWbEd0Q3VPMEdaVm5kdFBR?oc=5"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-think-10-shares-spacex-205001131.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzZpcHFHbFE2RloxTVJ2N0NoQXptaEVmM2xHdWpYUzZoVjIwblRoVHRFLUx4Sy1EOUJYZmtOX3ZMb3hKa3dVQVpMNk9zT3F0RGxKTmh5cHVvVnBEWFFVdjUta1V1WjI1YkxSYXczMGhEV0c1Sl8xVGNMNGRnczRIUTNjS09QbEFTZjNHSDZnQ25vZl9OTk1ldg?oc=5"
+        }
+      ]
+    },
+    {
       "id": "ec1e7300da9780ea",
       "title": "New York Times Sues Musk-Linked SpaceXSI Over Alleged Grok Training Data Use",
       "dek": "The Times filed a federal lawsuit in San Francisco alleging its copyrighted work was used without permission to train Elon Musk's Grok AI.",
@@ -851,7 +1321,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 68,
-      "rank_score": 78.86,
+      "rank_score": 70.83,
       "corroboration_note": "All three outlets agree that the New York Times sued SpaceXSI or Musk's AI company over the use of its articles to train Grok. What is uncertain: the exact number of works involved, whether SpaceXSI is a separate entity or a SpaceX division, and whether the revenue characterization is accurate, since only TradingView mentions it.",
       "why_it_matters": "The case could affect how AI companies use copyrighted news content and may expose details about Grok's training data. It also adds legal pressure to Musk's expanding artificial intelligence business.",
       "url": "https://www.tradingview.com/news/invezz:b724a3103094b:0-musk-s-spacexsi-sued-by-nyt-over-alleged-copyright-misuse-to-train-grok/",
@@ -968,7 +1438,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 77.33,
+      "rank_score": 70.23,
       "corroboration_note": "All four outlets agree that Neuralink released a video of participant Billy controlling a robotic arm by thought and that the device remains in clinical trials. They differ on secondary details: The Times of India calls Billy the twenty-third patient and names the Kinova arm, while Digg notes the video’s X posting date and title. No outlet disputes the core footage, but none provides independent verification of performance metrics.",
       "why_it_matters": "The demonstration offers a participant-narrated look at brain-computer interface use for daily living, but the lack of performance data and regulatory status means it remains an early-stage proof of concept rather than a product launch.",
       "url": "https://teslanorth.com/2026/12/08/neuralink-shows-what-its-like-to-move-a-robot-arm-by-thinking/",
@@ -1103,7 +1573,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 78,
-      "rank_score": 75.0,
+      "rank_score": 68.83,
       "corroboration_note": "All three outlets agree that Tesla and SpaceX ended merger talks over valuation and deal terms. The specific valuation gap, SpaceX's position, and Musk's reaction are not disclosed in the supplied reports.",
       "why_it_matters": "A merger would have united Musk's two largest companies and created the biggest corporate deal in history; its collapse leaves both firms independent and removes a major potential restructuring from the market.",
       "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
@@ -1212,6 +1682,110 @@
       ]
     },
     {
+      "id": "d3874156094f6f6c",
+      "title": "New York Mayor Proposes Tax Hikes on Wealthy, Citing Musk and Bezos as Opponents",
+      "dek": "Zohran Mamdani's \"Tax the Rich\" plan would levy higher taxes on wealthy individuals and corporations to fund childcare, transit, and affordability programs.",
+      "summary": "New York City Mayor Zohran Mamdani unveiled a plan to raise taxes on wealthy New Yorkers and profitable corporations, framing it as a way to pay for free childcare, free buses, and other working-class programs. Speaking at a Brooklyn rally, he specifically named Elon Musk and Jeff Bezos as billionaires who would likely fund campaigns to block the proposal. The mayor is urging state lawmakers in Albany to advance the legislation.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 45,
+      "rank_score": 66.47,
+      "corroboration_note": "Both outlets agree that Mamdani announced a tax-the-rich plan and specifically named Musk and Bezos as figures who would oppose it. What remains unclear are the specific tax rates, revenue estimates, legislative prospects in Albany, and whether either billionaire will respond publicly.",
+      "why_it_matters": "The proposal draws Musk into a local tax debate as a symbol of extreme wealth, potentially signaling how progressive policymakers may target tech billionaires to fund urban affordability agendas.",
+      "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
+      "published_at": "2026-12-09T02:53:00+00:00",
+      "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/23227640-mamdaniraw-00-00-09-01-still001.jpg?c=16x9&q=88",
+      "image_source_url": "https://media.cnn.com/api/v1/images/stellar/prod/23227640-mamdaniraw-00-00-09-01-still001.jpg?c=16x9&q=88",
+      "image_credit": "CNN",
+      "article_path": "data/articles/d3874156094f6f6c.json",
+      "word_count": 266,
+      "updated_at": "2026-12-09T05:03:59.740550+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 0,
+          "Lean Right": 1,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 50,
+          "Center": 0,
+          "Lean Right": 50,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 0,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Washington Examiner",
+            "lean": "Lean Right"
+          },
+          {
+            "publisher": "CNN",
+            "lean": "Lean Left"
+          }
+        ],
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Balanced",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "The Washington Examiner leads with Musk and Bezos being \"terrified\" and labels Mamdani a socialist, emphasizing the threat to business leaders; CNN leads with the policy's benefits for working-class New Yorkers and frames Musk as someone being \"called out.\" Both report the same core event but highlight different actors and consequences.",
+        "loaded_language": [
+          "socialist mayor",
+          "terrified",
+          "Tax the Rich",
+          "calls out"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Washington Examiner",
+            "tone": "Neutral",
+            "note": "Labels Mamdani a socialist and highlights his claim that Musk and Bezos would fund opposition to tax hikes."
+          },
+          {
+            "publisher": "CNN",
+            "tone": "Neutral",
+            "note": "Frames Musk as a target in a speech proposing taxes on the wealthy to fund working-class programs."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
+          "publisher": "Washington Examiner",
+          "lean": "Lean Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEUtYzFlVkJwVHc4Um1jVm5STEtyVXNXVTdQRUdEdXpCVmFYNmczSkUzX2xrQmQ2dlM3Wnc2S0E1WktQMkxlQkFTWjI5T1lZYUc2a2d2TVB3aTkxRDBJTThpbFJFNFFRbWZ0THdjdWpwZGQwM3lKbDFKNmg4Tm5iUlp3aGFNbjRWYTFsUGxWMHk0RHM5ZkNqNXBTUEZ6SEtwbUdiWHZMNWMwM0RnbEFEeDRPRENDWjg?oc=5"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/politics/video/mamdani-calls-out-elon-musk-in-his-tax-the-rich-speech-digvid-vrtc",
+          "publisher": "CNN",
+          "lean": "Lean Left",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWNaSGRSR0kzeF9Ra3huT0VKcUZzNTlCNktKdTV0V3lyeWFhQmlJMnV3TVltX2RqSVNiV3hCVkdkWEtPeVhxM25YS1k0VjBJUHJpRVB0aEJMXzdqSDRxRUE0MWd4RnNJdWlSd0loengyczBJdjdoN2hoSFF0Zi16VWRxYjdTejlQeFdKb0VYWDVxWnlCZjRTSTRTblVOcE9od0syLXllOTJvWmZVdGR3VFN3?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-09T05:04:01.256208+00:00"
+    },
+    {
       "id": "b5a5b2d893022b9c",
       "title": "Tesla-SpaceX Merger Called Off, Outlets Report",
       "dek": "NPR and Reuters report that a proposed merger involving Elon Musk's companies has been canceled, with no details on terms or timing provided.",
@@ -1219,7 +1793,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 72.95,
+      "rank_score": 64.55,
       "corroboration_note": "Both outlets agree the merger is off. NPR specifies Tesla and SpaceX; Reuters uses the vaguer 'Musk merger.' The reason, timing, and terms of the canceled merger are unknown from the supplied reports.",
       "why_it_matters": "A merger would have combined Tesla and SpaceX under a single corporate structure. Its cancellation ends that possibility, at least for now, though the reports do not explain why it was called off.",
       "url": "https://www.reuters.com/podcasts/reuters-morning-bid/musk-merger-is-off-2026-12-08/",
@@ -1311,109 +1885,6 @@
       "image_checked_at": "2026-12-08T17:03:57.518684+00:00"
     },
     {
-      "id": "0266d611e2645bd6",
-      "title": "Wall Street Falls on AI Growth Worries as Tesla Shares Tumble",
-      "dek": "U.S. equities declined as concerns about artificial-intelligence growth weighed on AI-related stocks, with Tesla among the sharpest fallers.",
-      "summary": "Wall Street dropped as worries about AI growth mounted, according to Reuters and the Associated Press. Nvidia and other AI stocks helped drag the market lower, while Tesla shares tumbled; AP reported a 10% decline. The reports, published on Dec. 7 and Dec. 8, 2026, did not specify a single catalyst or overall index point losses.",
-      "category": "Tesla",
-      "confidence": "Corroborated",
-      "importance_score": 65,
-      "rank_score": 66.05,
-      "corroboration_note": "Both outlets agree Wall Street fell and AI growth worries were a factor, and both report Tesla tumbling, with AP specifying 10%. Uncertain are the exact broader market losses, whether Tesla's drop is directly tied to AI concerns, and which other AI stocks were involved.",
-      "why_it_matters": "A double-digit Tesla decline highlights how quickly AI-sector sentiment can affect Musk's largest publicly traded company, while the broader Wall Street pullback shows investor sensitivity to AI growth expectations.",
-      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-      "published_at": "2026-12-08T01:17:52+00:00",
-      "image_url": "",
-      "image_source_url": "",
-      "image_credit": "",
-      "article_path": "data/articles/0266d611e2645bd6.json",
-      "word_count": 171,
-      "updated_at": "2026-12-08T05:02:17.454202+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 2,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 2,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 100,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 2,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.0,
-        "top_outlets": [
-          {
-            "publisher": "Reuters",
-            "lean": "Center"
-          },
-          {
-            "publisher": "Associated Press",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Neutral",
-        "confidence": "High",
-        "framing_note": "The headlines are near-identical wire copy from two major news agencies. Both outlets frame the event as a straightforward market decline driven by AI-sector concerns, with no ideological slant.",
-        "loaded_language": [
-          "AI growth worries mount",
-          "Tesla tumbles",
-          "drag Wall Street lower"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Reuters",
-            "tone": "Neutral",
-            "note": "Reports Wall Street decline and Tesla drop without assigning blame or using partisan language."
-          },
-          {
-            "publisher": "Associated Press",
-            "tone": "Neutral",
-            "note": "States AI stocks dragged market lower and specifies Tesla's 10% decline factually."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-          "publisher": "Reuters",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
-        },
-        {
-          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
-          "publisher": "Associated Press",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5"
-        }
-      ],
-      "image_checked_at": "2026-12-08T05:02:18.576904+00:00"
-    },
-    {
       "id": "1b97fc4c330d6cd8",
       "title": "House Democrats Increase Scrutiny of Musk Over SpaceX Data Centers",
       "dek": "Bloomberg and The Wall Street Journal report that Democratic lawmakers are examining Elon Musk and SpaceX data-center operations.",
@@ -1421,7 +1892,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 65.43,
+      "rank_score": 59.69,
       "corroboration_note": "Both outlets agree that Democratic members of Congress are scrutinizing Elon Musk over SpaceX data centers. What is uncertain or disputed includes the identity of the key House Democrat, the scope of the probe, the specific data centers involved, and whether the scrutiny is a formal investigation or preliminary oversight.",
       "why_it_matters": "Congressional scrutiny of SpaceX data centers places Musk's company under direct legislative examination. The attention from Democratic lawmakers signals potential political and regulatory consequences for the firm.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/musk-probed-on-spacex-data-center-plans-by-key-house-democrat",
@@ -1518,6 +1989,109 @@
       "image_checked_at": "2026-12-08T05:02:19.317394+00:00"
     },
     {
+      "id": "0266d611e2645bd6",
+      "title": "Wall Street Falls on AI Growth Worries as Tesla Shares Tumble",
+      "dek": "U.S. equities declined as concerns about artificial-intelligence growth weighed on AI-related stocks, with Tesla among the sharpest fallers.",
+      "summary": "Wall Street dropped as worries about AI growth mounted, according to Reuters and the Associated Press. Nvidia and other AI stocks helped drag the market lower, while Tesla shares tumbled; AP reported a 10% decline. The reports, published on Dec. 7 and Dec. 8, 2026, did not specify a single catalyst or overall index point losses.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 59.68,
+      "corroboration_note": "Both outlets agree Wall Street fell and AI growth worries were a factor, and both report Tesla tumbling, with AP specifying 10%. Uncertain are the exact broader market losses, whether Tesla's drop is directly tied to AI concerns, and which other AI stocks were involved.",
+      "why_it_matters": "A double-digit Tesla decline highlights how quickly AI-sector sentiment can affect Musk's largest publicly traded company, while the broader Wall Street pullback shows investor sensitivity to AI growth expectations.",
+      "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "published_at": "2026-12-08T01:17:52+00:00",
+      "image_url": "",
+      "image_source_url": "",
+      "image_credit": "",
+      "article_path": "data/articles/0266d611e2645bd6.json",
+      "word_count": 171,
+      "updated_at": "2026-12-08T05:02:17.454202+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 2,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "Reuters",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Associated Press",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 2 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Neutral",
+        "confidence": "High",
+        "framing_note": "The headlines are near-identical wire copy from two major news agencies. Both outlets frame the event as a straightforward market decline driven by AI-sector concerns, with no ideological slant.",
+        "loaded_language": [
+          "AI growth worries mount",
+          "Tesla tumbles",
+          "drag Wall Street lower"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Reuters",
+            "tone": "Neutral",
+            "note": "Reports Wall Street decline and Tesla drop without assigning blame or using partisan language."
+          },
+          {
+            "publisher": "Associated Press",
+            "tone": "Neutral",
+            "note": "States AI stocks dragged market lower and specifies Tesla's 10% decline factually."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+          "publisher": "Reuters",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
+        },
+        {
+          "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "publisher": "Associated Press",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSm9VQm5vVkFyMm5KbDVUOFBueUIxUDlRa2w0ZUpzZkRDaG96MEl4clpYTnJyWU16VV8wNW11czJaeVRtb0dzOXpjeTIxOVV2cEZHdWRydVhVZlM5X05pbHAyYk5HTEtmaC1Bak5tb0c4OXpKT0FmQWVOQ1FYbHQyX0RZOGtOaXJFVHhfVllxWmVNZw?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-08T05:02:18.576904+00:00"
+    },
+    {
       "id": "91fdd4e3e356250b",
       "title": "Reported SpaceX-Tesla Merger Fails to Launch",
       "dek": "The Wall Street Journal and Bloomberg report that a proposed merger between Elon Musk's SpaceX and Tesla did not proceed.",
@@ -1525,7 +2099,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 68,
-      "rank_score": 65.19,
+      "rank_score": 59.31,
       "corroboration_note": "Both outlets agree that a SpaceX-Tesla merger did not proceed. Bloomberg adds that Musk supported it and calls it an \"escape pod,\" while the Journal's framing is plainer. Specific terms, timing, and reasons for failure are not provided in either supplied report.",
       "why_it_matters": "Combining Tesla and SpaceX would have united two of Musk's largest companies under one corporate structure, so the deal's failure affects how investors view his empire. It also leaves both companies on separate financial and strategic paths.",
       "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000",
@@ -1626,7 +2200,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 62.97,
+      "rank_score": 57.78,
       "corroboration_note": "The outlets agree that Tesla-SpaceX merger talks have ended and that the deal may still be possible. They do not provide company confirmations, deal terms, or reasons the talks concluded.",
       "why_it_matters": "A merger would combine two of Elon Musk's largest companies, with potential implications for investors, corporate governance, and the future direction of both Tesla and SpaceX.",
       "url": "https://www.axios.com/2026/12/07/spacex-tesla-merger",
@@ -1727,7 +2301,7 @@
       "category": "SpaceX",
       "confidence": "Developing",
       "importance_score": 70,
-      "rank_score": 59.56,
+      "rank_score": 54.23,
       "corroboration_note": "Only one outlet was supplied, so there is no cross-publication corroboration. The core claims—the two-share pledge, the December 6 X post, and the earlier October and November announcements—appear only in this Yahoo Finance report. Execution details, regulatory review, and eligibility rules remain unverified.",
       "why_it_matters": "The arrangement would transfer shares in a private company to minors and ties eligibility to an account with a political name, raising questions about execution, oversight, and access.",
       "url": "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
@@ -1806,227 +2380,6 @@
       ]
     },
     {
-      "id": "22174913c0e60ea5",
-      "title": "State Tests Find Propylene Glycol Residue at Southaven xAI Spill Site",
-      "dek": "Mississippi regulators found leftover propylene glycol in soil and water after a 5,000-gallon spill at Elon Musk's xAI data center in Southaven.",
-      "summary": "State environmental testing found propylene glycol residue in soil and water at the xAI data center in Southaven, Mississippi, after roughly 5,000 gallons of the heat-transfer fluid spilled on November 14. The highest reading was detected in a drainage ditch, according to records obtained by Action News 5. Cleanup crews had contained the spill weeks earlier, and the area was back to normal by early December.",
-      "category": "xAI",
-      "confidence": "Corroborated",
-      "importance_score": 45,
-      "rank_score": 58.31,
-      "corroboration_note": "Both outlets agree that roughly 5,000 gallons of propylene glycol spilled on November 14 at the Southaven xAI site, that MDEQ tested soil and water, and that residue was found. They differ only in emphasis: DeSoto County News highlights the drainage ditch reading, while Action News 5 stresses its exclusive records request and the return to normal operations. Exact concentration levels and any regulatory violations remain unspecified.",
-      "why_it_matters": "This is the first public disclosure of environmental sampling data from a major chemical spill at an xAI infrastructure site, offering a rare look at regulatory oversight of the company's physical operations.",
-      "url": "https://desotocountynews.com/mississippi-news/southaven-xai-spill-test-results/",
-      "published_at": "2026-12-08T03:21:27+00:00",
-      "image_url": "assets/news/22174913c0e60ea5.webp",
-      "image_source_url": "https://desotocountynews.com/wp-content/uploads/2026/12/southaven-xai-spill-test-results.jpg",
-      "image_credit": "DeSoto County News",
-      "article_path": "data/articles/22174913c0e60ea5.json",
-      "word_count": 245,
-      "updated_at": "2026-12-08T05:02:17.463068+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 0,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 0,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 2
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 0,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 0,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "",
-        "outlet_lean": "Unrated",
-        "outlet_lean_score": 0.0,
-        "top_outlets": [
-          {
-            "publisher": "DeSoto County News",
-            "lean": "Unrated"
-          },
-          {
-            "publisher": "Action News 5",
-            "lean": "Unrated"
-          }
-        ],
-        "headline": "2 outlets are covering this; none are in the lean table yet."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Unrated",
-        "tone_toward_musk": "Neutral",
-        "confidence": "Medium",
-        "framing_note": "Both outlets use nearly identical factual framing centered on MDEQ test results and a public-records request; neither uses overtly hostile or promotional language, though Action News 5 labels its report \"EXCLUSIVE,\" adding a competitive news frame rather than a political slant.",
-        "loaded_language": [
-          "EXCLUSIVE",
-          "trace chemical residue"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "DeSoto County News",
-            "tone": "Neutral",
-            "note": "Reports MDEQ test results and residue findings factually, emphasizing the public-records angle."
-          },
-          {
-            "publisher": "Action News 5",
-            "tone": "Neutral",
-            "note": "Frames findings as an exclusive records-obtained story, noting containment and return to normal operations."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://desotocountynews.com/mississippi-news/southaven-xai-spill-test-results/",
-          "publisher": "DeSoto County News",
-          "lean": "Unrated",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVVSdDRkNUYxR2htRzZOaGhQS0F3ZVhnN2hwZkV6aldGS2NnV0s3ejVPbzBDYVhGQmhRLTJWMjViOVBaYlJfS0twWTlUSDdkdl9ybDNrY29qbXdBNk9mU2tZdXJndkpyai1OVHl0YWJuMWpCdzk0SXNzNXNHczdCWVJQZVZzZw?oc=5"
-        },
-        {
-          "url": "https://www.actionnews5.com/2026/12/08/exclusive-test-results-reveal-trace-chemical-residue-xai-data-center-spill-site-southaven/",
-          "publisher": "Action News 5",
-          "lean": "Unrated",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2xZNnBPeHNnY0tHTy1pcE9WZV9VOVpQSlhmQkQzUTRlTDBnWjFZMmlQdHRhWWZjTFc5YUdnSXhvenlQbHhVTklCcTNmdi1DdmZoMTNqc2RjQ2U2ZWZBZzd4c1ktTnFYNHAzd19rdHhXZGl0ZVNtc0JUQ0N3eExWQ2NKXzRFb3NRVlQ1b1VTUlVBcFpWZmMwLWVNY3ZZSldnREJDS0pQWHUybXd5OU1sUEp6bDVINHVmMDI3aGJRZ2JVUUJjRm1OZ9IB3AFBVV95cUxPanJhM0Fna28tU0tuSkEzOXZaOTJEU1BMYkFrWk80eUdCQTFGc1hpS3p2dm00bUlnUXFZbVBkbkJ6UnRqSGhndTdITTJGX1k2UkhVVGk2enRZbXAwUEpWUEREVFZweGN0YzRmdTdmZ3pCVmpTdS10bU92SzF5OWRWSlJfN05QTlFwUlJNamVvaWt2b0pkUzNsNnNiQTlsZUhaSnBfUTV5OTRGSUE1b0NjZ2lmVEdSenFIWFowV01CaVdkUFh4bzkzUFBxc1FqLXJzZ2wyNmpBZXVMZjhF?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "0b1a45e60c1745b7",
-      "title": "Musk and Gates Reignite Feud Over USAID Cuts and Foreign Aid",
-      "dek": "Bill Gates rejected Elon Musk's claim that USAID cuts caused no deaths, while Musk called Gates a \"scumbag\" and the agency a \"slush fund.\"",
-      "summary": "Elon Musk and Bill Gates have renewed their public dispute over U.S. foreign aid cuts. Musk called Gates a \"scumbag\" on X and labeled USAID a \"slush fund,\" while Gates called Musk's claim that no one died from the cuts \"a horrendous lie\" and cited life-saving health work. A study cited by Yahoo Finance estimates aid cuts could lead to 14 million additional deaths by 2030.",
-      "category": "Other",
-      "confidence": "Corroborated",
-      "importance_score": 65,
-      "rank_score": 55.88,
-      "corroboration_note": "All three outlets agree that a public feud between Musk and Gates over USAID and DOGE cuts has reignited, and that Musk used hostile language toward Gates and the agency. They differ in emphasis: Fox Business leads with Musk's insult, Yahoo Finance centers Gates' rebuttal and mortality warnings, and Forbes offers a minimal frame. The exact death toll and the validity of Musk's \"no deaths\" claim remain unverified in the supplied reports.",
-      "why_it_matters": "The dispute involves billions in U.S. foreign aid and potential consequences for HIV, malaria, and tuberculosis programs worldwide. It also highlights the influence of DOGE-led spending cuts on global health.",
-      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
-      "published_at": "2026-12-06T16:48:00+00:00",
-      "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
-      "image_source_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
-      "image_credit": "Fox Business",
-      "article_path": "data/articles/0b1a45e60c1745b7.json",
-      "word_count": 238,
-      "updated_at": "2026-12-07T05:01:43.975876+00:00",
-      "coverage": {
-        "outlet_count": 3,
-        "rated_count": 3,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 2,
-          "Lean Right": 1,
-          "Right": 0,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 67,
-          "Lean Right": 33,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 2,
-          "Right-leaning": 1
-        },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.33,
-        "top_outlets": [
-          {
-            "publisher": "Forbes",
-            "lean": "Center"
-          },
-          {
-            "publisher": "Fox Business",
-            "lean": "Lean Right"
-          },
-          {
-            "publisher": "Yahoo Finance",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Center outlets are covering this most (2 of 3 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Mixed",
-        "confidence": "Medium",
-        "framing_note": "The outlets treat the same clash differently: Fox Business leads with Musk's insult and \"slush fund\" label, while Yahoo Finance foregrounds Gates' rebuttal and a study warning of millions of deaths. Forbes offers a minimal, neutral frame of a renewed feud without adjudicating the competing claims.",
-        "loaded_language": [
-          "scumbag",
-          "slush fund",
-          "A horrendous lie",
-          "feud erupts"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Forbes",
-            "tone": "Neutral",
-            "note": "Frames the Musk-Gates dispute as a renewed feud over USAID without detailing either side's claims."
-          },
-          {
-            "publisher": "Fox Business",
-            "tone": "Neutral",
-            "note": "Reports Musk called Gates a \"scumbag\" and USAID a \"slush fund\" after Gates criticized DOGE cuts."
-          },
-          {
-            "publisher": "Yahoo Finance",
-            "tone": "Critical",
-            "note": "Centers Gates calling Musk's no-deaths claim a \"horrendous lie\" and cites a 14-million-death study."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
-          "publisher": "Forbes",
-          "lean": "Center",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZklyMEZJTG5jNHZxU0E5Y2xxVXNoWG4yT1BzZi1LOXpqcTY5a2R0WGV1SndVVHZ1d09mcEQtRzRYaDdDV0Vac0oyaHJ1VzdTVHcwQ04zd1ZRMlNpSlM4djVNVng4TmhRczR4NVBSbE91MEhMVEt3SlVQc2EzTXg5eHVUTU4zU3VCb3RLelduSTVEbF9VY1FkZGJVWVdTUnM4QVdYSzMyOHk5R3RCdkRZUTZtNXJhNzhscEY5dkNqRS00QQ?oc=5"
-        },
-        {
-          "url": "https://www.foxbusiness.com/fox-news-tech/gates-musk-feud-erupts-doge-cuts-usaid-media-funding",
-          "publisher": "Fox Business",
-          "lean": "Lean Right",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkhMSVhEV19wWWpPMGF3ZTUzbWVRTmNtNndJMm5vRUNlSTk5WEJvdXFGQVVZZzhmbm9kYi1PNTJIU1NzUk51bkVBZ3p4cWw4amJITTl5SEI3ak1Oa041dS0xUzRtTDVUSFU3YjFUZ1Q5SEJBQnN3MDlEaXlzUEpsbU9JWEZ2MjluV0tuNDBlZndFRlFxeW1MN2x30gGfAUFVX3lxTE9kTmZoZ1J1RFhkSmY0TFNOUGRwNnFUUHBmRS1sbUJaS1Z2MWRjQkFqM0lvOGZuVTJUNXl3N3lwX2FBbFYySkRxWGJuLXJPTVVxenNqLUdoRk43VDRReW5MbHUtMTA2R0dlNnE0WF9iRVIyYWtpb3lDbVM4NVZKYzZRUTlyQjFEdy1UcmZIb1owdWlNNzUteWd6dFp1WFBZSQ?oc=5"
-        },
-        {
-          "url": "https://finance.yahoo.com/healthcare/articles/horrendous-lie-bill-gates-dismisses-130000870.html",
-          "publisher": "Yahoo Finance",
-          "lean": "Center",
-          "tone": "Critical",
-          "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1ZrNUJtc0dNY2FWNlN3amM5VTRKaF9OVkY5YVU1U1hsaFJDUE9NWFhrZDc0ZHBURlpVRC1ZajBadWZaR1VFdl9RR28wcnhqZXFabkZxWkJuSGhQQ2lud0FaRXRVRlpEdlpadUZwMXFqNjVtSHFiT2cyZGd2bjg1Wm83c1Q2TVhxWW9CRG50N2JYc3RTSDZLN0JaN3I?oc=5"
-        }
-      ],
-      "image_checked_at": "2026-12-07T05:01:45.451663+00:00"
-    },
-    {
       "id": "0c2a70b2afa502ad",
       "title": "Tesla Launches Assisted Driving in China With Partial Approval",
       "dek": "Tesla has begun offering its FSD-based assisted-driving software in China under partial regulatory approval, priced at $9,600 for eligible AI4-equipped vehicles.",
@@ -2034,7 +2387,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 54.94,
+      "rank_score": 53.79,
       "corroboration_note": "All outlets agree that Tesla received partial approval and launched a hands-on assisted-driving product in China. They also concur on the AI4 hardware requirement and the May name change to Tesla Assisted Driving. Specific details such as the exact price, the number of eligible configurations, and which features are missing come mainly from Electrek and Bloomberg and are not repeated across every report.",
       "why_it_matters": "The rollout marks Tesla's first major deployment of its advanced driver-assistance system in China, one of its most important markets. The limited, hands-on nature of the approval indicates that fully autonomous operation remains distant.",
       "url": "https://www.teslarati.com/tesla-assisted-driving-china-partial-approval-hands-on/",
@@ -2160,6 +2513,227 @@
       ]
     },
     {
+      "id": "0b1a45e60c1745b7",
+      "title": "Musk and Gates Reignite Feud Over USAID Cuts and Foreign Aid",
+      "dek": "Bill Gates rejected Elon Musk's claim that USAID cuts caused no deaths, while Musk called Gates a \"scumbag\" and the agency a \"slush fund.\"",
+      "summary": "Elon Musk and Bill Gates have renewed their public dispute over U.S. foreign aid cuts. Musk called Gates a \"scumbag\" on X and labeled USAID a \"slush fund,\" while Gates called Musk's claim that no one died from the cuts \"a horrendous lie\" and cited life-saving health work. A study cited by Yahoo Finance estimates aid cuts could lead to 14 million additional deaths by 2030.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 52.65,
+      "corroboration_note": "All three outlets agree that a public feud between Musk and Gates over USAID and DOGE cuts has reignited, and that Musk used hostile language toward Gates and the agency. They differ in emphasis: Fox Business leads with Musk's insult, Yahoo Finance centers Gates' rebuttal and mortality warnings, and Forbes offers a minimal frame. The exact death toll and the validity of Musk's \"no deaths\" claim remain unverified in the supplied reports.",
+      "why_it_matters": "The dispute involves billions in U.S. foreign aid and potential consequences for HIV, malaria, and tuberculosis programs worldwide. It also highlights the influence of DOGE-led spending cuts on global health.",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+      "published_at": "2026-12-06T16:48:00+00:00",
+      "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
+      "image_source_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/854081161001/b8aba675-af5c-4b3c-a5e6-44d559b37620/7748b99e-9881-4c09-a36e-bfdda6469713/1280x720/match/400/226/image.jpg?ve=1&tl=1",
+      "image_credit": "Fox Business",
+      "article_path": "data/articles/0b1a45e60c1745b7.json",
+      "word_count": 238,
+      "updated_at": "2026-12-07T05:01:43.975876+00:00",
+      "coverage": {
+        "outlet_count": 3,
+        "rated_count": 3,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 2,
+          "Lean Right": 1,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 67,
+          "Lean Right": 33,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 2,
+          "Right-leaning": 1
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.33,
+        "top_outlets": [
+          {
+            "publisher": "Forbes",
+            "lean": "Center"
+          },
+          {
+            "publisher": "Fox Business",
+            "lean": "Lean Right"
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (2 of 3 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "The outlets treat the same clash differently: Fox Business leads with Musk's insult and \"slush fund\" label, while Yahoo Finance foregrounds Gates' rebuttal and a study warning of millions of deaths. Forbes offers a minimal, neutral frame of a renewed feud without adjudicating the competing claims.",
+        "loaded_language": [
+          "scumbag",
+          "slush fund",
+          "A horrendous lie",
+          "feud erupts"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Forbes",
+            "tone": "Neutral",
+            "note": "Frames the Musk-Gates dispute as a renewed feud over USAID without detailing either side's claims."
+          },
+          {
+            "publisher": "Fox Business",
+            "tone": "Neutral",
+            "note": "Reports Musk called Gates a \"scumbag\" and USAID a \"slush fund\" after Gates criticized DOGE cuts."
+          },
+          {
+            "publisher": "Yahoo Finance",
+            "tone": "Critical",
+            "note": "Centers Gates calling Musk's no-deaths claim a \"horrendous lie\" and cites a 14-million-death study."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+          "publisher": "Forbes",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZklyMEZJTG5jNHZxU0E5Y2xxVXNoWG4yT1BzZi1LOXpqcTY5a2R0WGV1SndVVHZ1d09mcEQtRzRYaDdDV0Vac0oyaHJ1VzdTVHcwQ04zd1ZRMlNpSlM4djVNVng4TmhRczR4NVBSbE91MEhMVEt3SlVQc2EzTXg5eHVUTU4zU3VCb3RLelduSTVEbF9VY1FkZGJVWVdTUnM4QVdYSzMyOHk5R3RCdkRZUTZtNXJhNzhscEY5dkNqRS00QQ?oc=5"
+        },
+        {
+          "url": "https://www.foxbusiness.com/fox-news-tech/gates-musk-feud-erupts-doge-cuts-usaid-media-funding",
+          "publisher": "Fox Business",
+          "lean": "Lean Right",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkhMSVhEV19wWWpPMGF3ZTUzbWVRTmNtNndJMm5vRUNlSTk5WEJvdXFGQVVZZzhmbm9kYi1PNTJIU1NzUk51bkVBZ3p4cWw4amJITTl5SEI3ak1Oa041dS0xUzRtTDVUSFU3YjFUZ1Q5SEJBQnN3MDlEaXlzUEpsbU9JWEZ2MjluV0tuNDBlZndFRlFxeW1MN2x30gGfAUFVX3lxTE9kTmZoZ1J1RFhkSmY0TFNOUGRwNnFUUHBmRS1sbUJaS1Z2MWRjQkFqM0lvOGZuVTJUNXl3N3lwX2FBbFYySkRxWGJuLXJPTVVxenNqLUdoRk43VDRReW5MbHUtMTA2R0dlNnE0WF9iRVIyYWtpb3lDbVM4NVZKYzZRUTlyQjFEdy1UcmZIb1owdWlNNzUteWd6dFp1WFBZSQ?oc=5"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/horrendous-lie-bill-gates-dismisses-130000870.html",
+          "publisher": "Yahoo Finance",
+          "lean": "Center",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1ZrNUJtc0dNY2FWNlN3amM5VTRKaF9OVkY5YVU1U1hsaFJDUE9NWFhrZDc0ZHBURlpVRC1ZajBadWZaR1VFdl9RR28wcnhqZXFabkZxWkJuSGhQQ2lud0FaRXRVRlpEdlpadUZwMXFqNjVtSHFiT2cyZGd2bjg1Wm83c1Q2TVhxWW9CRG50N2JYc3RTSDZLN0JaN3I?oc=5"
+        }
+      ],
+      "image_checked_at": "2026-12-07T05:01:45.451663+00:00"
+    },
+    {
+      "id": "22174913c0e60ea5",
+      "title": "State Tests Find Propylene Glycol Residue at Southaven xAI Spill Site",
+      "dek": "Mississippi regulators found leftover propylene glycol in soil and water after a 5,000-gallon spill at Elon Musk's xAI data center in Southaven.",
+      "summary": "State environmental testing found propylene glycol residue in soil and water at the xAI data center in Southaven, Mississippi, after roughly 5,000 gallons of the heat-transfer fluid spilled on November 14. The highest reading was detected in a drainage ditch, according to records obtained by Action News 5. Cleanup crews had contained the spill weeks earlier, and the area was back to normal by early December.",
+      "category": "xAI",
+      "confidence": "Corroborated",
+      "importance_score": 45,
+      "rank_score": 51.66,
+      "corroboration_note": "Both outlets agree that roughly 5,000 gallons of propylene glycol spilled on November 14 at the Southaven xAI site, that MDEQ tested soil and water, and that residue was found. They differ only in emphasis: DeSoto County News highlights the drainage ditch reading, while Action News 5 stresses its exclusive records request and the return to normal operations. Exact concentration levels and any regulatory violations remain unspecified.",
+      "why_it_matters": "This is the first public disclosure of environmental sampling data from a major chemical spill at an xAI infrastructure site, offering a rare look at regulatory oversight of the company's physical operations.",
+      "url": "https://desotocountynews.com/mississippi-news/southaven-xai-spill-test-results/",
+      "published_at": "2026-12-08T03:21:27+00:00",
+      "image_url": "assets/news/22174913c0e60ea5.webp",
+      "image_source_url": "https://desotocountynews.com/wp-content/uploads/2026/12/southaven-xai-spill-test-results.jpg",
+      "image_credit": "DeSoto County News",
+      "article_path": "data/articles/22174913c0e60ea5.json",
+      "word_count": 245,
+      "updated_at": "2026-12-08T05:02:17.463068+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 0,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 2
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 0,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "",
+        "outlet_lean": "Unrated",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "DeSoto County News",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Action News 5",
+            "lean": "Unrated"
+          }
+        ],
+        "headline": "2 outlets are covering this; none are in the lean table yet."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Unrated",
+        "tone_toward_musk": "Neutral",
+        "confidence": "Medium",
+        "framing_note": "Both outlets use nearly identical factual framing centered on MDEQ test results and a public-records request; neither uses overtly hostile or promotional language, though Action News 5 labels its report \"EXCLUSIVE,\" adding a competitive news frame rather than a political slant.",
+        "loaded_language": [
+          "EXCLUSIVE",
+          "trace chemical residue"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "DeSoto County News",
+            "tone": "Neutral",
+            "note": "Reports MDEQ test results and residue findings factually, emphasizing the public-records angle."
+          },
+          {
+            "publisher": "Action News 5",
+            "tone": "Neutral",
+            "note": "Frames findings as an exclusive records-obtained story, noting containment and return to normal operations."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://desotocountynews.com/mississippi-news/southaven-xai-spill-test-results/",
+          "publisher": "DeSoto County News",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVVSdDRkNUYxR2htRzZOaGhQS0F3ZVhnN2hwZkV6aldGS2NnV0s3ejVPbzBDYVhGQmhRLTJWMjViOVBaYlJfS0twWTlUSDdkdl9ybDNrY29qbXdBNk9mU2tZdXJndkpyai1OVHl0YWJuMWpCdzk0SXNzNXNHczdCWVJQZVZzZw?oc=5"
+        },
+        {
+          "url": "https://www.actionnews5.com/2026/12/08/exclusive-test-results-reveal-trace-chemical-residue-xai-data-center-spill-site-southaven/",
+          "publisher": "Action News 5",
+          "lean": "Unrated",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2xZNnBPeHNnY0tHTy1pcE9WZV9VOVpQSlhmQkQzUTRlTDBnWjFZMmlQdHRhWWZjTFc5YUdnSXhvenlQbHhVTklCcTNmdi1DdmZoMTNqc2RjQ2U2ZWZBZzd4c1ktTnFYNHAzd19rdHhXZGl0ZVNtc0JUQ0N3eExWQ2NKXzRFb3NRVlQ1b1VTUlVBcFpWZmMwLWVNY3ZZSldnREJDS0pQWHUybXd5OU1sUEp6bDVINHVmMDI3aGJRZ2JVUUJjRm1OZ9IB3AFBVV95cUxPanJhM0Fna28tU0tuSkEzOXZaOTJEU1BMYkFrWk80eUdCQTFGc1hpS3p2dm00bUlnUXFZbVBkbkJ6UnRqSGhndTdITTJGX1k2UkhVVGk2enRZbXAwUEpWUEREVFZweGN0YzRmdTdmZ3pCVmpTdS10bU92SzF5OWRWSlJfN05QTlFwUlJNamVvaWt2b0pkUzNsNnNiQTlsZUhaSnBfUTV5OTRGSUE1b0NjZ2lmVEdSenFIWFowV01CaVdkUFh4bzkzUFBxc1FqLXJzZ2wyNmpBZXVMZjhF?oc=5"
+        }
+      ]
+    },
+    {
       "id": "d1e4aef8cac8a744",
       "title": "Musk Endorses Bitcoin Security Amid Quantum Concerns and Price Rebound",
       "dek": "Elon Musk backed Bitcoin's resistance to quantum and AI encryption risks as the cryptocurrency recovered from a sharp weekly selloff.",
@@ -2167,7 +2741,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 54.47,
+      "rank_score": 51.55,
       "corroboration_note": "All three outlets agree that Musk made a positive statement about Bitcoin's security and that Bitcoin recently suffered a sharp weekly decline. They disagree on whether this represents a sudden flip in Musk's position and on how much credit his comments deserve for any rebound.",
       "why_it_matters": "Musk's endorsement carries outsized influence over cryptocurrency markets, and the timing alongside a quantum-computing milestone highlights Bitcoin's evolving security narrative.",
       "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
@@ -2279,90 +2853,6 @@
       ]
     },
     {
-      "id": "81c5cb83d3959393",
-      "title": "SpaceX and Tesla End Merger Talks; Analyst Calls Move Negative for Tesla",
-      "dek": "CNBC reports that William Blair's Jed Dorscheimer sees the ended talks as a clear negative for Tesla.",
-      "summary": "CNBC reported that merger talks between SpaceX and Tesla have ended. The report, tied to a \"Squawk on the Street\" segment, features William Blair's Jed Dorscheimer calling the outcome a clear negative for Tesla, with Jefferies' Sheila Kahyaoglu also participating.",
-      "category": "Tesla",
-      "confidence": "Developing",
-      "importance_score": 55,
-      "rank_score": 52.82,
-      "corroboration_note": "Only CNBC supplied a report. It states that SpaceX-Tesla merger talks ended and that analysts discussed them on CNBC. Uncertain or disputed: the terms of the talks, reasons for ending, independent confirmation, and any broader market impact.",
-      "why_it_matters": "The end of talks removes a potential combination between Tesla and SpaceX. An analyst's negative read for Tesla suggests the market may view the lost deal as a setback for the automaker.",
-      "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
-      "published_at": "2026-12-07T16:41:10+00:00",
-      "image_url": "assets/news/81c5cb83d3959393.webp",
-      "image_source_url": "https://image.cnbcfm.com/api/v1/image/108565698-17966601931796660190-50096616481-1080pnbcnews.jpg?v=1796660192&w=1920&h=1080",
-      "image_credit": "CNBC",
-      "article_path": "data/articles/81c5cb83d3959393.json",
-      "word_count": 265,
-      "updated_at": "2026-12-07T17:03:11.237378+00:00",
-      "coverage": {
-        "outlet_count": 1,
-        "rated_count": 1,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 1,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 100,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 1,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.0,
-        "top_outlets": [
-          {
-            "publisher": "CNBC",
-            "lean": "Center"
-          }
-        ],
-        "headline": "Only CNBC has reported this so far."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Mixed",
-        "confidence": "Medium",
-        "framing_note": "CNBC frames the ended talks through an analyst's \"clear negative\" verdict for Tesla. The underlying snippet is a neutral description of a television segment, and with only one outlet, cross-outlet framing differences cannot be assessed.",
-        "loaded_language": [
-          "clear negative"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "CNBC",
-            "tone": "Critical",
-            "note": "Headline amplifies an analyst's \"clear negative\" verdict for Tesla while snippet neutrally describes a TV segment."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
-          "publisher": "CNBC",
-          "lean": "Center",
-          "tone": "Critical",
-          "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTdaSW1maW51eFBWX0szMlZxMlVsT0dMb25HaVJOV1ZIYWpQUjB3UEdxWlpJUVg1RFdZWEo1ZG1sa20wY3VfcVZ0REFVb19YNjNBc1VWWUc0WkJDLWkyTGp4VHdHTUVrWjdRNWx3TTZ5SEhUNDRxV1J0WWVncFB1NV9jek1PMjNYMU92VUFPV3QwSEsyVWdNUnY5cHdaWUI0aDV5V3NfNzBTOFR1Uk1hT0N4VkVuOTcxSUx3ZzRrTnlsOUZUV2F2R3BsTGhNaEpq?oc=5"
-        }
-      ]
-    },
-    {
       "id": "ec23779aa43abd98",
       "title": "Elon Musk Calls Lewis Hamilton a Hypocrite Over Wealth Comments",
       "dek": "The Tesla and SpaceX CEO responded to Formula 1 driver Lewis Hamilton's remarks about global wealth inequality by calling him a hypocrite on X.",
@@ -2370,7 +2860,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 50,
-      "rank_score": 51.46,
+      "rank_score": 49.48,
       "corroboration_note": "All five outlets agree that Musk called Hamilton a hypocrite on X after Hamilton criticized wealth inequality at an Abu Dhabi press conference. They also agree Musk posted twice. Details remain thin: outlets do not consistently state whether Musk named his own net worth, whether Hamilton mentioned Musk by name, or whether any F1 or Ferrari representative has commented.",
       "why_it_matters": "The exchange highlights public friction between one of the world's richest people and a high-profile athlete over wealth distribution, playing out on Musk's own platform, X.",
       "url": "https://www.teslarati.com/elon-musk-calls-lewis-hamilton-hypocrite-after-criticism-trillionaire-status/",
@@ -2513,6 +3003,90 @@
       ]
     },
     {
+      "id": "81c5cb83d3959393",
+      "title": "SpaceX and Tesla End Merger Talks; Analyst Calls Move Negative for Tesla",
+      "dek": "CNBC reports that William Blair's Jed Dorscheimer sees the ended talks as a clear negative for Tesla.",
+      "summary": "CNBC reported that merger talks between SpaceX and Tesla have ended. The report, tied to a \"Squawk on the Street\" segment, features William Blair's Jed Dorscheimer calling the outcome a clear negative for Tesla, with Jefferies' Sheila Kahyaoglu also participating.",
+      "category": "Tesla",
+      "confidence": "Developing",
+      "importance_score": 55,
+      "rank_score": 47.5,
+      "corroboration_note": "Only CNBC supplied a report. It states that SpaceX-Tesla merger talks ended and that analysts discussed them on CNBC. Uncertain or disputed: the terms of the talks, reasons for ending, independent confirmation, and any broader market impact.",
+      "why_it_matters": "The end of talks removes a potential combination between Tesla and SpaceX. An analyst's negative read for Tesla suggests the market may view the lost deal as a setback for the automaker.",
+      "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
+      "published_at": "2026-12-07T16:41:10+00:00",
+      "image_url": "assets/news/81c5cb83d3959393.webp",
+      "image_source_url": "https://image.cnbcfm.com/api/v1/image/108565698-17966601931796660190-50096616481-1080pnbcnews.jpg?v=1796660192&w=1920&h=1080",
+      "image_credit": "CNBC",
+      "article_path": "data/articles/81c5cb83d3959393.json",
+      "word_count": 265,
+      "updated_at": "2026-12-07T17:03:11.237378+00:00",
+      "coverage": {
+        "outlet_count": 1,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 0
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "CNBC",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Only CNBC has reported this so far."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "CNBC frames the ended talks through an analyst's \"clear negative\" verdict for Tesla. The underlying snippet is a neutral description of a television segment, and with only one outlet, cross-outlet framing differences cannot be assessed.",
+        "loaded_language": [
+          "clear negative"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "CNBC",
+            "tone": "Critical",
+            "note": "Headline amplifies an analyst's \"clear negative\" verdict for Tesla while snippet neutrally describes a TV segment."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/video/2026/12/07/spacex-merger-talks-ending-is-a-clear-negative-for-tesla-says-william-blairs-jed-dorscheimer.html",
+          "publisher": "CNBC",
+          "lean": "Center",
+          "tone": "Critical",
+          "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUTdaSW1maW51eFBWX0szMlZxMlVsT0dMb25HaVJOV1ZIYWpQUjB3UEdxWlpJUVg1RFdZWEo1ZG1sa20wY3VfcVZ0REFVb19YNjNBc1VWWUc0WkJDLWkyTGp4VHdHTUVrWjdRNWx3TTZ5SEhUNDRxV1J0WWVncFB1NV9jek1PMjNYMU92VUFPV3QwSEsyVWdNUnY5cHdaWUI0aDV5V3NfNzBTOFR1Uk1hT0N4VkVuOTcxSUx3ZzRrTnlsOUZUV2F2R3BsTGhNaEpq?oc=5"
+        }
+      ]
+    },
+    {
       "id": "4bc578cc0fc035bf",
       "title": "SpaceX IPO Lockup Set to End Dec. 8, Freeing Nearly 798 Million Shares",
       "dek": "Up to 797.6 million restricted shares become tradeable after the market closes Tuesday, with shares recently below their IPO price.",
@@ -2520,7 +3094,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 58,
-      "rank_score": 51.09,
+      "rank_score": 47.33,
       "corroboration_note": "Both outlets agree on the Dec. 8 lockup expiry, the 797.6 million share count, the Dec. 4 close of $132.01, the $135 IPO price, and the June 16 high of $211.39. The specific \"buy\" price and the post-unlock price direction are not provided; the near-identical text suggests shared or syndicated copy.",
       "why_it_matters": "The unlock releases a large block of restricted shares into the market, which could affect supply and price near term. It also marks SpaceX's first major post-IPO trading milestone for public investors.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
@@ -2620,7 +3194,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 48.24,
+      "rank_score": 46.2,
       "corroboration_note": "All outlets agree a SpaceX Falcon 9 carried multiple satellites in early December, but they disagree on the date (Dec. 4 vs Dec. 5), launch site (Vandenberg vs Florida), payload (NRO spy satellites vs Canadian MDA Chorus Earth-observation craft vs four radar satellites plus a mystery spacecraft), and mission count. Only Spaceflight Now includes a deployment confirmation from the NRO.",
       "why_it_matters": "The flight adds to SpaceX’s high launch cadence and supports government and commercial Earth-observation or intelligence constellations, though the exact customer and purpose remain unclear from the coverage.",
       "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
@@ -2731,107 +3305,6 @@
       ]
     },
     {
-      "id": "533a345a832421bd",
-      "title": "SpaceX Launches Classified NRO Satellites from California",
-      "dek": "SpaceX sent another batch of classified satellites to orbit for the U.S. National Reconnaissance Office on Dec. 5.",
-      "summary": "SpaceX launched a classified satellite mission for the U.S. National Reconnaissance Office from California on Dec. 5, according to Space.com. The launch adds to the agency’s proliferated satellite intelligence operations. Fox News promoted live coverage of the mission but provided no substantive details in the supplied report.",
-      "category": "SpaceX",
-      "confidence": "Corroborated",
-      "importance_score": 65,
-      "rank_score": 48.14,
-      "corroboration_note": "Both outlets agree that SpaceX flew an NRO mission. Space.com supplies the date, launch location, classified nature, and context about proliferated intelligence operations; Fox News contributes only a live-coverage prompt with no verifiable details in the supplied text.",
-      "why_it_matters": "The mission expands the NRO’s proliferated intelligence satellite constellation and highlights SpaceX’s role in U.S. national security space launch. Because the payload is classified, public details about the satellites’ capabilities remain limited.",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-      "published_at": "2026-12-06T02:37:57+00:00",
-      "image_url": "assets/news/533a345a832421bd.webp",
-      "image_source_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
-      "image_credit": "Space.com",
-      "article_path": "data/articles/533a345a832421bd.json",
-      "word_count": 213,
-      "updated_at": "2026-12-07T05:01:43.982507+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 2,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 1,
-          "Lean Right": 0,
-          "Right": 1,
-          "Unrated": 0
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 0,
-          "Center": 50,
-          "Lean Right": 0,
-          "Right": 50
-        },
-        "side_counts": {
-          "Left-leaning": 0,
-          "Center": 1,
-          "Right-leaning": 1
-        },
-        "covered_most_by": "Evenly split",
-        "outlet_lean": "Lean Right",
-        "outlet_lean_score": 1.0,
-        "top_outlets": [
-          {
-            "publisher": "Space.com",
-            "lean": "Center"
-          },
-          {
-            "publisher": "Fox News",
-            "lean": "Right"
-          }
-        ],
-        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Lean Right",
-        "tone_toward_musk": "Neutral",
-        "confidence": "Medium",
-        "framing_note": "Space.com uses straightforward, wire-style language focused on the mission and customer. Fox News’s supplied text is promotional and lacks substantive framing, so no meaningful partisan slant can be detected from the provided excerpts.",
-        "loaded_language": [
-          "classified spy satellites",
-          "WATCH LIVE",
-          "proliferated satellite intelligence operations"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Space.com",
-            "tone": "Neutral",
-            "note": "Factual mission report identifying classified NRO payload and California launch site."
-          },
-          {
-            "publisher": "Fox News",
-            "tone": "Neutral",
-            "note": "Live-event promotion with no substantive details in supplied excerpt."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
-          "publisher": "Space.com",
-          "lean": "Center",
-          "tone": "Neutral"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409326623112",
-          "publisher": "Fox News",
-          "lean": "Right",
-          "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsMlZscWRBb2NMdnh6SXJfbTF6RThCVVg5NXN1MWZxaFN1YW9ocFpaU3BzTG1jNjBPMC1pNmdpQmladDg3bWdmUm9feUlITWNoX2VuS3J3?oc=5"
-        }
-      ]
-    },
-    {
       "id": "bf3b52d9f334e354",
       "title": "FCC Clears SpaceX to Launch Up to 1 Million Satellites for Orbital AI Data Center Plan",
       "dek": "The FCC has authorized SpaceX to deploy as many as 1 million satellites for Starmind, a planned constellation of orbital data centers designed to run AI workloads in space.",
@@ -2839,7 +3312,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 75,
-      "rank_score": 46.98,
+      "rank_score": 45.82,
       "corroboration_note": "Both outlets agree that the FCC authorized SpaceX to deploy up to 1 million satellites for Starmind and that the project involves orbital AI data centers. Yahoo Finance supplies technical details about power and cooling, while CNBC emphasizes a Bernstein analyst claim that shares could nearly double. The launch timeline, costs, and whether the share-price projection will materialize remain uncertain.",
       "why_it_matters": "It marks a regulatory milestone for Musk's plan to move AI computing off-world, potentially easing pressure on Earth's power grids and land use. If realized, it would give SpaceX a new revenue stream in the booming AI infrastructure market.",
       "url": "https://finance.yahoo.com/technology/article/what-is-spacexs-starmind-elon-musks-plan-to-put-data-centers-in-space-152308174.html",
@@ -2934,83 +3407,84 @@
       ]
     },
     {
-      "id": "6df24d237386cbed",
-      "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles Over Acceleration Claims",
-      "dek": "The U.S. auto-safety agency denied a recall petition after concluding that sudden acceleration incidents were likely caused by driver error rather than a vehicle defect.",
-      "summary": "The National Highway Traffic Safety Administration has rejected a petition seeking the recall of an estimated 2.2 million Tesla vehicles over claims of sudden unintended acceleration. The agency concluded the cited incidents were most likely caused by driver error rather than a defect in Tesla's cars. Teslarati framed the decision as a win for Tesla, while Reuters reported it neutrally.",
-      "category": "Tesla",
+      "id": "533a345a832421bd",
+      "title": "SpaceX Launches Classified NRO Satellites from California",
+      "dek": "SpaceX sent another batch of classified satellites to orbit for the U.S. National Reconnaissance Office on Dec. 5.",
+      "summary": "SpaceX launched a classified satellite mission for the U.S. National Reconnaissance Office from California on Dec. 5, according to Space.com. The launch adds to the agency’s proliferated satellite intelligence operations. Fox News promoted live coverage of the mission but provided no substantive details in the supplied report.",
+      "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 46.34,
-      "corroboration_note": "Both outlets agree that the U.S. government rejected a recall petition for about 2.2 million Tesla vehicles over sudden acceleration claims. They concur on the core outcome but differ in characterization: Teslarati calls it a win for Tesla, while Reuters states it factually. No outlet disputes the rejection itself, though details beyond the agency's conclusion are limited.",
-      "why_it_matters": "The decision spares Tesla from a potential recall affecting roughly 2.2 million vehicles and closes this specific regulatory avenue over acceleration claims. It also illustrates how NHTSA weighs driver error against alleged vehicle defects in high-profile petitions.",
-      "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
-      "published_at": "2026-12-05T17:57:59+00:00",
-      "image_url": "assets/news/6df24d237386cbed.webp",
-      "image_source_url": "https://www.teslarati.com/wp-content/uploads/2023/01/tesla-airport-airplane-e1675190314331.jpeg",
-      "image_credit": "TESLARATI",
-      "article_path": "data/articles/6df24d237386cbed.json",
-      "word_count": 162,
-      "updated_at": "2026-12-06T05:02:17.124213+00:00",
+      "rank_score": 45.73,
+      "corroboration_note": "Both outlets agree that SpaceX flew an NRO mission. Space.com supplies the date, launch location, classified nature, and context about proliferated intelligence operations; Fox News contributes only a live-coverage prompt with no verifiable details in the supplied text.",
+      "why_it_matters": "The mission expands the NRO’s proliferated intelligence satellite constellation and highlights SpaceX’s role in U.S. national security space launch. Because the payload is classified, public details about the satellites’ capabilities remain limited.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+      "published_at": "2026-12-06T02:37:57+00:00",
+      "image_url": "assets/news/533a345a832421bd.webp",
+      "image_source_url": "https://cdn.mos.cms.futurecdn.net/mFhi4MCprH67dY3kWmDxzL-1920-80.jpg",
+      "image_credit": "Space.com",
+      "article_path": "data/articles/533a345a832421bd.json",
+      "word_count": 213,
+      "updated_at": "2026-12-07T05:01:43.982507+00:00",
       "coverage": {
         "outlet_count": 2,
-        "rated_count": 1,
+        "rated_count": 2,
         "lean_counts": {
           "Left": 0,
           "Lean Left": 0,
           "Center": 1,
           "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 1
+          "Right": 1,
+          "Unrated": 0
         },
         "lean_percents": {
           "Left": 0,
           "Lean Left": 0,
-          "Center": 100,
+          "Center": 50,
           "Lean Right": 0,
-          "Right": 0
+          "Right": 50
         },
         "side_counts": {
           "Left-leaning": 0,
           "Center": 1,
-          "Right-leaning": 0
+          "Right-leaning": 1
         },
-        "covered_most_by": "Center",
-        "outlet_lean": "Center",
-        "outlet_lean_score": 0.0,
+        "covered_most_by": "Evenly split",
+        "outlet_lean": "Lean Right",
+        "outlet_lean_score": 1.0,
         "top_outlets": [
           {
-            "publisher": "TESLARATI",
-            "lean": "Unrated"
+            "publisher": "Space.com",
+            "lean": "Center"
           },
           {
-            "publisher": "Reuters",
-            "lean": "Center"
+            "publisher": "Fox News",
+            "lean": "Right"
           }
         ],
-        "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+        "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
       },
       "bias": {
         "overall_lean": "Center",
         "lean_basis": "ai",
-        "outlet_lean": "Center",
-        "tone_toward_musk": "Mixed",
+        "outlet_lean": "Lean Right",
+        "tone_toward_musk": "Neutral",
         "confidence": "Medium",
-        "framing_note": "Teslarati frames the NHTSA denial as a 'big win' for Tesla, using promotional language that emphasizes the company's victory. Reuters covers the same rejection in neutral wire-service terms, avoiding any characterization of the outcome as a win or loss.",
+        "framing_note": "Space.com uses straightforward, wire-style language focused on the mission and customer. Fox News’s supplied text is promotional and lacks substantive framing, so no meaningful partisan slant can be detected from the provided excerpts.",
         "loaded_language": [
-          "big win",
-          "secured a big win"
+          "classified spy satellites",
+          "WATCH LIVE",
+          "proliferated satellite intelligence operations"
         ],
         "outlet_framing": [
           {
-            "publisher": "TESLARATI",
-            "tone": "Favorable",
-            "note": "Calls the NHTSA rejection a 'big win' for Tesla, emphasizing victory over the recall petition."
+            "publisher": "Space.com",
+            "tone": "Neutral",
+            "note": "Factual mission report identifying classified NRO payload and California launch site."
           },
           {
-            "publisher": "Reuters",
+            "publisher": "Fox News",
             "tone": "Neutral",
-            "note": "Reports the petition rejection factually without characterizing it as a win or loss for Tesla."
+            "note": "Live-event promotion with no substantive details in supplied excerpt."
           }
         ],
         "method": "ai",
@@ -3019,17 +3493,17 @@
       "analysis_method": "ai",
       "sources": [
         {
-          "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
-          "publisher": "TESLARATI",
-          "lean": "Unrated",
-          "tone": "Favorable"
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos",
+          "publisher": "Space.com",
+          "lean": "Center",
+          "tone": "Neutral"
         },
         {
-          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
-          "publisher": "Reuters",
-          "lean": "Center",
+          "url": "https://www.foxnews.com/video/6409326623112",
+          "publisher": "Fox News",
+          "lean": "Right",
           "tone": "Neutral",
-          "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5"
+          "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsMlZscWRBb2NMdnh6SXJfbTF6RThCVVg5NXN1MWZxaFN1YW9ocFpaU3BzTG1jNjBPMC1pNmdpQmladDg3bWdmUm9feUlITWNoX2VuS3J3?oc=5"
         }
       ]
     },
@@ -3041,7 +3515,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 45.82,
+      "rank_score": 44.42,
       "corroboration_note": "Both outlets agree that Clinton anticipates prosecution of Musk and DOGE staffers and used the term 'Muskrats.' What is uncertain is whether any specific laws were allegedly broken, whether an investigation exists, or what conduct Clinton was referencing.",
       "why_it_matters": "The comments highlight ongoing political and legal scrutiny of Musk's role in the federal Department of Government Efficiency and its spending overhaul. They also suggest that prominent Democrats are framing DOGE's work as potentially unlawful.",
       "url": "https://nypost.com/2026/12/04/us-news/hillary-clinton-rips-elon-musks-doge-tenure-says-she-looks-forward-to-him-being-prosecuted/",
@@ -3136,6 +3610,106 @@
       "image_checked_at": "2026-12-05T05:01:19.733837+00:00"
     },
     {
+      "id": "6df24d237386cbed",
+      "title": "NHTSA Rejects Petition to Recall 2.2 Million Tesla Vehicles Over Acceleration Claims",
+      "dek": "The U.S. auto-safety agency denied a recall petition after concluding that sudden acceleration incidents were likely caused by driver error rather than a vehicle defect.",
+      "summary": "The National Highway Traffic Safety Administration has rejected a petition seeking the recall of an estimated 2.2 million Tesla vehicles over claims of sudden unintended acceleration. The agency concluded the cited incidents were most likely caused by driver error rather than a defect in Tesla's cars. Teslarati framed the decision as a win for Tesla, while Reuters reported it neutrally.",
+      "category": "Tesla",
+      "confidence": "Corroborated",
+      "importance_score": 65,
+      "rank_score": 44.33,
+      "corroboration_note": "Both outlets agree that the U.S. government rejected a recall petition for about 2.2 million Tesla vehicles over sudden acceleration claims. They concur on the core outcome but differ in characterization: Teslarati calls it a win for Tesla, while Reuters states it factually. No outlet disputes the rejection itself, though details beyond the agency's conclusion are limited.",
+      "why_it_matters": "The decision spares Tesla from a potential recall affecting roughly 2.2 million vehicles and closes this specific regulatory avenue over acceleration claims. It also illustrates how NHTSA weighs driver error against alleged vehicle defects in high-profile petitions.",
+      "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+      "published_at": "2026-12-05T17:57:59+00:00",
+      "image_url": "assets/news/6df24d237386cbed.webp",
+      "image_source_url": "https://www.teslarati.com/wp-content/uploads/2023/01/tesla-airport-airplane-e1675190314331.jpeg",
+      "image_credit": "TESLARATI",
+      "article_path": "data/articles/6df24d237386cbed.json",
+      "word_count": 162,
+      "updated_at": "2026-12-06T05:02:17.124213+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 1,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 0,
+          "Center": 100,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 0,
+          "Center": 1,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Center",
+        "outlet_lean": "Center",
+        "outlet_lean_score": 0.0,
+        "top_outlets": [
+          {
+            "publisher": "TESLARATI",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "Reuters",
+            "lean": "Center"
+          }
+        ],
+        "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Center",
+        "tone_toward_musk": "Mixed",
+        "confidence": "Medium",
+        "framing_note": "Teslarati frames the NHTSA denial as a 'big win' for Tesla, using promotional language that emphasizes the company's victory. Reuters covers the same rejection in neutral wire-service terms, avoiding any characterization of the outcome as a win or loss.",
+        "loaded_language": [
+          "big win",
+          "secured a big win"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "TESLARATI",
+            "tone": "Favorable",
+            "note": "Calls the NHTSA rejection a 'big win' for Tesla, emphasizing victory over the recall petition."
+          },
+          {
+            "publisher": "Reuters",
+            "tone": "Neutral",
+            "note": "Reports the petition rejection factually without characterizing it as a win or loss for Tesla."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.teslarati.com/tesla-big-win-sudden-acceleration-recall-nhtsa/",
+          "publisher": "TESLARATI",
+          "lean": "Unrated",
+          "tone": "Favorable"
+        },
+        {
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+          "publisher": "Reuters",
+          "lean": "Center",
+          "tone": "Neutral",
+          "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5"
+        }
+      ]
+    },
+    {
       "id": "b3fc042977544d6e",
       "title": "Musk Says Bitcoin Faces No Immediate AI Risk as Crypto Market Falls",
       "dek": "Elon Musk downplayed AI-related risks to Bitcoin and voiced confidence in its long-term future amid a sharp cryptocurrency sell-off.",
@@ -3143,7 +3717,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 44.98,
+      "rank_score": 44.15,
       "corroboration_note": "All three outlets agree Musk expressed confidence in Bitcoin’s long-term future and downplayed immediate AI-related risk. They disagree on timing—Yahoo says Friday, Bitcoin Magazine says Thursday—and on venue, citing an X post versus a Tesla shareholder meeting. The severity of the sell-off is also described inconsistently.",
       "why_it_matters": "Musk’s comments carry outsized influence over cryptocurrency markets, and his intervention comes amid growing investor anxiety about AI and quantum computing threats to digital-asset security.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
@@ -3262,7 +3836,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 60,
-      "rank_score": 44.85,
+      "rank_score": 43.56,
       "corroboration_note": "All three outlets agree Musk attended and spoke at Tesla's 2026 shareholder meeting. They diverge on what he emphasized: Bloomberg says he avoided SpaceX deal talk, TESLARATI says he debated Cybertruck versus Cybercab, and Electrek implies legal anxiety without specifying the trigger. No outlet provides a full transcript or direct quotes.",
       "why_it_matters": "The meeting touched on Tesla's vehicle roadmap and potential corporate ties to SpaceX, both of which could affect investor confidence and Tesla's strategic direction.",
       "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting/",
@@ -3377,7 +3951,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 65,
-      "rank_score": 44.41,
+      "rank_score": 42.82,
       "corroboration_note": "Both outlets agree Musk signaled confidence in Bitcoin's recovery through his emoji reply and recent investor comments. What is uncertain is whether his influence can reverse the price decline, as Barron's suggests the selloff is worsening while Yahoo emphasizes Musk's optimism and downplays an AI security scare.",
       "why_it_matters": "Musk's public comments continue to move cryptocurrency markets, and the divergence in coverage highlights uncertainty over whether his influence can halt Bitcoin's decline.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
@@ -3472,109 +4046,6 @@
       ]
     },
     {
-      "id": "34425b0722ee2ba3",
-      "title": "Musk Calls Senate Hearing on Nvidia's Huang 'Fake,' Says His Testimony Would Be Entertaining",
-      "dek": "Elon Musk criticized a Senate hearing featuring Nvidia CEO Jensen Huang, while other tech leaders reportedly defended the chip executive.",
-      "summary": "Elon Musk denounced a Senate hearing featuring Nvidia CEO Jensen Huang as \"fake\" and said his own testimony would be \"highly entertaining.\" The New York Times reported that Musk and other tech leaders defended Huang after the session. The hearing focused on AI chips, China, and national security.",
-      "category": "Other",
-      "confidence": "Corroborated",
-      "importance_score": 60,
-      "rank_score": 44.29,
-      "corroboration_note": "Both outlets agree that Musk criticized or defended Huang in connection with the Senate hearing and that the hearing concerned AI chips, China, and national security. What is uncertain or disputed: the specific claims made at the hearing, the identity of the \"other tech leaders\" named by the Times, whether Huang testified, and whether Musk will actually testify.",
-      "why_it_matters": "Musk's intervention ties him to the high-stakes policy debate over AI semiconductors, U.S.-China relations, and national security. It also signals his willingness to insert himself into congressional scrutiny of the broader tech industry.",
-      "url": "https://www.yahoo.com/news/politics/articles/just-politicians-looking-soundbites-elon-190012178.html",
-      "published_at": "2026-12-05T19:00:12+00:00",
-      "image_url": "assets/news/34425b0722ee2ba3.webp",
-      "image_source_url": "https://s.yimg.com/lo/mysterio/api/99e53f9dfc1749d3174ad891b0f3b9bd6af4c7b52df553bdb7bea52682e94d21/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F204aac6f4fb5c7c82413133e79c8b736.jpg",
-      "image_credit": "Yahoo",
-      "article_path": "data/articles/34425b0722ee2ba3.json",
-      "word_count": 259,
-      "updated_at": "2026-12-06T17:02:34.477640+00:00",
-      "coverage": {
-        "outlet_count": 2,
-        "rated_count": 1,
-        "lean_counts": {
-          "Left": 0,
-          "Lean Left": 1,
-          "Center": 0,
-          "Lean Right": 0,
-          "Right": 0,
-          "Unrated": 1
-        },
-        "lean_percents": {
-          "Left": 0,
-          "Lean Left": 100,
-          "Center": 0,
-          "Lean Right": 0,
-          "Right": 0
-        },
-        "side_counts": {
-          "Left-leaning": 1,
-          "Center": 0,
-          "Right-leaning": 0
-        },
-        "covered_most_by": "Left-leaning",
-        "outlet_lean": "Lean Left",
-        "outlet_lean_score": -1.0,
-        "top_outlets": [
-          {
-            "publisher": "Yahoo",
-            "lean": "Unrated"
-          },
-          {
-            "publisher": "The New York Times",
-            "lean": "Lean Left"
-          }
-        ],
-        "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
-      },
-      "bias": {
-        "overall_lean": "Center",
-        "lean_basis": "ai",
-        "outlet_lean": "Lean Left",
-        "tone_toward_musk": "Favorable",
-        "confidence": "Medium",
-        "framing_note": "Yahoo frames Musk as slamming politicians for seeking soundbites, emphasizing his criticism of the hearing itself. The New York Times frames the moment as tech leaders rallying to defend Huang. Both outlets treat Musk's intervention favorably, but Yahoo stresses confrontation while the Times stresses industry solidarity.",
-        "loaded_language": [
-          "Just Politicians Looking for Soundbites",
-          "Slams",
-          "fake",
-          "highly entertaining"
-        ],
-        "outlet_framing": [
-          {
-            "publisher": "Yahoo",
-            "tone": "Favorable",
-            "note": "Headline calls the hearing a grilling and quotes Musk slamming politicians for soundbites."
-          },
-          {
-            "publisher": "The New York Times",
-            "tone": "Favorable",
-            "note": "Headline describes Musk and other tech leaders as defending Huang after the hearing."
-          }
-        ],
-        "method": "ai",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "analysis_method": "ai",
-      "sources": [
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/just-politicians-looking-soundbites-elon-190012178.html",
-          "publisher": "Yahoo",
-          "lean": "Unrated",
-          "tone": "Favorable",
-          "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSDhidWQ5MTRQN3ZlU0lZQjcta0dVOU4tU1BNcnZYbE95NXc3SWZLSFYtaTJ4OERmbzZtWDk3YUtmV2ROSXNnTmpIdjhXaFJ5SnI5Mk9NRC1fSTFBcXVFSWxKYnk4aEJEQllkT3p3R1Ztb1RRclRZeEZ1SGFhNWVXalJLRFRlS1lSM19lM01UUXQ5eThETHdtQkdpc25CQ1dlaUE?oc=5"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html",
-          "publisher": "The New York Times",
-          "lean": "Lean Left",
-          "tone": "Favorable",
-          "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnpzRE5HanpjX3VDWU9DTERJUHVFQlJpYXctMVhGeEF3MzZuMFpvdEFVNzFPODNNd0FDSDE2bkZNaGdjaG5pczNPVUN6VjZYc1FlSGJwbEFBR2RXQnJQWmZybnIzOUNvMzVfbGkxRHdpZWNuNmhlTnQxLUJwNU1WRTdkWnBhazdSbElZ?oc=5"
-        }
-      ]
-    },
-    {
       "id": "8b9f76efdca7a74e",
       "title": "Tesla Shareholders Met Musk but Heard Nothing on SpaceX Merger",
       "dek": "Elon Musk did not address a potential SpaceX merger at Thursday's Tesla shareholder meeting, leaving investors focused instead on robotaxis and long-term visions.",
@@ -3582,7 +4053,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 70,
-      "rank_score": 43.3,
+      "rank_score": 42.46,
       "corroboration_note": "Both outlets agree Musk did not discuss the SpaceX merger and that shareholders were disappointed. They disagree on characterization: The Verge frames the session as fawning and cites a $3.7 trillion valuation and gag order, while Yahoo Finance reports the silence factually. The merger's existence, value, and terms remain unconfirmed.",
       "why_it_matters": "The silence leaves a potentially transformative corporate combination unresolved, while the shareholder focus on robotaxis shows where investor attention is actually concentrated.",
       "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
@@ -3679,6 +4150,109 @@
       "image_checked_at": "2026-12-04T21:09:33.681022+00:00"
     },
     {
+      "id": "34425b0722ee2ba3",
+      "title": "Musk Calls Senate Hearing on Nvidia's Huang 'Fake,' Says His Testimony Would Be Entertaining",
+      "dek": "Elon Musk criticized a Senate hearing featuring Nvidia CEO Jensen Huang, while other tech leaders reportedly defended the chip executive.",
+      "summary": "Elon Musk denounced a Senate hearing featuring Nvidia CEO Jensen Huang as \"fake\" and said his own testimony would be \"highly entertaining.\" The New York Times reported that Musk and other tech leaders defended Huang after the session. The hearing focused on AI chips, China, and national security.",
+      "category": "Other",
+      "confidence": "Corroborated",
+      "importance_score": 60,
+      "rank_score": 42.24,
+      "corroboration_note": "Both outlets agree that Musk criticized or defended Huang in connection with the Senate hearing and that the hearing concerned AI chips, China, and national security. What is uncertain or disputed: the specific claims made at the hearing, the identity of the \"other tech leaders\" named by the Times, whether Huang testified, and whether Musk will actually testify.",
+      "why_it_matters": "Musk's intervention ties him to the high-stakes policy debate over AI semiconductors, U.S.-China relations, and national security. It also signals his willingness to insert himself into congressional scrutiny of the broader tech industry.",
+      "url": "https://www.yahoo.com/news/politics/articles/just-politicians-looking-soundbites-elon-190012178.html",
+      "published_at": "2026-12-05T19:00:12+00:00",
+      "image_url": "assets/news/34425b0722ee2ba3.webp",
+      "image_source_url": "https://s.yimg.com/lo/mysterio/api/99e53f9dfc1749d3174ad891b0f3b9bd6af4c7b52df553bdb7bea52682e94d21/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F204aac6f4fb5c7c82413133e79c8b736.jpg",
+      "image_credit": "Yahoo",
+      "article_path": "data/articles/34425b0722ee2ba3.json",
+      "word_count": 259,
+      "updated_at": "2026-12-06T17:02:34.477640+00:00",
+      "coverage": {
+        "outlet_count": 2,
+        "rated_count": 1,
+        "lean_counts": {
+          "Left": 0,
+          "Lean Left": 1,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0,
+          "Unrated": 1
+        },
+        "lean_percents": {
+          "Left": 0,
+          "Lean Left": 100,
+          "Center": 0,
+          "Lean Right": 0,
+          "Right": 0
+        },
+        "side_counts": {
+          "Left-leaning": 1,
+          "Center": 0,
+          "Right-leaning": 0
+        },
+        "covered_most_by": "Left-leaning",
+        "outlet_lean": "Lean Left",
+        "outlet_lean_score": -1.0,
+        "top_outlets": [
+          {
+            "publisher": "Yahoo",
+            "lean": "Unrated"
+          },
+          {
+            "publisher": "The New York Times",
+            "lean": "Lean Left"
+          }
+        ],
+        "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
+      },
+      "bias": {
+        "overall_lean": "Center",
+        "lean_basis": "ai",
+        "outlet_lean": "Lean Left",
+        "tone_toward_musk": "Favorable",
+        "confidence": "Medium",
+        "framing_note": "Yahoo frames Musk as slamming politicians for seeking soundbites, emphasizing his criticism of the hearing itself. The New York Times frames the moment as tech leaders rallying to defend Huang. Both outlets treat Musk's intervention favorably, but Yahoo stresses confrontation while the Times stresses industry solidarity.",
+        "loaded_language": [
+          "Just Politicians Looking for Soundbites",
+          "Slams",
+          "fake",
+          "highly entertaining"
+        ],
+        "outlet_framing": [
+          {
+            "publisher": "Yahoo",
+            "tone": "Favorable",
+            "note": "Headline calls the hearing a grilling and quotes Musk slamming politicians for soundbites."
+          },
+          {
+            "publisher": "The New York Times",
+            "tone": "Favorable",
+            "note": "Headline describes Musk and other tech leaders as defending Huang after the hearing."
+          }
+        ],
+        "method": "ai",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "analysis_method": "ai",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/just-politicians-looking-soundbites-elon-190012178.html",
+          "publisher": "Yahoo",
+          "lean": "Unrated",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSDhidWQ5MTRQN3ZlU0lZQjcta0dVOU4tU1BNcnZYbE95NXc3SWZLSFYtaTJ4OERmbzZtWDk3YUtmV2ROSXNnTmpIdjhXaFJ5SnI5Mk9NRC1fSTFBcXVFSWxKYnk4aEJEQllkT3p3R1Ztb1RRclRZeEZ1SGFhNWVXalJLRFRlS1lSM19lM01UUXQ5eThETHdtQkdpc25CQ1dlaUE?oc=5"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/04/us/jensen-huang-nvidia-hearing-tech-leaders.html",
+          "publisher": "The New York Times",
+          "lean": "Lean Left",
+          "tone": "Favorable",
+          "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnpzRE5HanpjX3VDWU9DTERJUHVFQlJpYXctMVhGeEF3MzZuMFpvdEFVNzFPODNNd0FDSDE2bkZNaGdjaG5pczNPVUN6VjZYc1FlSGJwbEFBR2RXQnJQWmZybnIzOUNvMzVfbGkxRHdpZWNuNmhlTnQxLUJwNU1WRTdkWnBhazdSbElZ?oc=5"
+        }
+      ]
+    },
+    {
       "id": "cf190fc94f213080",
       "title": "SpaceX President Says Welders and Tradespeople Out-Earn Entry-Level Engineers",
       "dek": "Gwynne Shotwell’s remarks at the Reagan National Defense Forum highlight a shifting pay dynamic between skilled trades and new engineering graduates.",
@@ -3686,7 +4260,7 @@
       "category": "SpaceX",
       "confidence": "Corroborated",
       "importance_score": 55,
-      "rank_score": 42.61,
+      "rank_score": 40.43,
       "corroboration_note": "Both outlets agree that Shotwell compared trade wages to entry-level engineer pay at the Reagan National Defense Forum and tied it to data-center construction. They differ in emphasis: Business Insider centers SpaceX and AI demand, while Fortune adds Jamie Dimon’s defense-industry comments and the $1.5 trillion capital initiative. Exact pay figures, the number of workers affected, and whether the comparison covers total compensation or base salary are not provided.",
       "why_it_matters": "The remarks signal that demand for data-center and factory labor is pushing some trade wages above starting engineering salaries, with potential ripple effects for recruiting across aerospace and AI.",
       "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
@@ -3789,7 +4363,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 35,
-      "rank_score": 36.62,
+      "rank_score": 34.66,
       "corroboration_note": "All three outlets agree that Errol Musk was admitted to intensive care in Rome after a suspected mini-stroke and that his life is not in danger. What remains uncertain is whether the suspected diagnosis is confirmed and whether Elon Musk will comment publicly.",
       "why_it_matters": "The story concerns a close family member of one of the world’s most prominent business figures, though it has no direct bearing on Tesla, SpaceX, or xAI operations.",
       "url": "https://nypost.com/2026/12/05/world-news/elon-musks-father-errol-suffers-suspected-mini-stroke-hospitalized-in-rome/",
@@ -3902,7 +4476,7 @@
       "category": "Other",
       "confidence": "Corroborated",
       "importance_score": 42,
-      "rank_score": 35.73,
+      "rank_score": 34.66,
       "corroboration_note": "All three outlets agree Musk called the hearing 'fake' and quoted his X post. Business Insider and Forbes confirm Huang was interrupted during the hearing. It is uncertain which senators participated, what the hearing covered, or who the 'handful of tech figures' defending Huang are.",
       "why_it_matters": "The exchange highlights Musk's willingness to publicly defend fellow tech leaders and criticize congressional oversight. It also signals his openness to turning a potential congressional appearance into a media spectacle.",
       "url": "https://www.businessinsider.com/elon-musk-calls-jensen-huangs-senate-hearing-fake-2026-12",
@@ -4021,7 +4595,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 40,
-      "rank_score": 31.71,
+      "rank_score": 30.45,
       "corroboration_note": "Both reports center on the Cybertruck, but they disagree in emphasis: Teslarati confirms a future v2, while the Times frames the original in the past tense. It is uncertain whether v2 replaces, supplements, or rebrands the existing truck, and no technical details are confirmed.",
       "why_it_matters": "A Cybertruck v2 could reshape Tesla's pickup lineup, but the lack of details leaves the original model's status unclear.",
       "url": "https://www.nytimes.com/section/magazine?page=5",
@@ -4123,7 +4697,7 @@
       "category": "xAI",
       "confidence": "Corroborated",
       "importance_score": 30,
-      "rank_score": 31.25,
+      "rank_score": 29.09,
       "corroboration_note": "Both outlets agree on the core prediction ranges and recent price drops. They differ slightly in emphasis, with Yahoo highlighting Cardano's usage lag and 24/7 Wall St. noting a modest Stellar preference. The key uncertainty is that Grok's predictions are unverified AI output, not financial forecasts.",
       "why_it_matters": "It shows how xAI's Grok is being used to generate crypto market speculation, though the predictions are unverified and the outlets carrying them have affiliate incentives.",
       "url": "https://finance.yahoo.com/markets/crypto/articles/ai-price-prediction-grok-predicts-211748400.html",
@@ -4227,7 +4801,7 @@
       "category": "Tesla",
       "confidence": "Corroborated",
       "importance_score": 10,
-      "rank_score": 27.12,
+      "rank_score": 23.88,
       "corroboration_note": "Both outlets supply only generic Tesla stock-page headlines and offer no shared facts about an event. It is uncertain whether any news event occurred; nothing is presented that can be corroborated or disputed.",
       "why_it_matters": "Without article text, there is no verifiable event to assess for market or company significance. The headlines alone do not indicate any action by Musk, Tesla, or regulators.",
       "url": "https://www.reuters.com/markets/companies/TSLA.O/",
@@ -4319,8 +4893,8 @@
       "image_checked_at": "2026-12-06T17:02:34.850518+00:00"
     }
   ],
-  "new_packages_this_run": 7,
-  "archive_count": 36,
+  "new_packages_this_run": 5,
+  "archive_count": 41,
   "lead_story_id": "f516632f27927e3c",
   "edition_slots": [
     "2026-12-05-00",
@@ -4330,7 +4904,8 @@
     "2026-12-07-00",
     "2026-12-07-12",
     "2026-12-08-00",
-    "2026-12-08-12"
+    "2026-12-08-12",
+    "2026-12-09-00"
   ],
   "front_page_minimum": 7,
   "front_page_maximum": null

@@ -1,0 +1,151 @@
+{
+  "id": "e60720fd28eca4da",
+  "title": "New York Times Sues SpaceX Over Grok AI Training Data",
+  "dek": "The newspaper alleges Elon Musk’s company trained its chatbot on copyrighted articles and reproduces them verbatim.",
+  "summary": "The New York Times has sued Elon Musk’s SpaceX over its AI chatbot Grok, alleging the model was trained by copying the paper’s copyrighted articles and spitting them back out verbatim. The complaint, filed December 7, is the latest in a series of copyright battles over AI training data, following a similar Times suit against OpenAI. The reports do not include SpaceX’s response.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree that the New York Times filed a lawsuit against SpaceX over Grok’s alleged use of its copyrighted articles and that the complaint claims the chatbot outputs Times stories “verbatim.” What is uncertain or disputed includes whether Grok is properly characterized as a SpaceX product (Teslarati cites a “SpaceX Super Intelligence” unit) and whether the “verbatim” claim can be independently verified.",
+  "why_it_matters": "The case could shape whether AI companies must pay publishers for training data and sets a precedent for how newsrooms protect copyrighted work in the age of generative AI.",
+  "sections": [
+    {
+      "heading": "The Lawsuit",
+      "paragraphs": [
+        "The New York Times has sued Elon Musk’s SpaceX over the company’s AI chatbot Grok, according to a legal complaint filed on December 7. The newspaper alleges that Grok was trained by “copying and using” its copyrighted news articles and that the chatbot spits its stories back out “verbatim.” The suit represents the latest front in a broader legal fight over whether AI labs must pay newsrooms for using editorial works to train their models."
+      ]
+    },
+    {
+      "heading": "Broader Copyright Fight",
+      "paragraphs": [
+        "The Times previously sued OpenAI over similar allegations that its models were trained on copyrighted material. The case arrives amid shifting business arrangements between publishers and AI companies: the Times announced a licensing deal with Amazon on May 29 permitting the tech company to use its editorial work “for AI-related uses.” The Daily Caller’s report also noted that Amazon founder Jeff Bezos bought The Washington Post in 2013, situating the dispute within a wider debate over media ownership and AI rights."
+      ]
+    },
+    {
+      "heading": "Outlets’ Descriptions of the Case",
+      "paragraphs": [
+        "Both reports confirm that the Times is suing SpaceX over Grok’s alleged use of its articles, but they describe the responsible organizational unit differently. Teslarati identifies a “SpaceX Super Intelligence” division as responsible for developing the AI assistant Grok, while The Daily Caller attributes the chatbot directly to SpaceX. Neither outlet independently verifies the “verbatim” reproduction claim or quotes SpaceX’s response."
+      ]
+    },
+    {
+      "heading": "Reporting Gaps",
+      "paragraphs": [
+        "The supplied reports do not include SpaceX’s response to the complaint, nor do they specify what damages or injunctive relief the Times is seeking. They also do not resolve whether Grok is developed by SpaceX, xAI, or another Musk-affiliated entity, despite naming SpaceX as the defendant."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "The New York Times sued SpaceX over its AI chatbot Grok, alleging copyright infringement.",
+    "The complaint, filed December 7, claims Grok was trained by “copying and using” Times articles.",
+    "The Times alleges Grok reproduces its stories “verbatim.”",
+    "The lawsuit follows a similar Times case against OpenAI over AI training data.",
+    "The Times has a May 29 licensing deal with Amazon for AI-related use of its editorial work."
+  ],
+  "what_to_watch": [
+    "SpaceX’s formal response or motion to dismiss.",
+    "Whether the court allows the case to proceed and sets a precedent for AI training on news content.",
+    "Whether other publishers file similar suits against AI developers."
+  ],
+  "sources": [
+    {
+      "url": "https://dailycaller.com/2026/12/08/new-york-times-lawsuit-elon-musk-spacex-grok-copyright",
+      "publisher": "The Daily Caller",
+      "domain": "dailycaller.com",
+      "lean": "Right",
+      "title": "New York Times Hauls Elon Musk’s SpaceX Into Court, Claims Grok Spits Out Its Stories ‘Verbatim’",
+      "published_at": "2026-12-08T22:43:32+00:00",
+      "tone": "Favorable",
+      "framing_note": "Frames NYT as aggressor hauling SpaceX to court; emphasizes 'trillionaire' and prior OpenAI suit."
+    },
+    {
+      "url": "https://www.teslarati.com/spacex-super-intelligence-sued-new-york-times-claims-grok-recites-verbatim/",
+      "publisher": "Teslarati",
+      "domain": "teslarati.com",
+      "lean": "Unrated",
+      "title": "SpaceX Super Intelligence sued by New York Times, claims Grok ‘recites verbatim’",
+      "published_at": "2026-12-08T19:45:32+00:00",
+      "note": "Tesla-focused fan/news site",
+      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZjRYNF9zWWp4Q0puc0F3Rl9ySEY4U0pncWZTZFZhb29LSUxYbXZEcXV6ZEUwOWNrWVpubHBpRXJiZF9GSng2MUswQkE3U0pUMzNjVDNZcTVMZlh1cnlHZTJvTFdqaThvVkJGZmFBSlgxSXpBZEFPYU1sWTY0YlhDTFdhYjN5bVg4V2U5R2ZjM21naUM2bGtNZFdJVjhWVnowRXlB?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the complaint and filing date; leads with SpaceX’s 'Super Intelligence' unit."
+    }
+  ],
+  "url": "https://dailycaller.com/2026/12/08/new-york-times-lawsuit-elon-musk-spacex-grok-copyright",
+  "published_at": "2026-12-08T22:43:32+00:00",
+  "image_url": "assets/news/e60720fd28eca4da.webp",
+  "image_source_url": "https://cdn01.dailycaller.com/wp-content/uploads/2026/12/2305778215_7x3_2048x878.jpg",
+  "image_credit": "The Daily Caller",
+  "word_count": 263,
+  "generated_at": "2026-12-09T05:03:59.753366+00:00",
+  "updated_at": "2026-12-09T05:03:59.753366+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 1,
+      "Unrated": 1
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 100
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 1
+    },
+    "covered_most_by": "Right-leaning",
+    "outlet_lean": "Right",
+    "outlet_lean_score": 2.0,
+    "top_outlets": [
+      {
+        "publisher": "The Daily Caller",
+        "lean": "Right"
+      },
+      {
+        "publisher": "Teslarati",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "Right-leaning outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Lean Right",
+    "lean_basis": "ai",
+    "outlet_lean": "Right",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The Daily Caller frames the Times as the aggressor, using “hauls … into court” and emphasizing Musk’s wealth and the prior OpenAI suit. Teslarati leads with the technical unit and filing date in a more matter-of-fact way. Both repeat the “verbatim” allegation without independent verification.",
+    "loaded_language": [
+      "trillionaire rocket maker",
+      "Hauls Elon Musk’s SpaceX Into Court",
+      "stole its reporting"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "The Daily Caller",
+        "tone": "Favorable",
+        "note": "Frames NYT as aggressor hauling SpaceX to court; emphasizes 'trillionaire' and prior OpenAI suit."
+      },
+      {
+        "publisher": "Teslarati",
+        "tone": "Neutral",
+        "note": "Reports the complaint and filing date; leads with SpaceX’s 'Super Intelligence' unit."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.3,
+  "article_path": "data/articles/e60720fd28eca4da.json"
+}

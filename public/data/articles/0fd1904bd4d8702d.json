@@ -1,0 +1,164 @@
+{
+  "id": "0fd1904bd4d8702d",
+  "title": "Tesla Releases 2026 Holiday Update With FSD v15 and Grok for Older Vehicles",
+  "dek": "The software bundle, version 2026.44.25, brings an upgraded self-driving stack and xAI's Grok to Intel-chip Model 3 and Model Y cars.",
+  "summary": "Tesla has detailed its 2026 Holiday Update, led by Full Self-Driving v15 and an expansion of Grok to older Model 3 and Model Y vehicles with Intel chips. The package also adds Santa Mode, an XL font, seat and mirror controls, Grok Bots for texting, and other features. Installation follows Tesla's usual over-the-air process.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 60,
+  "corroboration_note": "All outlets agree on the core bundle: FSD v15, Grok for older Intel Model 3/Y vehicles, and a December holiday release. Details beyond that vary: Electrek mentions a Roadster game and rear-display toggle, while BASENOR cites parental controls, streaming, and the app-as-controller. The claim that it is one of the largest drops of the year appears only in BASENOR's framing.",
+  "why_it_matters": "It shows Tesla using over-the-air software to add self-driving and AI features to older vehicles, extending their capabilities without new hardware.",
+  "sections": [
+    {
+      "heading": "What the update includes",
+      "paragraphs": [
+        "Tesla has detailed its 2026 Holiday Update, version 2026.44.25, with Full Self-Driving (FSD) v15 as the headline feature. BASENOR reports that v15 includes a rebuilt end-to-end driving network and a new Reality View. The software also expands Grok to older Model 3 and Model Y vehicles equipped with Intel chips, and introduces Grok Bots that can send text messages on the owner's behalf. Electrek lists further additions: Santa Mode, an XL font, touchscreen controls for seats and mirrors, a rear display that can be turned off entirely, and a Roadster game. BASENOR's snippet adds that the Tesla mobile app can be used as a game controller."
+      ]
+    },
+    {
+      "heading": "Scope and rollout",
+      "paragraphs": [
+        "BASENOR describes the release as one of the largest feature drops the fleet has seen this year, spanning driving-stack changes, in-car AI, games, accessibility, parental controls, and streaming. Electrek compares it favorably to the 2025 Holiday Update, which contained mostly navigation tweaks, a photobooth, and a docking game. Installation is standard: owners wait for a badge on the center screen or in the Tesla app, plug the vehicle in, and let it run overnight. BASENOR also notes a recommended order for reviewing settings on day one."
+      ]
+    },
+    {
+      "heading": "Why December updates matter",
+      "paragraphs": [
+        "The update follows Tesla's annual December practice of bundling features it has been developing into one larger release for the holiday break. By delivering FSD v15 and Grok to older Intel-based Model 3 and Model Y vehicles, Tesla is extending newer software capabilities to cars built before its current hardware generation. The supplied reports do not specify eligible model years, exact release dates, or whether any regional restrictions apply."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "FSD v15 features a rebuilt end-to-end driving network and new Reality View (BASENOR)",
+    "Grok and Grok Bots for texting come to older Intel-chip Model 3 and Model Y vehicles (Electrek, BASENOR)",
+    "The update is version 2026.44.25 and is described as one of the year's largest feature drops (BASENOR)",
+    "Extras include Santa Mode, XL font, seat/mirror controls, rear-display toggle, Roadster game, and mobile-app game controller (Electrek, BASENOR)"
+  ],
+  "what_to_watch": [
+    "Real-world performance and rollout speed of FSD v15",
+    "Owner uptake of Grok Bots and any regulatory scrutiny of end-to-end driving changes"
+  ],
+  "sources": [
+    {
+      "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+      "publisher": "Electrek",
+      "domain": "electrek.co",
+      "lean": "Unrated",
+      "title": "Tesla’s 2026 Holiday Update bundles FSD v15, Grok for older Model 3/Y",
+      "published_at": "2026-12-08T21:07:06+00:00",
+      "note": "EV news site",
+      "tone": "Neutral",
+      "framing_note": "Fact-focused feature list with mild emphasis on the update's breadth."
+    },
+    {
+      "url": "https://www.basenor.com/blogs/news/tesla-update-2026-44-25",
+      "publisher": "BASENOR",
+      "domain": "basenor.com",
+      "lean": "Unrated",
+      "title": "Tesla 2026 Holiday Update (2026.44.25) Lands With FSD v15 and Grok Bots",
+      "published_at": "2026-12-08T21:05:33+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1anRlUjJOcE5BVTAxanFhdTREUExwT0wxVmlrbDA5UHkyS0NfazgxSTVFRFNkaHl6cmNUOUxRYUM0S2VibE5ENVV5ak5hZmVib2x3X2tDenRCcG8xZHFIUjV1a3UyNk1fdGc?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Uses breaking-news framing and calls it one of the year's largest drops."
+    },
+    {
+      "url": "https://eletric-vehicles.com/tesla/teslas-holiday-update-puts-fsd-v15-in-the-package-adds-grok-texting/",
+      "publisher": "Electric Vehicles",
+      "domain": "eletric-vehicles.com",
+      "lean": "Unrated",
+      "title": "Tesla’s Holiday Update Puts FSD v15 in the Package, Adds Grok Texting",
+      "published_at": "2026-12-08T20:15:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaS1wTk5iaVNocVFESWtTRkJwSjlnTmpoWWlEX3g5UzM1T29ZTEpPaF9qbFZJRXVtSlctNnhySFBySGpibjdUUno2OVo2STNPMTE2X0RSdll6ZmtxbHR2MmpxSGN2VDk3QzJYaVM0RVo1bi13RzUzanRIN2pTNnVTYjNVRjA5VTRuQ3dPYkQ5VkpsclJ3UUt0aFZnTEtJbEYxb0R6V3pn?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline summarizing FSD v15 and Grok texting addition."
+    }
+  ],
+  "url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/",
+  "published_at": "2026-12-08T21:05:33+00:00",
+  "image_url": "assets/news/0fd1904bd4d8702d.webp",
+  "image_source_url": "https://www.basenor.com/cdn/shop/articles/7476152c39169e346ad7342b9a06f97a.jpg?v=1796763934",
+  "image_credit": "BASENOR",
+  "word_count": 263,
+  "generated_at": "2026-12-09T05:03:59.747035+00:00",
+  "updated_at": "2026-12-09T05:03:59.747035+00:00",
+  "coverage": {
+    "outlet_count": 3,
+    "rated_count": 0,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 3
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "",
+    "outlet_lean": "Unrated",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Electrek",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "BASENOR",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Electric Vehicles",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "3 outlets are covering this; none are in the lean table yet."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Unrated",
+    "tone_toward_musk": "Neutral",
+    "confidence": "High",
+    "framing_note": "The coverage is near-identical wire-style product reporting across EV-focused outlets, with no evident political slant. Electrek and BASENOR use slightly more enthusiastic language about the update's size, while Electric Vehicles keeps its headline plain.",
+    "loaded_language": [
+      "BREAKING",
+      "one of the largest feature drops the fleet has seen this year",
+      "finally get Grok",
+      "Lands With"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Electrek",
+        "tone": "Neutral",
+        "note": "Fact-focused feature list with mild emphasis on the update's breadth."
+      },
+      {
+        "publisher": "BASENOR",
+        "tone": "Favorable",
+        "note": "Uses breaking-news framing and calls it one of the year's largest drops."
+      },
+      {
+        "publisher": "Electric Vehicles",
+        "tone": "Neutral",
+        "note": "Straightforward headline summarizing FSD v15 and Grok texting addition."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.88,
+  "article_path": "data/articles/0fd1904bd4d8702d.json"
+}
