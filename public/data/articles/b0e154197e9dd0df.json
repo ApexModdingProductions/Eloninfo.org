@@ -1,0 +1,186 @@
+{
+  "id": "b0e154197e9dd0df",
+  "title": "Neuralink Trial Participant Eats Independently Using Thought-Controlled Robotic Arm",
+  "dek": "A man with tetraplegia fed himself for the first time in nine years using Neuralink's brain-computer interface and a robotic arm at home.",
+  "summary": "Neuralink says a clinical trial participant with a spinal cord injury used its N1 implant to control a robotic arm by thought, eating a Thanksgiving meal independently after nine years. The company received FDA clearance to test independent home use of the arm through its CONVOY study. An engineering update also reported up to a tenfold improvement in fine-motor dynamic range.",
+  "category": "Other",
+  "confidence": "Corroborated",
+  "importance_score": 75,
+  "corroboration_note": "All outlets agree that a Neuralink trial participant with tetraplegia used a thought-controlled robotic arm to eat independently after nine years and performed other household tasks. Uncertain or disputed details include the exact timing of the home use, whether the FDA clearance covers broader use or only the trial, and the scope of the claimed tenfold performance improvement, which only BASENOR reports.",
+  "why_it_matters": "It marks the first FDA-sanctioned independent home use of a brain-controlled robotic arm and demonstrates a potential path to restoring daily autonomy for people with paralysis.",
+  "sections": [
+    {
+      "heading": "A First Independent Meal",
+      "paragraphs": [
+        "A Neuralink clinical trial participant from the United States with a spinal cord injury used a thought-controlled robotic arm to feed himself at home for the first time in nine years. The man had previously relied on his mother to feed him every Thanksgiving. Neuralink said he operated the arm independently, without engineers looking over his shoulder, and described the event as the first FDA approval to test independent home use of a robotic arm with an implanted brain-computer interface."
+      ]
+    },
+    {
+      "heading": "How the Implant Works",
+      "paragraphs": [
+        "The N1 implant sits in the motor cortex, the brain region responsible for planning and executing movement. It continuously records neural signals generated when a person intends to reach or grasp, even if a severed or damaged spinal pathway prevents the body from acting. Those signals are decoded in real time by onboard and external processing and sent as commands to a robotic arm. The work belongs to Neuralink's CONVOY clinical trial, which focuses on robotic-arm control for people with tetraplegia and is separate from the earlier PRIME study of cursor and device control."
+      ]
+    },
+    {
+      "heading": "Engineering Gains and Daily Tasks",
+      "paragraphs": [
+        "Neuralink published a detailed engineering update on December 8, 2026, describing key performance improvements, including up to a tenfold increase in dynamic range for fine motor control in some cases. A video showed the participant using a microwave, playing games, taking a drink from a refrigerator, and handling plates. The participant said the robotic arm has become so natural to use that it feels like an extension of his body."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "A participant with tetraplegia ate a Thanksgiving meal independently for the first time in nine years.",
+    "Neuralink received the first FDA approval to test independent robotic-arm use with an implanted brain-computer interface.",
+    "The CONVOY trial uses an N1 implant in the motor cortex to decode reach-and-grasp signals.",
+    "An engineering update cited up to a tenfold increase in dynamic range for fine motor control.",
+    "Video showed the participant using a microwave, playing games, retrieving a drink, and handling plates."
+  ],
+  "what_to_watch": [
+    "Long-term safety and durability results from the CONVOY trial.",
+    "Whether the trial expands to additional participants.",
+    "Regulatory steps toward wider clinical or commercial availability."
+  ],
+  "sources": [
+    {
+      "url": "https://www.tomorrowsworldtoday.com/robotics/paralyzed-man-uses-neuralink-robotic-arm-to-eat-and-drink-on-his-own/",
+      "publisher": "Tomorrow's World Today",
+      "domain": "tomorrowsworldtoday.com",
+      "lean": "Unrated",
+      "title": "Paralyzed Man Uses Neuralink + Robotic Arm to Eat and Drink on His Own",
+      "published_at": "2026-12-09T16:48:59+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWNKQU1iZHV0Q0F4cTEtb29kMmpHdVo4Ykw2WkNCTkJzMFU3UElCNmVjUWJpVDF4MWc2cFJsZU82eDltajVNNWlUbjBfWVV3Zm1BODBzMzZ3NGxydzI2Y2IxSmhmOGhjTk4xWDZqWi1hXzRBMmV1TzM0WS0zZm1yQUVMd2JsTHVXNy03ZDNnVVctcEhYdVRZbEE4MmtYaGtqWElxeUFNVzRDU1E2dkd5LWtRZ0k?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Emphasizes patient independence and the FDA milestone in human-interest terms."
+    },
+    {
+      "url": "https://interestingengineering.com/health/neuralink-implant-paralyzed-man-use-robotic-arm",
+      "publisher": "Interesting Engineering",
+      "domain": "interestingengineering.com",
+      "lean": "Unrated",
+      "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
+      "published_at": "2026-12-09T11:47:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Frames the implant as a seamless, natural extension of the user's body."
+    },
+    {
+      "url": "https://inshorts.com/en/news/neuralink-helps-paralysed-man-eat-holiday-meal-on-his-own-after-9-yrs-1796801571979",
+      "publisher": "Inshorts",
+      "domain": "inshorts.com",
+      "lean": "Unrated",
+      "title": "Neuralink helps paralysed man eat holiday meal on his own after 9 yrs",
+      "published_at": "2026-12-09T07:32:51+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG9HdlNNS0Fjd0RhRWF2dTByc1V3NlM1Z3B1b0JWbDBtZmR3VTN3alVlbWtqN1FsMWZMZ1c4d2dIVkVLbGNMUUxQdExqaTgyMlVxLXdmY0d2N0Nhb0xPOWtfUjlqTk9zd3dxRU1majBEblRkTkxuSWNGZ0I5NEhkZmhiQldPak8xMUQxQmNoeEF3Z3NfLUhBRjl3R3psLUpzUW5mRlpMbnJNWE5KS1JBRGFB?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the Thanksgiving meal milestone and video demonstration concisely."
+    },
+    {
+      "url": "https://www.basenor.com/blogs/news/neuralink-shares-how-its-n1-implant-gives-paralyzed-users-control-of-a-robotic-arm",
+      "publisher": "BASENOR",
+      "domain": "basenor.com",
+      "lean": "Unrated",
+      "title": "Neuralink Shares How Its N1 Implant Gives Paralyzed Users Control of a Robotic Arm",
+      "published_at": "2026-12-08T23:05:17+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNFh2bE9wQ3NTdG9RQndpbDVaUmpLSDlRaGtUdklUTmlZTkZFMkpxdElwbzFiMjVaSGtSTDY3ejRucS1kRUd3UGpTb19idHY5RGthOHZXeDQ5NXVseXFGa1VVRzFGN09xSTZCQ1JaOHhhNjVtMmx4aldTZloxLXFjdG9rUWk4SXFqcTdQMUhjUUFUdkRZdmtzd29WVHR3eFYxdS1SWFp5OXlFSXloeS1UenM1d0g0eVN4?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Highlights the December 8 engineering update and 10x dynamic-range improvement."
+    }
+  ],
+  "url": "https://www.tomorrowsworldtoday.com/robotics/paralyzed-man-uses-neuralink-robotic-arm-to-eat-and-drink-on-his-own/",
+  "published_at": "2026-12-08T23:05:17+00:00",
+  "image_url": "assets/news/b0e154197e9dd0df.webp",
+  "image_source_url": "https://cdn.shopify.com/s/files/1/0278/3841/4901/files/fb.jpg?v=1654483491",
+  "image_credit": "BASENOR",
+  "word_count": 244,
+  "generated_at": "2026-12-09T17:02:54.745157+00:00",
+  "updated_at": "2026-12-09T17:02:54.745157+00:00",
+  "coverage": {
+    "outlet_count": 4,
+    "rated_count": 0,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 4
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "",
+    "outlet_lean": "Unrated",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Tomorrow's World Today",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Interesting Engineering",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Inshorts",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "BASENOR",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "4 outlets are covering this; none are in the lean table yet."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Unrated",
+    "tone_toward_musk": "Favorable",
+    "confidence": "High",
+    "framing_note": "The outlets share the same factual core but emphasize different angles: human-interest coverage stresses the Thanksgiving milestone, while trade press highlights the engineering update. No political slant is evident, and the tone is broadly promotional of the technology's success.",
+    "loaded_language": [
+      "helps paralyzed man",
+      "Gives Paralyzed Users Control",
+      "feels like an extension of his body",
+      "helps paralysed man eat holiday meal on his own after 9 yrs"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Tomorrow's World Today",
+        "tone": "Favorable",
+        "note": "Emphasizes patient independence and the FDA milestone in human-interest terms."
+      },
+      {
+        "publisher": "Interesting Engineering",
+        "tone": "Favorable",
+        "note": "Frames the implant as a seamless, natural extension of the user's body."
+      },
+      {
+        "publisher": "Inshorts",
+        "tone": "Neutral",
+        "note": "Reports the Thanksgiving meal milestone and video demonstration concisely."
+      },
+      {
+        "publisher": "BASENOR",
+        "tone": "Favorable",
+        "note": "Highlights the December 8 engineering update and 10x dynamic-range improvement."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 77.26,
+  "article_path": "data/articles/b0e154197e9dd0df.json"
+}

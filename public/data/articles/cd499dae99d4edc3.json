@@ -1,85 +1,63 @@
 {
   "id": "cd499dae99d4edc3",
-  "title": "Neuralink Shares Video of Participant Controlling Robotic Arm by Thought",
-  "dek": "A new clip shows study participant Billy using a brain implant to operate a robotic arm for everyday tasks, though the company stresses the device remains investigational.",
-  "summary": "Neuralink shared a 52-second video featuring Billy, a study participant who uses a wheelchair, controlling a robotic arm through a brain implant to perform tasks such as drinking, opening a fridge, and using a microwave. The video was posted on X on December 7, 2026, and described by Musk as showing control “just by thinking.” Neuralink cautions that the device is unapproved and individual results may vary.",
+  "title": "Neuralink Participant Says Robotic Arm Feels Like Part of His Body",
+  "dek": "A Neuralink trial participant described controlling a robotic arm as feeling like moving part of his body, while the company cautioned its device remains investigational.",
+  "summary": "Neuralink shared a 52-second video on X on December 7, 2026, featuring participant Billy, who said controlling a robotic arm transitioned from learning a tool to feeling like moving part of his body. The transcript includes no performance measurements. Neuralink stated its devices are investigational, lack regulatory approval, and that individual results may vary.",
   "category": "Other",
   "confidence": "Corroborated",
   "importance_score": 65,
-  "corroboration_note": "All four outlets agree that Neuralink released a video of participant Billy controlling a robotic arm by thought and that the device remains in clinical trials. They differ on secondary details: The Times of India calls Billy the twenty-third patient and names the Kinova arm, while Digg notes the video’s X posting date and title. No outlet disputes the core footage, but none provides independent verification of performance metrics.",
-  "why_it_matters": "The demonstration offers a participant-narrated look at brain-computer interface use for daily living, but the lack of performance data and regulatory status means it remains an early-stage proof of concept rather than a product launch.",
+  "corroboration_note": "Outlets agree that Neuralink shared a video of participant Billy using a robotic arm and that he described it as feeling like part of his body. They disagree or remain unclear on regulatory status: one headline says the advance came after an FDA nod, while Neuralink’s own statement, relayed by another outlet, says the devices are investigational and unapproved. Performance data is absent from all supplied excerpts.",
+  "why_it_matters": "It offers a rare first-person account of brain-controlled robotics outside a lab, but the single-participant anecdote and unclear regulatory status limit how broadly the results apply.",
   "sections": [
     {
-      "heading": "The Demonstration",
+      "heading": "Participant Describes Embodiment",
       "paragraphs": [
-        "Neuralink released a 52-second video showing study participant Billy using a brain implant to control a robotic arm. Billy, who uses a wheelchair, is seen bringing a drink to his mouth, opening a fridge, placing items in a microwave, and playing Jenga. In the clip, he describes the experience as shifting from feeling like science fiction to feeling like a natural extension of his body."
+        "In a 52-second video shared by Neuralink on X on December 7, 2026, trial participant Billy described controlling a robotic arm as moving from learning a tool to feeling like moving part of his body. The video, titled “What telepathic robot arm control feels like,” was shared on Neuralink’s own channel, and the participant is identified only by his first name. The accompanying transcript includes no performance measurements, speed data, or success rates for specific tasks."
       ]
     },
     {
-      "heading": "Company Context and Caveats",
+      "heading": "Home Use and Daily Activity",
       "paragraphs": [
-        "The video was shared on X on December 7, 2026, under the title “What telepathic robot arm control feels like.” The Times of India identified Billy as Neuralink’s twenty-third patient and noted the robotic arm is a white, multi-jointed Kinova unit. Neuralink stated that its devices remain investigational and lack regulatory approval, and that one participant’s experience may not reflect results for all users."
+        "One report described the participant feeding himself with the robotic arm at home. The footage suggests the arm is being used in a residential environment rather than a clinic, though the supplied materials do not specify how long Billy has used the device or how many tasks he has attempted. No independent verification of the feeding task was provided in the excerpts."
       ]
     },
     {
-      "heading": "What Was Not Disclosed",
+      "heading": "Neuralink’s Regulatory Disclaimer",
       "paragraphs": [
-        "The company did not release details about Billy’s medical condition, the specific study, performance metrics, or how implant signals are translated into arm movements. It also did not specify whether the arm control relied on a wired or wireless connection, or how long Billy had been using the implant before recording the video. Several other trial participants have shared similar experiences in the past, according to Inshorts, but no comparative data was provided in this release."
+        "Neuralink stated that its devices remain investigational and lack regulatory approval. The company cautioned that participants’ experiences may not reflect everyone’s results or future outcomes, positioning the video as an individual testimony rather than clinical evidence of safety or effectiveness. The company’s statement appears intended to manage expectations about the investigational technology."
       ]
     },
     {
-      "heading": "Broader Trial Context",
+      "heading": "Conflicting Signals on Approval",
       "paragraphs": [
-        "Neuralink has previously shared videos of other participants using their implants, and the company framed this clip as notable because Billy describes the learning curve in his own words. TeslaNorth noted that operating the arm went from something Billy had to learn to something that felt like moving part of his own body. The reports do not indicate when the trial began, how many participants are enrolled, or what regulatory pathway the company is pursuing."
+        "Coverage split on the regulatory picture. One headline said the advance came “after FDA nod,” while another outlet’s reporting, citing Neuralink directly, stressed that the devices are unapproved and investigational. The supplied excerpts do not resolve whether any regulatory authorization has actually been granted. This discrepancy matters because regulatory status affects how the technology can be marketed and used."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Billy, a Neuralink study participant who uses a wheelchair, controls a robotic arm with a brain implant",
-    "The 52-second video shows everyday tasks including drinking, opening a fridge, using a microwave, and playing Jenga",
-    "Neuralink shared the video on X on December 7, 2026",
-    "Neuralink says its devices are investigational, unapproved, and results may vary by participant",
-    "The company did not disclose performance metrics, Billy’s medical condition, or signal-translation details"
+    "Neuralink shared a 52-second video on X on December 7, 2026, titled “What telepathic robot arm control feels like.”",
+    "Participant Billy said controlling the robotic arm went from learning a tool to feeling like moving part of his body.",
+    "The transcript includes no performance measurements.",
+    "Neuralink says its devices are investigational, lack regulatory approval, and results may vary.",
+    "One outlet reported the participant fed himself at home after an FDA nod; another emphasized the device is unapproved."
   ],
   "what_to_watch": [
-    "Regulatory approval status for Neuralink’s brain implant",
-    "Published clinical data or peer-reviewed results from the trial",
-    "Further participant demonstrations or expanded study enrollment"
+    "Whether Neuralink publishes clinical data or performance metrics for the robotic arm.",
+    "Any FDA action or authorization related to Neuralink’s device.",
+    "Reports from additional participants in the trial."
   ],
   "sources": [
     {
-      "url": "https://teslanorth.com/2026/12/08/neuralink-shows-what-its-like-to-move-a-robot-arm-by-thinking/",
-      "publisher": "TeslaNorth.com",
-      "domain": "teslanorth.com",
+      "url": "https://mlq.ai/news/neuralink-participant-feeds-himself-with-a-robot-arm-at-home-after-fda-nod/",
+      "publisher": "MLQ.ai",
+      "domain": "mlq.ai",
       "lean": "Unrated",
-      "title": "Neuralink Shows What It’s Like to Move a Robot Arm by Thinking",
-      "published_at": "2026-12-08T16:57:11+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRW8teFU2aDlvQzUxVWw5SFh4eFdoYW5NQWRpeHozeDNITDQ2WUNwamE3dkFLbzhuMWdEd3lRTVJqa3F2S3lUWmIwMFk5NDVmV2JxbFJ4MVNFNEV0VXo3T3lYX2Qwa0JCTDRBQ2Nxa19YaUhEZVUwNXZ2ZkdwWG1YWUtfVkJHZEQyeGhQQThqSWtQSmhOU0NNcmlhWEQ?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Focuses on participant Billy’s first-person account and daily tasks without emphasizing Musk."
-    },
-    {
-      "url": "https://inshorts.com/en/news/video-shows-man-with-neuralink-chip-controlling-robotic-arm-just-by-thinking-1796728690000",
-      "publisher": "Inshorts",
-      "domain": "inshorts.com",
-      "lean": "Unrated",
-      "title": "Video shows man with Neuralink chip controlling robotic arm just by thinking",
-      "published_at": "2026-12-08T11:18:10+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2p6ZnlDa0JxOWRjQ01qWTlkQ0ZyWVQ2REt3SmhrQWZXdW92RUxRMXRVQktIeGZFSW9zZGpKTUhmVnljQTMxeXNudzRFSUN2Mlk0SjdYck92cDNHcS03VFRyX2lQVE5QdTRvcGJXQ2hZX2ltanFwRXAwYzhySkVjazlEbE1xY0pZNERuVzBBWTFHb3dxbDh0dFpTekxOTHFmT3pNaUtUT1d6STlOTWVUbnhPYVg5N19Ybktz?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Brief, factual summary of the video and clinical trial status."
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-shares-video-of-billy-twenty-third-patient-with-neuralinks-brain-chip-says-controlling-a-robot-arm-just-by-/articleshow/136550567.cms",
-      "publisher": "The Times of India",
-      "domain": "timesofindia.indiatimes.com",
-      "lean": "Unrated",
-      "title": "Elon Musk shares video of Billy, twenty third patient with Neuralink's brain chip, says: Controlling a ro",
-      "published_at": "2026-12-08T06:28:00+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNaUdZcDdNRFN3enF5eWN3QjRaVkw2a3NFZzQ5TGM4N19RX2p3MjZDMmJ4NkF0ZnUxRmZySlF1R09NOFB6V0h3Z2l4dlR2cDZjTy1HdGdhN0E0RWFhZm1qcFBSanJhTzJtZ0I3UjVvT3UzOEVva2Jsc1Z1bDZoOG0xTzc3ZndfWlpkMjNsbGY0S2dUcEh0TDVfT29McWxjZzJqZ1l4b0hxVzNKVjVjV3lYUEpNWDY3TVRxUElvT21ONGl6Y0hOWHJIamdkZmJOSXdvVlhOQ3J0d0U1Y1dyeUYwR3d3OU5Rdlh6U0I1ZUd5cUtNbFl4SkgtUkxYQm5wN0tST3FmNVZhMHo5dV9XZVQxbzdyRTJ4X0FlbW9GVjM4ZkpfNVpEVFQ40gGsAkFVX3lxTE9yZ0I3aEJLRjRNem5kVDA3eV9od2RXdEotdWNsUUVFQ0l3cUFZd3QtQ1FIYThCN3MyalVLZHlXR1lENDVNZEJkSEdQNjItQXpKMnVUdk9zbl85S1RPOVU1Vm5PeG5BdEQtdV94TjE2OTVUcEhSaWlCdWs3dTg2dFoycnNDdXV2SWlTNnRjcWQ0Z2dSZm9td3lOclFZVlpuUFQ1UDJrVlktX04weUJCY1Y4SzhYYUc1UU5OT2hUVnRpSjdtYklDQTRVd3lGTlByZGdqU0ZZeEhjQmsyOC1YMkJNWVdva1RWc25sR0ZDd2xVblpOQktRNDVqTTR1cGtyYUlheTRFbEJTVXBiZjQ2THIzS0tmTXdfTV9FODJXX2FqWEdfQ0wtdGdwMmNDWA?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Leads with Elon Musk sharing the video on X and quotes his characterization, while also noting company caveats."
+      "title": "Neuralink participant feeds himself with a robot arm at home after FDA nod",
+      "published_at": "2026-12-09T12:22:07+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDdVbThvUG05TGRsVzJKQjJVRm9CbTdFZ2FPa2R5ZVhFQ3hGX2JycVdJb24zdHpVRS1EMXh1a3NoQm5FYlhDYmhta0c4QU5BWm1XQU1uaTJiYTBXVGxaaU9ydDJLaWZKM0xJamtNS3h6Zk1FUWNRc2NYNm9EZVFReEIxTHZDX2RqbWNVTk9ndWIwendlYWdLalFxVQ?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Headline presents home feeding as an FDA-cleared milestone, emphasizing progress without caveats."
     },
     {
       "url": "https://digg.com/ai/fqsdtjfz",
@@ -87,22 +65,22 @@
       "domain": "digg.com",
       "lean": "Unrated",
       "title": "Neuralink participant says robot arm went from sci-fi to feeling like part of his body",
-      "published_at": "2026-12-08T01:44:36+00:00",
+      "published_at": "2026-12-09T00:14:59+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5CZUR6ekVjMjRyd1k4bjhsZWVKeFVfb2JmczdvN2tnblFkSDNJRFludXQxbUVUVFhMV21XTkhhUDlFQQ?oc=5",
       "tone": "Neutral",
-      "framing_note": "Highlights the participant’s quote and stresses that Neuralink devices are investigational and unapproved."
+      "framing_note": "Balances participant’s positive testimony with Neuralink’s disclaimer that devices are investigational and unapproved."
     }
   ],
-  "url": "https://teslanorth.com/2026/12/08/neuralink-shows-what-its-like-to-move-a-robot-arm-by-thinking/",
-  "published_at": "2026-12-08T06:28:00+00:00",
+  "url": "https://mlq.ai/news/neuralink-participant-feeds-himself-with-a-robot-arm-at-home-after-fda-nod/",
+  "published_at": "2026-12-09T00:14:59+00:00",
   "image_url": "assets/news/cd499dae99d4edc3.webp",
-  "image_source_url": "https://static.toiimg.com/thumb/msid-136550597,width-1280,height-720,imgsize-38820,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-  "image_credit": "The Times of India",
-  "word_count": 280,
-  "generated_at": "2026-12-08T17:03:43.289439+00:00",
-  "updated_at": "2026-12-08T17:03:43.289439+00:00",
+  "image_source_url": "https://digg.com/ai/format=auto/editorial-story-images/e92fc50c-4760-46ef-90a9-783c3e015a5c/7ea15365-e169-5155-a99b-9bea2fe81d3d.jpg",
+  "image_credit": "Digg",
+  "word_count": 249,
+  "generated_at": "2026-12-09T17:02:54.749664+00:00",
+  "updated_at": "2026-12-09T17:02:54.749664+00:00",
   "coverage": {
-    "outlet_count": 4,
+    "outlet_count": 2,
     "rated_count": 0,
     "lean_counts": {
       "Left": 0,
@@ -110,7 +88,7 @@
       "Center": 0,
       "Lean Right": 0,
       "Right": 0,
-      "Unrated": 4
+      "Unrated": 2
     },
     "lean_percents": {
       "Left": 0,
@@ -129,15 +107,7 @@
     "outlet_lean_score": 0.0,
     "top_outlets": [
       {
-        "publisher": "TeslaNorth.com",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "Inshorts",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "The Times of India",
+        "publisher": "MLQ.ai",
         "lean": "Unrated"
       },
       {
@@ -145,41 +115,31 @@
         "lean": "Unrated"
       }
     ],
-    "headline": "4 outlets are covering this; none are in the lean table yet."
+    "headline": "2 outlets are covering this; none are in the lean table yet."
   },
   "bias": {
     "overall_lean": "Center",
     "lean_basis": "ai",
     "outlet_lean": "Unrated",
     "tone_toward_musk": "Neutral",
-    "confidence": "High",
-    "framing_note": "Coverage is largely descriptive and wire-like across outlets, with minimal ideological divergence. The Times of India emphasizes Elon Musk’s role in sharing the video, while TeslaNorth and Digg center the participant’s own description of the experience.",
+    "confidence": "Medium",
+    "framing_note": "MLQ frames the story as a post-FDA-approval milestone with a functional achievement, while Digg emphasizes the participant’s subjective experience and Neuralink’s caution that the device remains unapproved. The split creates a tension between promotional and cautionary framing.",
     "loaded_language": [
-      "just by thinking",
-      "sci-fi",
-      "telepathic",
-      "twenty third patient"
+      "after FDA nod",
+      "went from sci-fi to feeling like part of his body",
+      "telepathic robot arm control",
+      "investigational and unapproved"
     ],
     "outlet_framing": [
       {
-        "publisher": "TeslaNorth.com",
-        "tone": "Neutral",
-        "note": "Focuses on participant Billy’s first-person account and daily tasks without emphasizing Musk."
-      },
-      {
-        "publisher": "Inshorts",
-        "tone": "Neutral",
-        "note": "Brief, factual summary of the video and clinical trial status."
-      },
-      {
-        "publisher": "The Times of India",
-        "tone": "Neutral",
-        "note": "Leads with Elon Musk sharing the video on X and quotes his characterization, while also noting company caveats."
+        "publisher": "MLQ.ai",
+        "tone": "Favorable",
+        "note": "Headline presents home feeding as an FDA-cleared milestone, emphasizing progress without caveats."
       },
       {
         "publisher": "Digg",
         "tone": "Neutral",
-        "note": "Highlights the participant’s quote and stresses that Neuralink devices are investigational and unapproved."
+        "note": "Balances participant’s positive testimony with Neuralink’s disclaimer that devices are investigational and unapproved."
       }
     ],
     "method": "ai",
@@ -187,6 +147,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 77.33,
+  "rank_score": 65.44,
   "article_path": "data/articles/cd499dae99d4edc3.json"
 }
