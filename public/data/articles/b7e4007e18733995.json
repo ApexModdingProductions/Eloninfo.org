@@ -1,0 +1,147 @@
+{
+  "id": "b7e4007e18733995",
+  "title": "Cochise County Commission Advances $50 Billion SpaceX Data Center Proposal",
+  "dek": "The Cochise County Planning and Zoning Commission voted 7-2 to approve a land-use permit for SpaceX's proposed Colossus 3 data center in southeastern Arizona.",
+  "summary": "The Cochise County Planning and Zoning Commission voted 7-2 to advance a proposed $50 billion SpaceX data center called Colossus 3. The approval followed a nearly 10-hour meeting with roughly four hours of public comment. The land-use permit is only the first step in a longer approval process.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree on the $50 billion figure, the SpaceX connection, and the Cochise County setting. AZ Family supplies the vote count, meeting length, and procedural context; 12News provides an explanatory headline but no body text in the supplied reports, so its specific claims cannot be independently verified from the material provided.",
+  "why_it_matters": "A $50 billion data center would rank among the largest private investments in Cochise County history, though construction remains uncertain. The local vote signals initial governmental backing but does not guarantee the project will proceed.",
+  "sections": [
+    {
+      "heading": "Commission Approves Land-Use Permit",
+      "paragraphs": [
+        "The Cochise County Planning and Zoning Commission voted 7-2 on Wednesday to advance a proposed $50 billion SpaceX data center project. The facility, identified as Colossus 3, would be located in southeastern Arizona. Commissioners approved a land-use permit for the proposal, marking the first formal step in what is expected to be a longer review and approval process."
+      ]
+    },
+    {
+      "heading": "Marathon Meeting and Public Comment",
+      "paragraphs": [
+        "The vote followed a meeting that ran for nearly 10 hours. Roughly four hours of that session were devoted to public comments, indicating substantial community interest in the project. Two commissioners supported tabling the plan, but their effort failed to gain enough backing, allowing the vote to proceed."
+      ]
+    },
+    {
+      "heading": "Scope and Next Steps",
+      "paragraphs": [
+        "The reports describe Colossus 3 as a $50 billion development but do not specify its physical size, power requirements, or expected job creation. Because the land-use permit is only an initial approval, additional county or state reviews will likely be required before construction can begin. No construction timeline was provided in the available reports. The two outlets did not disclose details about potential environmental reviews, water usage, or grid impact. The reports also do not identify the specific site within southeastern Arizona or provide a cost breakdown for the proposed development."
+      ]
+    },
+    {
+      "heading": "Local Context and Outlet Differences",
+      "paragraphs": [
+        "AZ Family's report is datelined Bisbee, Arizona, the county seat of Cochise County. The outlet emphasized that Wednesday's hearing was only the first step in the process, meaning the project remains far from final authorization. 12News framed its coverage around what the proposal could mean for the county, though no article text was supplied for that outlet."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Cochise County Planning and Zoning Commission voted 7-2 to approve a land-use permit for SpaceX's proposed Colossus 3 data center",
+    "The project is valued at $50 billion and would be located in southeastern Arizona",
+    "The commission meeting lasted nearly 10 hours, with about four hours of public comment",
+    "Two commissioners supported tabling the plan but lacked sufficient votes",
+    "The permit approval is only the first step in the process"
+  ],
+  "what_to_watch": [
+    "Whether Cochise County or state authorities grant further approvals for the Colossus 3 project",
+    "Any public opposition or legal challenges following the land-use permit vote",
+    "Disclosure of project details such as power consumption, water use, or employment estimates"
+  ],
+  "sources": [
+    {
+      "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+      "publisher": "AZ Family",
+      "domain": "azfamily.com",
+      "lean": "Unrated",
+      "title": "Cochise County commission votes 7-2 to advance $50B SpaceX data center project",
+      "published_at": "2026-12-10T11:43:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2dNS2V0eWhNcXgzbUIwSkFvUVFXMVdTQ3hBdWZSZXFYa2UwOTQtTl9JNmgwbG5XVThzT2pEd2dZdkpIVzd6ZmhtT3F6bUNRU0IxWXNCOFExYzR5Y3oydzhaUGhzdFV2OUx0SDg2RmxwWXpsYjZVQ1VhWEQ0amFWWmRZMVJQeFNIODhsMWJGSGdQOUxKZEZkcmtPMFhUWTFDNHpFTUpHZkZUbVNjcE1oOdIBxAFBVV95cUxQSjU4bXVjYWpkQjRYYUVaRF9MU3NoS3F2MTBwN2pVN1dtUVRlMTVmY0lnSjJya1hnbEFLOVJka3gwNDdZeERObmJqcmF0R1dCLUE5dHdPaUtRRHVvQlI5bUwtMzJ1eUJqczEyUTVlMkFrYkV0TzNwZ0dyY2RhaFdraW9Uci14VWlJR05US1J6cG1KUG1maTdTMkJVZnozWHFVcjd5bHJINHFTU0VVVHhxcHFlOGtGb05lYWFnU2FiZmpLRGNI?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the 7-2 permit vote and meeting duration factually without editorializing."
+    },
+    {
+      "url": "https://www.12news.com/article/news/local/arizona/spacex-data-center-vote-50-billion-proposal-cochise-county-arizona/75-4bbb76ff-6869-4cce-adf0-b8102d190da6",
+      "publisher": "12News",
+      "domain": "12news.com",
+      "lean": "Unrated",
+      "title": "SpaceX data center vote: What the $50 billion proposal could mean for Cochise County",
+      "published_at": "2026-12-09T16:28:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOXBQOEcwZGlNY0hRLXRXaXBBOU1ZTkhxdmQ2MFJ2VVk5aHZWZDEwR2RRT1pkaEN1ZHY4cG5DalhtMDJrMEV0Vlc5aVN4SDRVcGJ3OGZjZWVhU01ObnJTZmFKLUZleVlVUl96ZjFpZGtmQjZhZGlOSG9SWkJ3eFpxTVQ0T3dKWHVNS09VdkpMQkh2R0tyal9EcjFNbThRaHU4SjZnVjk2NHp1SGpVcVp0eXBnT1Y5LWp5UUc3LUJsNmYxeDhGRnJ1UWR5TFdIQzRZWlZDS3VQWWQ2WWtCSWdmZVF5VmRfQjRKOUtSNQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames the vote as an explanatory look at potential county impacts; no body text supplied."
+    }
+  ],
+  "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+  "published_at": "2026-12-10T11:43:00+00:00",
+  "image_url": "assets/news/b7e4007e18733995.webp",
+  "image_source_url": "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/OZQTTV65SBDNXHFLM6OHWHRPGA.png?auth=ba774cfe01ca7341b56a074efaa9a2fdaea0f643e9f4762ba4d0a367d001f9c4&width=1600&height=900&smart=true",
+  "image_credit": "AZ Family",
+  "word_count": 254,
+  "generated_at": "2026-12-10T17:04:06.378451+00:00",
+  "updated_at": "2026-12-10T17:04:06.378451+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 0,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 2
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "",
+    "outlet_lean": "Unrated",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "AZ Family",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "12News",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "2 outlets are covering this; none are in the lean table yet."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Unrated",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Both outlets use straightforward, factual headlines focused on the county vote and project scale rather than on Elon Musk personally. AZ Family leads with the 7-2 outcome; 12News uses an explanatory \"what it could mean\" frame. No clear ideological slant is detectable in the supplied text.",
+    "loaded_language": [],
+    "outlet_framing": [
+      {
+        "publisher": "AZ Family",
+        "tone": "Neutral",
+        "note": "Reports the 7-2 permit vote and meeting duration factually without editorializing."
+      },
+      {
+        "publisher": "12News",
+        "tone": "Neutral",
+        "note": "Frames the vote as an explanatory look at potential county impacts; no body text supplied."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 73.03,
+  "article_path": "data/articles/b7e4007e18733995.json"
+}
