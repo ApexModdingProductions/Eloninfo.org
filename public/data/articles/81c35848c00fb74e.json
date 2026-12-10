@@ -1,53 +1,103 @@
 {
   "id": "81c35848c00fb74e",
-  "title": "Neuralink Patient Uses Brain Implant to Control Robotic Arm, Feeds Himself",
-  "dek": "Elon Musk-backed Neuralink shared video of a paralyzed clinical-trial participant using a thought-controlled robotic arm to eat independently for the first time in nine years.",
-  "summary": "Neuralink released a video showing clinical-trial participant Billy using a brain implant to operate a robotic arm mounted on his wheelchair. The demonstration let him feed himself at Thanksgiving for the first time in nine years. The company-backed feat was shared on X and highlighted by multiple outlets.",
+  "title": "Neuralink Shows Paralyzed Man Feeding Himself With Thought-Controlled Robotic Arm",
+  "dek": "A Neuralink participant paralyzed for nine years used a brain implant to operate a robotic arm at home, marking an FDA-cleared step in independent BCI use.",
+  "summary": "Neuralink released a video showing participant Billy, paralyzed for nine years, using a thought-controlled robotic arm to feed himself and pick up objects. The company says the FDA approved testing independent home use of the implant through its CONVOY study. The implant reads motor-cortex signals and translates reach-and-grasp intentions into robotic movement.",
   "category": "Other",
   "confidence": "Corroborated",
-  "importance_score": 75,
-  "corroboration_note": "All outlets agree that a Neuralink patient named Billy used a brain implant to control a robotic arm and feed himself for the first Thanksgiving in nine years. Details differ slightly—BigGo cites a fall, while TradingView specifies falling off a deck railing—but no outlet disputes the central event. None of the supplied reports include independent verification or trial data beyond Neuralink's own video.",
-  "why_it_matters": "It offers a rare public demonstration of Neuralink's brain-computer interface restoring basic independence to a paralyzed person, potentially bolstering the company's clinical trial narrative.",
+  "importance_score": 72,
+  "corroboration_note": "All outlets agree on the core event: a Neuralink participant named Billy used a thought-controlled robotic arm to feed himself after nine years of paralysis, and that the FDA cleared related research. Details such as the exact video date, the CONVOY study name, and the scope of independent home use appear in only some reports, and no outlet provides independent medical verification or reports criticism of the trial.",
+  "why_it_matters": "It demonstrates a brain-computer interface enabling real-world physical autonomy for a person with severe paralysis, and it represents an FDA-cleared step toward at-home use of implanted neural devices.",
   "sections": [
     {
-      "heading": "What Neuralink Showed",
+      "heading": "The Demonstration",
       "paragraphs": [
-        "Neuralink released a roughly five-and-a-half-minute video on X showing a clinical-trial participant identified only as Billy using a brain implant to control a robotic arm mounted on his motorized wheelchair. The demonstration coincided with Thanksgiving and marked the first time in nine years that Billy, who has a spinal cord injury from a fall at age 25, was able to feed himself. In the clip, the arm opens a refrigerator, lifts food to his mouth, wipes his eyes, and picks objects up from the floor."
+        "Neuralink released a video on December 9 showing a participant named Billy, who has lived with paralysis for nine years after a spinal cord injury, using a brain implant to operate a robotic arm attached to his wheelchair. In the footage, Billy feeds himself and picks up objects from the ground simply by thinking about the movements. Several reports noted it was the first time in nine years he was able to feed himself during Thanksgiving, and that he did so at home without engineers looking over his shoulder."
       ]
     },
     {
-      "heading": "The Patient's Account",
+      "heading": "How the System Works",
       "paragraphs": [
-        "Billy said in the video that it was the first Thanksgiving in nine years where he could feed himself while his mother ate her own meal instead of feeding him. He added that he could not imagine his life without the brain-computer interface and the arm. The official Neuralink handle shared the video on Tuesday, describing Billy's participation in a clinical trial after a spinal cord injury sustained from falling backward off a deck railing."
+        "According to the coverage, Neuralink’s implant is placed in the motor cortex and reads brain signals when a user intends to reach or grasp, converting those intentions into real-time commands for the robotic arm. The company said its software was trained on combined movements so users can reach, twist, and grab simultaneously. The work is part of Neuralink’s CONVOY study, which evaluates the implant’s effectiveness in people with severe paralysis."
       ]
     },
     {
-      "heading": "Company Context",
+      "heading": "Regulatory Status",
       "paragraphs": [
-        "Neuralink is the brain-chip company backed by Elon Musk. The coverage across outlets rests on the company's own video and statements, with no independent clinical data or third-party verification included in the supplied reports. Outlets generally present the feat as a technical and humanitarian advance without examining trial limitations, sample size, or regulatory status."
+        "The outlets report that Neuralink received the first FDA approval to test independent use of a robotic arm with an implanted brain-computer interface, clearing trial participants to use the device at home by themselves. Neuralink, founded in 2016, designs and manufactures implantable brain-computer interfaces that translate neural signals into actions. The company suggested future applications could include more complex movements and gaming."
       ]
     },
     {
-      "heading": "Coverage Emphasis",
+      "heading": "How Outlets Framed It",
       "paragraphs": [
-        "Headlines varied in emphasis. BigGo Finance and Moneycontrol.com centered the Thanksgiving holiday and the nine-year gap in independence. Benzinga, TradingView, and theopenpress.in focused more directly on the mind-controlled arm and the ability to pick up dropped objects. None of the supplied snippets or excerpts include criticism of Neuralink or questions about the trial's scientific rigor."
+        "Most publications ran straightforward, near-identical headlines focused on the medical feat. A smaller number emphasized the emotional and inspirational angle, describing the video as remarkable and noting that viewers were amazed. Others highlighted the Thanksgiving detail or the independence of home use, but no outlet presented criticism of the trial or of Musk."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Neuralink posted video of participant Billy controlling robotic arm with thoughts",
-    "Billy fed himself at Thanksgiving for first time in nine years",
-    "Arm mounted on wheelchair performed tasks including opening fridge and lifting food",
-    "Billy has spinal cord injury from fall at age 25",
-    "Video shared on X by Neuralink on Tuesday"
+    "Neuralink shared a December 9 video of participant Billy using a brain implant to control a robotic arm.",
+    "Billy, paralyzed for nine years, fed himself and picked up objects at home without engineers present.",
+    "The FDA approved testing independent home robotic-arm use with an implanted BCI through the CONVOY study.",
+    "The implant sits in the motor cortex and translates reach-and-grasp intentions into real-time commands."
   ],
   "what_to_watch": [
-    "Publication of peer-reviewed clinical trial data or independent medical review",
-    "Expansion of Neuralink's patient cohort and regulatory milestones",
-    "Further demonstrations of arm functionality in daily life"
+    "Results from Neuralink’s CONVOY study on broader independent use of BCI-controlled robotic arms.",
+    "Whether Neuralink expands the technology to more complex movements or gaming, as the company has suggested.",
+    "Additional FDA actions or independent medical assessments of the trial."
   ],
   "sources": [
+    {
+      "url": "https://m.economictimes.com/tech/technology/neuralink-enables-paralysed-man-to-control-robotic-arm-to-feed-himself/articleshow/136611043.cms",
+      "publisher": "The Economic Times",
+      "domain": "m.economictimes.com",
+      "lean": "Unrated",
+      "title": "Neuralink enables paralysed man to control robotic arm to feed himself",
+      "published_at": "2026-12-10T04:47:50+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeFBTOWxFQi1aM2NCZWNBMjB4dTFHSndaYm1xNTVyQWN5Sk9EOWlpNUVMZHJEUG9hV1hJRFZJYThYcE1SaTdBMVVWLXVwVklGVVIxSDN2QnRDNW5WLWgwbHA4Uk9SdTd0Y0RDNkJWajQ4eVFCc09kYU5mTzFxcVNlejhkX3RsSFBMZVFiNlczTi1wZGc3eU1uOHU0VTBpNVQyOTNIQnIwTy1kTXdiMUZaWnM4czhrejIxTkVjZzF2N0VGTnEyRjBBbmV4c3ZCY0pod01kMmJ1UdIB3AFBVV95cUxNWF8wTDJQeU44aWxUR2lyYVdyMnM2NUxRdzdaalZPZjJSZUdyNzVxMThJZFB3djRNUWVtYXNOQy1qZktMS0hZTkVyeERlOVJwNUxlMk4tNkVfOVNCQVZBR2VrRkQ2RnVaSXNtWVpNeFdmMklmb0FJRzFGZEM5dW9lRVhCX2tjQXpaczhfa1E0WFBlLWNWNUlFSmlxcV82WEtFc0RIY3lwWFk0WW8xZjA0bExobk5xT0dxTVJPX2dwRi1mRk8wczZ1LVcwZ0d3a3FucmdSanRkSkZEa0Jy?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Descriptive coverage mentioning FDA approval and possible future uses in gaming and complex movement."
+    },
+    {
+      "url": "https://www.tomorrowsworldtoday.com/robotics/paralyzed-man-uses-neuralink-robotic-arm-to-eat-and-drink-on-his-own/",
+      "publisher": "Tomorrow's World Today",
+      "domain": "tomorrowsworldtoday.com",
+      "lean": "Unrated",
+      "title": "Paralyzed Man Uses Neuralink + Robotic Arm to Eat and Drink on His Own",
+      "published_at": "2026-12-09T16:48:59+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWNKQU1iZHV0Q0F4cTEtb29kMmpHdVo4Ykw2WkNCTkJzMFU3UElCNmVjUWJpVDF4MWc2cFJsZU82eDltajVNNWlUbjBfWVV3Zm1BODBzMzZ3NGxydzI2Y2IxSmhmOGhjTk4xWDZqWi1hXzRBMmV1TzM0WS0zZm1yQUVMd2JsTHVXNy03ZDNnVVctcEhYdVRZbEE4MmtYaGtqWElxeUFNVzRDU1E2dkd5LWtRZ0k?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Emphasizes independence with phrases like on his own and without engineers looking over his shoulder."
+    },
+    {
+      "url": "https://sundayguardianlive.com/trending/watch-video-paralysed-for-9-years-man-feeds-himself-using-his-mind-as-neuralink-powered-robotic-arm-changes-his-life-334005/amp/",
+      "publisher": "The Sunday Guardian",
+      "domain": "sundayguardianlive.com",
+      "lean": "Unrated",
+      "title": "WATCH VIDEO: Paralysed for 9 Years, Man Feeds Himself Using His Mind as Neuralink-Powered Robotic Arm Changes His Life",
+      "published_at": "2026-12-09T16:33:19+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQem1iVld6dDZ2cEZldU9NbHBLajZWcnU0dWplQmc5UEptbGQzRUkwNjBIVExsWUNrX3dOTmplRXNFU0k2U2pGTHlFSGxsYWRmTWJ6UDF3VEJfaEN1TlJ2VTh4ZU53b2NBSE5uaDFpenlzVHhFOWpnLXVWWEgwYnJnQWhPUm5BT25ZUFlqZFNVQnZ0UjItb1hDcS16Z3FuNlFVcm4xemEwVEFWSUEtMlZBdHhnT0w2SGNuZmNOa0xnLXBXZG1Vbnhzd3pQLTNqTTBZMjN1cFIydkhadTBNZklNLXNYVG9WVW1KOEFidkpPZDlOOWJzRDdXMjQ4VG0?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Uses emotional, inspirational language such as WATCH VIDEO, left viewers amazed, and most inspiring examples."
+    },
+    {
+      "url": "https://mlq.ai/news/neuralink-participant-feeds-himself-with-a-robot-arm-at-home-after-fda-nod/",
+      "publisher": "MLQ.ai",
+      "domain": "mlq.ai",
+      "lean": "Unrated",
+      "title": "Neuralink participant feeds himself with a robot arm at home after FDA nod",
+      "published_at": "2026-12-09T12:22:07+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTDdVbThvUG05TGRsVzJKQjJVRm9CbTdFZ2FPa2R5ZVhFQ3hGX2JycVdJb24zdHpVRS1EMXh1a3NoQm5FYlhDYmhta0c4QU5BWm1XQU1uaTJiYTBXVGxaaU9ydDJLaWZKM0xJamtNS3h6Zk1FUWNRc2NYNm9EZVFReEIxTHZDX2RqbWNVTk9ndWIwendlYWdLalFxVQ?oc=5"
+    },
+    {
+      "url": "https://interestingengineering.com/health/neuralink-implant-paralyzed-man-use-robotic-arm",
+      "publisher": "Interesting Engineering",
+      "domain": "interestingengineering.com",
+      "lean": "Unrated",
+      "title": "Neuralink implant helps paralyzed man use robotic arm to bring a drink to his mouth",
+      "published_at": "2026-12-09T11:47:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUhhbEt0UUlma0xVT29fSE0ySGVmdG1iVU1uU2ZiUkxyQlhEZG50SEhHTWF4NU9vNFBPSVhJZFo0bDNRY2ZjVFlGNUpaQTF0Njk4dWYyRUN0YmpXUEFBR1ZZVzZwS212SEl2aHVrVGFDSlk4M25EcTdDTVFIV3hwMDQxaENfNG9NNFI3UkVtQU5rN3c?oc=5"
+    },
     {
       "url": "https://finance.biggo.com/news/03905567-57b6-410e-862c-9eed44ca173e",
       "publisher": "BigGo Finance",
@@ -57,7 +107,7 @@
       "published_at": "2026-12-09T10:55:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwanZ3WEE3X0VoRUZrX19DSXVsblkzVW1zZUY5YkxxU1FkOWlkNG1yZG9aYnJzOC1qakViUVFaQS0xSlJYeXotZkF6SmxmdmpEM3EwS0p1emY1T1dmbHlEejc1amMybFBRblpkSnJWVVRLMURyVkE?oc=5",
       "tone": "Favorable",
-      "framing_note": "Headline spotlights Thanksgiving milestone and personal restoration; quote-heavy, celebratory framing."
+      "framing_note": "Uses a holiday hook, First Thanksgiving in Nine Years, to personalize the medical advance."
     },
     {
       "url": "https://www.benzinga.com/markets/tech/26/12/63984031/neuralink-patient-uses-his-mind-to-control-robotic-arm-feed-himself-and-pick-up-dropped-objects",
@@ -68,7 +118,7 @@
       "published_at": "2026-12-09T10:35:37+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOW9kZjFiSTNUc0NJWlYwbjlueEQ5ZkR2Z0ZpMHNWcXVyakl4MGR5VFFCWnhLd1I5T3hqQnUxVjJwUER4eHY5U3ZMd1FwaFhqWkR0VUZwVTNEcTNWTGVYYVdSLUpXRXRRTlo4dUNNNGRiWlZsR2NVRm9YcERMRG1WSHhUSkxpZTVOM2hqTXJITWpibGI2bi1jRWtjZ3FGb1ZfVjhxNDVCakZURmgyQ1NNeWg2dmxrbmNRNU9HSjZFdDBjYkhtOGtzZDhScGhxa1ZCRUJpT21CR2ZTU1QxVmllbklB?oc=5",
       "tone": "Neutral",
-      "framing_note": "Straightforward headline listing arm functions; no excerpt provided to assess further slant."
+      "framing_note": "Straightforward wire-style headline listing the arm's functions without emotional embellishment."
     },
     {
       "url": "https://www.tradingview.com/news/benzinga:fdf040b92094b:0-neuralink-patient-uses-his-mind-to-control-robotic-arm-feed-himself-and-pick-up-dropped-objects/",
@@ -79,7 +129,7 @@
       "published_at": "2026-12-09T10:35:32+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWYwdW9DQUVpUC1Ydi1aQ18wc0k4WXF0a0Q3U0RrZ01QemZqNDJPM2VwVGJxbHJSLXo0VWJWbjJZa1duSzBUVTNxajRDUm5kcG92Q2NvWnU2RWJpQ1lJUnpHYVZNX09GelJyQVJhVXZ2aUk3Q1RfdjhGMkhuSVAxWTVQMEQxS1BzLXhtWmdFVmhDTXFnMEFjckIySjZWMmdYR3FCYU1HS0FJV2wwYTU1bXh4bTZqVGFOX0JDakJhOFBKZjNScU9ULXZxeXA1WGR1QVJyV3N6Z0pQMW5zamxnNlJWLXRJRHZ5MHc?oc=5",
       "tone": "Neutral",
-      "framing_note": "Describes Neuralink as Elon Musk-backed and reports demonstration factually from snippet."
+      "framing_note": "Runs identical wire copy to Benzinga, adding no distinct framing."
     },
     {
       "url": "https://www.moneycontrol.com/technology/paralysed-for-9-years-elon-musk-s-neuralink-patient-can-now-control-robotic-arm-to-feed-himself-lets-mom-eat-alongside-him-says-can-t-imagine-life-without-it-article-14099800.html",
@@ -89,31 +139,31 @@
       "title": "Paralysed for 9 years, Elon Musk's Neuralink patient can now control robotic arm to feed himself,...",
       "published_at": "2026-12-09T08:29:55+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZmtldHdiUnhiMnFzTzlBdFpGSFlkLWU5MEVWWDRjZ0lIYWdzbWdUN0hsTnd4cVhVS2RWeHhzU0pyTHpNenYyWDNvczNDNFR5UElNNENhSS1hbjcycXJpM0toZkd0cDR6blVRLXFCOC03RjRhbVd1YVppZXZmT21DaG5ZS1VtN3M0Y1FsZTZQS3RvN3VmTmJqbTh3aGtqeEJXdlJDUFNQbU85eWF2MUF0cGN1SVQzcS1CT2NFRGJYeVJzV1ZSYTQ4RU9CQ1Bud3FuQmFlbUJ3TXNMNDhCdUFEMklaMFBKckNmY3RzQzNSUTBSNXRiR1ZOdjlnMFZLREcwY3ZKNTB1WWRYM1pBQWlsM1A0RDMyUFpYdWJ4TGM0S1picGFkUUJ0STdUMVNubEtiRGFLR3dvNVh3VksxVVpCV9IBxgJBVV95cUxOMzJzN28xTmJhX0NQT25VeTQ0ZlBSRXJGRnVHLUw4ell0NVBlN1VZT2pydk0tS3ZQOFYtSGZyLUoxQ2VRWms0ZHNQb0xUeGoxem5nNncwSW91VG8xZ1czR3d0TDBYQjlHT0NKWWg5TUJIS0NySEtSZTE2UTRKLUttQ0FRb2RIRmNfVE14aGZGa1ViNklzNzctREl1aTROdnB4SkNkc3lTVVFtUnB3eGZfa0VreVFYd19BdTVLYWVRdWRNMmdhdGdabWh0UThCWDNqbExsV1RrV1ZTZ21RLS1BSnl2bTAxbV9rQkhTejl6RDc0dGNMVGk3bl83dlZSbmNqRE9aam1SLVNjdG9ZUGhWdHdIWWtvUkFfUFVkbzJMR3Y2c2pYbWg1MklRQ3QxS0h0XzlQSENxZXdLaWZ6NWNaRzF3LWtCZw?oc=5",
-      "tone": "Favorable",
-      "framing_note": "Headline emphasizes nine-year paralysis and Musk ownership, framing recovery as breakthrough."
+      "tone": "Neutral",
+      "framing_note": "Headline ties the patient directly to Musk with the possessive Elon Musk's Neuralink patient."
     },
     {
-      "url": "https://theopenpress.in/article/neuralink-billy-controls-robot-arm-with-thoughts",
-      "publisher": "theopenpress.in",
-      "domain": "theopenpress.in",
+      "url": "https://inshorts.com/en/news/neuralink-helps-paralysed-man-eat-holiday-meal-on-his-own-after-9-yrs-1796801571979",
+      "publisher": "Inshorts",
+      "domain": "inshorts.com",
       "lean": "Unrated",
-      "title": "Neuralink Robot Arm: Patient Billy Controls Robotic Arm with Thoughts Alone",
-      "published_at": "2026-12-08T20:12:11+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWpYTlNxVkJLUDBINXhqb1NpNmdrdW9SWW5YT1V6WUxESG5hV2tvVHVEcXFPVm5MWDlINm9mZDhIVGtmT0xMSl9VZzNMUVotTWlFc0IzNzN0dUE1WlhFd1ZZczk0dWhtUjNVMlBkcngwaWRRYzN2QXlxX1FCNy00RlB4QnpqaVU?oc=5",
-      "tone": "Favorable",
-      "framing_note": "Headline uses 'with Thoughts Alone,' emphasizing seemingly miraculous capability without caveats."
+      "title": "Neuralink helps paralysed man eat holiday meal on his own after 9 yrs",
+      "published_at": "2026-12-09T07:32:51+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG9HdlNNS0Fjd0RhRWF2dTByc1V3NlM1Z3B1b0JWbDBtZmR3VTN3alVlbWtqN1FsMWZMZ1c4d2dIVkVLbGNMUUxQdExqaTgyMlVxLXdmY0d2N0Nhb0xPOWtfUjlqTk9zd3dxRU1majBEblRkTkxuSWNGZ0I5NEhkZmhiQldPak8xMUQxQmNoeEF3Z3NfLUhBRjl3R3psLUpzUW5mRlpMbnJNWE5KS1JBRGFB?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Brief, holiday-focused headline that remains factual rather than emotive."
     }
   ],
-  "url": "https://finance.biggo.com/news/03905567-57b6-410e-862c-9eed44ca173e",
-  "published_at": "2026-12-09T10:55:00+00:00",
+  "url": "https://m.economictimes.com/tech/technology/neuralink-enables-paralysed-man-to-control-robotic-arm-to-feed-himself/articleshow/136611043.cms",
+  "published_at": "2026-12-09T16:33:19+00:00",
   "image_url": "assets/news/81c35848c00fb74e.webp",
-  "image_source_url": "https://img.biggo.com/CNJV4ZuMNIHsNlVzjY5_07A44u38F1-4OkCbzU1c_lc/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzAzOTA1NTY3LTU3YjYtNDEwZS04NjJjLTllZWQ0NGNhMTczZV8xNzk2ODEzNzk5X2RlZmF1bHQud2VicA.jpg",
-  "image_credit": "BigGo Finance",
-  "word_count": 271,
-  "generated_at": "2026-12-09T17:02:54.744628+00:00",
-  "updated_at": "2026-12-09T17:02:54.744628+00:00",
+  "image_source_url": "https://sundayguardianlive.com/wp-content/uploads/2026/12/untitled-design-46.png",
+  "image_credit": "The Sunday Guardian",
+  "word_count": 274,
+  "generated_at": "2026-12-10T05:03:24.478139+00:00",
+  "updated_at": "2026-12-10T05:03:24.478139+00:00",
   "coverage": {
-    "outlet_count": 5,
+    "outlet_count": 10,
     "rated_count": 1,
     "lean_counts": {
       "Left": 0,
@@ -121,7 +171,7 @@
       "Center": 1,
       "Lean Right": 0,
       "Right": 0,
-      "Unrated": 4
+      "Unrated": 9
     },
     "lean_percents": {
       "Left": 0,
@@ -140,6 +190,26 @@
     "outlet_lean_score": 0.0,
     "top_outlets": [
       {
+        "publisher": "The Economic Times",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Tomorrow's World Today",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "The Sunday Guardian",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "MLQ.ai",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Interesting Engineering",
+        "lean": "Unrated"
+      },
+      {
         "publisher": "BigGo Finance",
         "lean": "Unrated"
       },
@@ -150,14 +220,6 @@
       {
         "publisher": "TradingView",
         "lean": "Unrated"
-      },
-      {
-        "publisher": "Moneycontrol.com",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "theopenpress.in",
-        "lean": "Unrated"
       }
     ],
     "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
@@ -167,39 +229,54 @@
     "lean_basis": "ai",
     "outlet_lean": "Center",
     "tone_toward_musk": "Favorable",
-    "confidence": "High",
-    "framing_note": "Coverage is largely descriptive and amplifies Neuralink's own video and patient quote. Headlines range from celebratory (BigGo, Moneycontrol) to straightforward (Benzinga, TradingView), but none include skepticism or independent context.",
+    "confidence": "Medium",
+    "framing_note": "Most headlines are near-identical wire copy describing the same medical demonstration. A few outlets add emotional or inspirational framing using words like amazed, inspiring, and remarkable, but there is no evident left-right political slant; differences are in emphasis on the human-interest angle versus the regulatory or technical angle.",
     "loaded_language": [
-      "Controls Robotic Arm With Thoughts",
-      "Elon Musk -backed",
-      "Elon Musk's Neuralink patient",
-      "with Thoughts Alone"
+      "WATCH VIDEO",
+      "emotional Neuralink video",
+      "left viewers amazed",
+      "one of the most inspiring examples"
     ],
     "outlet_framing": [
       {
+        "publisher": "The Sunday Guardian",
+        "tone": "Favorable",
+        "note": "Uses emotional, inspirational language such as WATCH VIDEO, left viewers amazed, and most inspiring examples."
+      },
+      {
+        "publisher": "Tomorrow's World Today",
+        "tone": "Favorable",
+        "note": "Emphasizes independence with phrases like on his own and without engineers looking over his shoulder."
+      },
+      {
         "publisher": "BigGo Finance",
         "tone": "Favorable",
-        "note": "Headline spotlights Thanksgiving milestone and personal restoration; quote-heavy, celebratory framing."
+        "note": "Uses a holiday hook, First Thanksgiving in Nine Years, to personalize the medical advance."
+      },
+      {
+        "publisher": "Moneycontrol.com",
+        "tone": "Neutral",
+        "note": "Headline ties the patient directly to Musk with the possessive Elon Musk's Neuralink patient."
       },
       {
         "publisher": "Benzinga",
         "tone": "Neutral",
-        "note": "Straightforward headline listing arm functions; no excerpt provided to assess further slant."
+        "note": "Straightforward wire-style headline listing the arm's functions without emotional embellishment."
       },
       {
         "publisher": "TradingView",
         "tone": "Neutral",
-        "note": "Describes Neuralink as Elon Musk-backed and reports demonstration factually from snippet."
+        "note": "Runs identical wire copy to Benzinga, adding no distinct framing."
       },
       {
-        "publisher": "Moneycontrol.com",
-        "tone": "Favorable",
-        "note": "Headline emphasizes nine-year paralysis and Musk ownership, framing recovery as breakthrough."
+        "publisher": "The Economic Times",
+        "tone": "Neutral",
+        "note": "Descriptive coverage mentioning FDA approval and possible future uses in gaming and complex movement."
       },
       {
-        "publisher": "theopenpress.in",
-        "tone": "Favorable",
-        "note": "Headline uses 'with Thoughts Alone,' emphasizing seemingly miraculous capability without caveats."
+        "publisher": "Inshorts",
+        "tone": "Neutral",
+        "note": "Brief, holiday-focused headline that remains factual rather than emotive."
       }
     ],
     "method": "ai",
@@ -207,6 +284,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 88.95,
+  "rank_score": 103.23,
   "article_path": "data/articles/81c35848c00fb74e.json"
 }

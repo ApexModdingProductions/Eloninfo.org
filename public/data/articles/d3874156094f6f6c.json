@@ -1,46 +1,73 @@
 {
   "id": "d3874156094f6f6c",
-  "title": "New York Mayor Proposes Tax Hikes on Wealthy, Citing Musk and Bezos as Opponents",
-  "dek": "Zohran Mamdani's \"Tax the Rich\" plan would levy higher taxes on wealthy individuals and corporations to fund childcare, transit, and affordability programs.",
-  "summary": "New York City Mayor Zohran Mamdani unveiled a plan to raise taxes on wealthy New Yorkers and profitable corporations, framing it as a way to pay for free childcare, free buses, and other working-class programs. Speaking at a Brooklyn rally, he specifically named Elon Musk and Jeff Bezos as billionaires who would likely fund campaigns to block the proposal. The mayor is urging state lawmakers in Albany to advance the legislation.",
+  "title": "New York Mayor Mamdani Calls Out Musk, Bezos at ‘Tax the Rich’ Rally",
+  "dek": "The mayor proposed higher taxes on the wealthy and corporations while billionaire Bill Ackman warned the plan would end in disaster.",
+  "summary": "New York City Mayor Zohran Mamdani held a Brooklyn rally calling for higher taxes on wealthy residents and corporations, naming Elon Musk and Jeff Bezos as likely opponents. Billionaire investor Bill Ackman criticized the proposal, warning it would end in disaster. The mayor said the revenue would fund free childcare, free buses, and other affordability programs.",
   "category": "Other",
   "confidence": "Corroborated",
   "importance_score": 45,
-  "corroboration_note": "Both outlets agree that Mamdani announced a tax-the-rich plan and specifically named Musk and Bezos as figures who would oppose it. What remains unclear are the specific tax rates, revenue estimates, legislative prospects in Albany, and whether either billionaire will respond publicly.",
-  "why_it_matters": "The proposal draws Musk into a local tax debate as a symbol of extreme wealth, potentially signaling how progressive policymakers may target tech billionaires to fund urban affordability agendas.",
+  "corroboration_note": "All four outlets agree that Mamdani held a Brooklyn rally, proposed taxing the rich, and named Musk and Bezos. What is uncertain: whether the tax plan will pass in Albany, whether Musk or Bezos will respond, and whether the policy would help or harm the economy.",
+  "why_it_matters": "The proposal pits a major U.S. city’s affordability agenda against some of the world’s wealthiest individuals, with potential implications for state tax policy and Musk’s public profile.",
   "sections": [
     {
-      "heading": "The Tax Proposal",
+      "heading": "The Rally and the Tax Proposal",
       "paragraphs": [
-        "New York City Mayor Zohran Mamdani unveiled a tax plan called \"Tax the Rich to Cut Our Costs\" during a rally in Brooklyn. He called on state lawmakers in Albany to raise taxes on wealthy individuals and profitable corporations to pay for a sweeping affordability agenda. According to his remarks, the revenue would fund free childcare, free bus service, and other programs designed to help the city's struggling working class. Mamdani framed the measure as a way to raise billions of dollars and reduce costs for ordinary New Yorkers. The event was part of a broader affordability push by the mayor's administration."
+        "New York City Mayor Zohran Mamdani held a “Tax the Rich to Cut Our Costs” rally at the Kings Theatre in Flatbush, Brooklyn, on Tuesday evening. Addressing hundreds of attendees, Mamdani led a call-and-response chant about taxing the rich and outlined a sweeping proposal to increase taxes on wealthy New Yorkers and profitable corporations. He framed the revenue as a way to pay for free childcare, free buses, and other affordability programs aimed at the city’s struggling working class."
       ]
     },
     {
-      "heading": "Musk and Bezos Named as Targets",
+      "heading": "Musk and Bezos in the Mayor’s Sights",
       "paragraphs": [
-        "Mamdani singled out Elon Musk and Jeff Bezos, saying they would be \"terrified\" by the proposal and would likely mount pressure campaigns to block it. He suggested the two billionaires would spend millions on opposition efforts because they fear the policy's implications spreading nationwide. By naming them, the mayor placed Musk at the center of a local tax debate even though the plan concerns New York City and state tax policy rather than any specific Musk-owned company. Neither billionaire's response was included in the supplied reports."
+        "Mamdani specifically named Elon Musk and Jeff Bezos during the speech. The Washington Examiner reported that the mayor predicted the world’s wealthiest people would spend millions on opposition campaigns to derail the tax hikes, saying they would be “terrified” of the plan’s implications if similar policies took hold nationwide. NBC News and CNN also headlined the moment as Mamdani calling out Musk at the rally."
       ]
     },
     {
-      "heading": "How the Outlets Framed It",
+      "heading": "Ackman Warns of Disaster",
       "paragraphs": [
-        "The Washington Examiner headlined the story around Mamdani's claim that Musk and Bezos would be \"terrified,\" and described the mayor as a socialist predicting business-led opposition campaigns. CNN's headline said Mamdani \"calls out Elon Musk,\" while its reporting focused on the plan's goal of raising billions for childcare, buses, and working-class programs. Both outlets reported the same core event but emphasized different angles: one on the reaction of wealthy business leaders, the other on the policy's intended beneficiaries."
+        "Billionaire hedge fund manager Bill Ackman responded critically. The New York Post reported that Ackman warned Mamdani’s “tax the rich” mantra would end in disaster, coming after the mayor’s jab at Musk and Bezos. The Post described the event as a fiery rally and identified Mamdani as a 35-year-old Democratic socialist."
+      ]
+    },
+    {
+      "heading": "What Remains Unsettled",
+      "paragraphs": [
+        "The mayor urged state lawmakers in Albany to advance the tax increases, but none of the reports indicated whether the proposal has enough support to pass. It is also unclear whether Musk or Bezos will respond publicly, or whether organized opposition campaigns will materialize. The economic consequences of the plan are disputed, with critics forecasting harm and supporters presenting it as relief for working-class New Yorkers."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Mamdani proposed higher taxes on wealthy New Yorkers and corporations",
-    "Revenue would fund free childcare, free buses, and working-class programs",
-    "He named Elon Musk and Jeff Bezos as likely opponents who would fund campaigns against the plan",
-    "The announcement came at a Brooklyn rally and was directed at state lawmakers in Albany"
+    "Mamdani held a Brooklyn rally advocating higher taxes on the wealthy and corporations.",
+    "He named Elon Musk and Jeff Bezos, saying they would be “terrified” and might fund opposition.",
+    "Bill Ackman criticized the plan, warning it would end in disaster.",
+    "The proposal would fund free childcare, free buses, and other working-class programs."
   ],
   "what_to_watch": [
-    "Whether the New York State Legislature advances the tax proposal",
-    "Any public response from Elon Musk or Jeff Bezos",
-    "Whether other city or state officials adopt similar \"tax the rich\" frameworks"
+    "Whether the New York State Legislature acts on Mamdani’s tax proposals.",
+    "Any public response from Elon Musk or Jeff Bezos.",
+    "Whether business groups launch opposition campaigns against the plan."
   ],
   "sources": [
+    {
+      "url": "https://nypost.com/2026/12/09/business/bill-ackman-blasts-mamdanis-tax-the-rich-mantra-as-nyc-mayor-jabs-at-musk-bezos/",
+      "publisher": "New York Post",
+      "domain": "nypost.com",
+      "lean": "Lean Right",
+      "title": "Bill Ackman rips Mamdani’s ‘tax the rich’ mantra as NYC mayor jabs at Musk, Bezos",
+      "published_at": "2026-12-09T17:12:51+00:00",
+      "tone": "Favorable",
+      "framing_note": "Centers Ackman’s rebuke of Mamdani’s ‘tax the rich’ mantra and frames the mayor’s comments as a jab at Musk."
+    },
+    {
+      "url": "https://www.nbcnews.com/video/shorts/mamdani-calls-out-elon-musk-at-a-tax-the-rich-rally-274925125553",
+      "publisher": "NBC News",
+      "domain": "nbcnews.com",
+      "lean": "Lean Left",
+      "title": "Mamdani calls out Elon Musk at a ’Tax the Rich’ rally",
+      "published_at": "2026-12-09T05:13:11+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWxkXzQwYUpkSE9sSXVsU2Y4eFp2UnpsU3pHVXdlajZfRmd2ejAtR04zaWlTOXBySjU4cTl3RWJlU182NUl1UjFEVnl5bnVuUEs5NzJUN211VlhDdl9oMzJieVpxZHFfaEpGSVRaVjU1VFdHUUZwdDZtTGpqNmp1M3V2WXVnWEtDQTRPTURWbGxBWklGY0V1VTNPUDJySWtIQTNr?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline-only report stating Mamdani called out Musk at a ‘Tax the Rich’ rally."
+    },
     {
       "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
       "publisher": "Washington Examiner",
@@ -50,7 +77,7 @@
       "published_at": "2026-12-09T03:29:22+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZEUtYzFlVkJwVHc4Um1jVm5STEtyVXNXVTdQRUdEdXpCVmFYNmczSkUzX2xrQmQ2dlM3Wnc2S0E1WktQMkxlQkFTWjI5T1lZYUc2a2d2TVB3aTkxRDBJTThpbFJFNFFRbWZ0THdjdWpwZGQwM3lKbDFKNmg4Tm5iUlp3aGFNbjRWYTFsUGxWMHk0RHM5ZkNqNXBTUEZ6SEtwbUdiWHZMNWMwM0RnbEFEeDRPRENDWjg?oc=5",
       "tone": "Neutral",
-      "framing_note": "Labels Mamdani a socialist and highlights his claim that Musk and Bezos would fund opposition to tax hikes."
+      "framing_note": "Reports Mamdani’s warning that Musk and Bezos would be ‘terrified’ and mount pressure campaigns against the tax plan."
     },
     {
       "url": "https://www.cnn.com/2026/12/08/politics/video/mamdani-calls-out-elon-musk-in-his-tax-the-rich-speech-digvid-vrtc",
@@ -61,25 +88,25 @@
       "published_at": "2026-12-09T02:53:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWNaSGRSR0kzeF9Ra3huT0VKcUZzNTlCNktKdTV0V3lyeWFhQmlJMnV3TVltX2RqSVNiV3hCVkdkWEtPeVhxM25YS1k0VjBJUHJpRVB0aEJMXzdqSDRxRUE0MWd4RnNJdWlSd0loengyczBJdjdoN2hoSFF0Zi16VWRxYjdTejlQeFdKb0VYWDVxWnlCZjRTSTRTblVOcE9od0syLXllOTJvWmZVdGR3VFN3?oc=5",
       "tone": "Neutral",
-      "framing_note": "Frames Musk as a target in a speech proposing taxes on the wealthy to fund working-class programs."
+      "framing_note": "Describes the tax hike as funding free childcare and buses for the working class, with Musk named in the speech."
     }
   ],
-  "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827639/mamdani-musk-bezos-new-york-tax-the-rich-plan/",
+  "url": "https://nypost.com/2026/12/09/business/bill-ackman-blasts-mamdanis-tax-the-rich-mantra-as-nyc-mayor-jabs-at-musk-bezos/",
   "published_at": "2026-12-09T02:53:00+00:00",
   "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/23227640-mamdaniraw-00-00-09-01-still001.jpg?c=16x9&q=88",
   "image_source_url": "https://media.cnn.com/api/v1/images/stellar/prod/23227640-mamdaniraw-00-00-09-01-still001.jpg?c=16x9&q=88",
   "image_credit": "CNN",
-  "word_count": 266,
-  "generated_at": "2026-12-09T05:03:59.740550+00:00",
-  "updated_at": "2026-12-09T05:03:59.740550+00:00",
+  "word_count": 261,
+  "generated_at": "2026-12-10T05:03:24.478911+00:00",
+  "updated_at": "2026-12-10T05:03:24.478911+00:00",
   "coverage": {
-    "outlet_count": 2,
-    "rated_count": 2,
+    "outlet_count": 4,
+    "rated_count": 4,
     "lean_counts": {
       "Left": 0,
-      "Lean Left": 1,
+      "Lean Left": 2,
       "Center": 0,
-      "Lean Right": 1,
+      "Lean Right": 2,
       "Right": 0,
       "Unrated": 0
     },
@@ -91,14 +118,22 @@
       "Right": 0
     },
     "side_counts": {
-      "Left-leaning": 1,
+      "Left-leaning": 2,
       "Center": 0,
-      "Right-leaning": 1
+      "Right-leaning": 2
     },
     "covered_most_by": "Evenly split",
-    "outlet_lean": "Center",
+    "outlet_lean": "Balanced",
     "outlet_lean_score": 0.0,
     "top_outlets": [
+      {
+        "publisher": "New York Post",
+        "lean": "Lean Right"
+      },
+      {
+        "publisher": "NBC News",
+        "lean": "Lean Left"
+      },
       {
         "publisher": "Washington Examiner",
         "lean": "Lean Right"
@@ -108,31 +143,41 @@
         "lean": "Lean Left"
       }
     ],
-    "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+    "headline": "Coverage is evenly split across the spectrum (4 rated outlets)."
   },
   "bias": {
     "overall_lean": "Balanced",
     "lean_basis": "ai",
-    "outlet_lean": "Center",
-    "tone_toward_musk": "Neutral",
+    "outlet_lean": "Balanced",
+    "tone_toward_musk": "Mixed",
     "confidence": "Medium",
-    "framing_note": "The Washington Examiner leads with Musk and Bezos being \"terrified\" and labels Mamdani a socialist, emphasizing the threat to business leaders; CNN leads with the policy's benefits for working-class New Yorkers and frames Musk as someone being \"called out.\" Both report the same core event but highlight different actors and consequences.",
+    "framing_note": "Right-leaning outlets lead with Bill Ackman’s warning and label Mamdani a socialist, framing the tax plan as a threat to job creators; left-leaning outlets emphasize the plan’s benefits for working-class New Yorkers and frame Musk as a figure being held to account. The underlying event is reported similarly, but the emphasis and moral valence diverge.",
     "loaded_language": [
-      "socialist mayor",
-      "terrified",
-      "Tax the Rich",
-      "calls out"
+      "rips Mamdani’s ‘tax the rich’ mantra",
+      "jabs at Musk, Bezos",
+      "fiery rally",
+      "socialist mayor"
     ],
     "outlet_framing": [
       {
+        "publisher": "New York Post",
+        "tone": "Favorable",
+        "note": "Centers Ackman’s rebuke of Mamdani’s ‘tax the rich’ mantra and frames the mayor’s comments as a jab at Musk."
+      },
+      {
+        "publisher": "NBC News",
+        "tone": "Neutral",
+        "note": "Headline-only report stating Mamdani called out Musk at a ‘Tax the Rich’ rally."
+      },
+      {
         "publisher": "Washington Examiner",
         "tone": "Neutral",
-        "note": "Labels Mamdani a socialist and highlights his claim that Musk and Bezos would fund opposition to tax hikes."
+        "note": "Reports Mamdani’s warning that Musk and Bezos would be ‘terrified’ and mount pressure campaigns against the tax plan."
       },
       {
         "publisher": "CNN",
         "tone": "Neutral",
-        "note": "Frames Musk as a target in a speech proposing taxes on the wealthy to fund working-class programs."
+        "note": "Describes the tax hike as funding free childcare and buses for the working class, with Musk named in the speech."
       }
     ],
     "method": "ai",
@@ -140,7 +185,7 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 66.47,
+  "rank_score": 59.44,
   "article_path": "data/articles/d3874156094f6f6c.json",
-  "image_checked_at": "2026-12-09T05:04:01.256208+00:00"
+  "image_checked_at": "2026-12-10T05:03:26.821951+00:00"
 }
