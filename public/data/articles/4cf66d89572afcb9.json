@@ -1,0 +1,151 @@
+{
+  "id": "4cf66d89572afcb9",
+  "title": "Tesla Launches Driverless Cybercab Rides in Miami",
+  "dek": "Tesla's autonomous two-seater begins service in Miami on Thursday, its first deployment outside Texas, with $5 rides on launch day.",
+  "summary": "Tesla began offering Cybercab rides in Miami on Thursday, marking the vehicle's first expansion outside Texas. The fully autonomous, two-seater vehicle has no steering wheel or pedals, and launch-day rides cost $5. Miami is the third U.S. city to offer the service, after Austin and Dallas.",
+  "category": "Tesla",
+  "confidence": "Corroborated",
+  "importance_score": 72,
+  "corroboration_note": "Both outlets agree that Tesla officially launched Cybercab rides in Miami on Thursday and that the vehicle is fully autonomous with no steering wheel or pedals. They differ on sequencing: NBC calls Miami the first city outside Texas, while CBS says it is the third U.S. city overall and notes robotaxi service has run in Miami since July. The $5 fare and the absence of data-sharing agreements are reported by only one outlet each.",
+  "why_it_matters": "The Miami debut represents Tesla's first Cybercab deployment outside Texas and signals broader commercial rollout of its driverless ride service.",
+  "sections": [
+    {
+      "heading": "Miami Launch Details",
+      "paragraphs": [
+        "Tesla launched its Cybercab ride service in Miami on Thursday, making the city the first location outside Texas to offer the fully autonomous vehicles. The Cybercab has no steering wheel or pedals, seats two passengers on a bench-style seat, and includes a central touchscreen. The vehicle was built to function without a human driver. Service officially began at 11 a.m., and rides cost $5 on Thursday as part of the launch."
+      ]
+    },
+    {
+      "heading": "National Expansion and Prior Operations",
+      "paragraphs": [
+        "CBS Miami reported that Miami is the third U.S. city to operate the driverless Cybercab taxis, following Austin and Dallas. The outlet also said Tesla's broader robotaxi service has been running in Miami since July, and that a county-wide service expansion was announced Monday. Some riders had already experienced driverless rides before the official Thursday launch."
+      ]
+    },
+    {
+      "heading": "Pricing, Competition, and Local Officials",
+      "paragraphs": [
+        "Riders told CBS the service costs less than Uber. Miami-Dade officials said they have no data-sharing pacts with autonomous vehicle firms. NBC described the Cybercab as fully autonomous and intended to run without a driver. The Cybercab is the latest model in Tesla's robotaxi service following Monday's county-wide expansion announcement."
+      ]
+    },
+    {
+      "heading": "How the Reports Differ",
+      "paragraphs": [
+        "Both reports confirm Thursday as the official launch day for Cybercab rides in Miami. NBC leads with the $5 fare and Miami's status as the first non-Texas city, while CBS emphasizes the national ranking and the pre-existing robotaxi operations that began in July. Neither outlet quoted Elon Musk directly. CBS published its update on the morning of December 10, 2026. The two stories rely on similar facts but prioritize different details for their audiences."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Tesla launched Cybercab rides in Miami on Thursday",
+    "Miami is the first city outside Texas and the third U.S. city overall to offer the service",
+    "The Cybercab is fully autonomous with no steering wheel or pedals and seats two passengers",
+    "Service began at 11 a.m. with $5 rides on launch day",
+    "Tesla's robotaxi service has operated in Miami since July",
+    "Riders say the service is cheaper than Uber"
+  ],
+  "what_to_watch": [
+    "Whether the $5 promotional pricing continues beyond Thursday",
+    "Expansion to additional U.S. cities beyond Austin, Dallas, and Miami",
+    "Any regulatory action or data-sharing agreements in Miami-Dade County",
+    "Rider adoption and safety reports for the driverless Cybercabs"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/",
+      "publisher": "NBC 6 South Florida",
+      "domain": "nbcmiami.com",
+      "lean": "Unrated",
+      "title": "Tesla launches Cybercab service in Miami with $5 rides",
+      "published_at": "2026-12-10T21:58:37+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmlfemh5aDNnZnE5cldTcG5GM1VWZ0dLeHRLTi1mMHI4RjdyQmVnek1DOVR3V01zWkFvbkpvODNLQldMaHBlSTFJQzNjanNON2hCcVBtV2l0VmxoeXY2OWlkd0FtT2oyNXZaR18yODI2cWFBRFd1bG9NdnpFelZKVVhfY0FQZF9hMkFPUTFhZjYzbzdLMi1OV0JBc1lzNjDSAacBQVVfeXFMTVNMWWk1YmlreUNsTHVMb2Q1ZDdCUThLWEZQLXkzUmZwc3ZlZUZfMndhY2NoZ1BGalhrMXVadHpaTlNwRlkxck9lSlhWNm9nSWVTaU5CdHFQa2lJZGZHeXZJYTBmeHU3STQ2NFY1VTFnOW1NZlVjUDZub3JhbXdFczhYc1dLQTVwbE1henduMFljTUtfVVF3Ulh1WkVuUkZUTUpPaE9xMWM?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward launch report highlighting the $5 fare and Miami as first non-Texas city."
+    },
+    {
+      "url": "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
+      "publisher": "CBS News",
+      "domain": "cbsnews.com",
+      "lean": "Lean Left",
+      "title": "Tesla launches driverless Cybercab rides in Miami, marking its first expansion outside Texas - CBS Miami",
+      "published_at": "2026-12-10T01:03:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZDF5dEtpT1FEM0w2VWN0UTkwTnA2UjRMUjdtMDZHbDFhbFg5U2dGYU5CRDlZemw1QjZjd3hMU2g0Y21lcFJsOHhjU0VYNlNNUXhUWm9CcmYwUVBTb3hPYnpRLTVjeERaVzd5blFqUlBRdU1peGlvZ1dvQnlqNzMybFRDajVuSGZUNGowdm1UWHhDWmVQbUlLTmNxX0ZoTXRuU0tVN3BtOXkxZzllODM1WTV6WQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames Miami as third U.S. launch city, notes robotaxi service since July and no data-sharing agreements."
+    }
+  ],
+  "url": "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/3899184/",
+  "published_at": "2026-12-10T01:03:00+00:00",
+  "image_url": "assets/news/4cf66d89572afcb9.webp",
+  "image_source_url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/10/bc12299e-69b7-4b35-989c-b9010515b379/thumbnail/1200x630/4222c8b0dbebfeb91ebd40f8c4383580/cbsmiami-cybercab-tesla-123.jpg",
+  "image_credit": "CBS News",
+  "word_count": 253,
+  "generated_at": "2026-12-11T05:02:55.357288+00:00",
+  "updated_at": "2026-12-11T05:02:55.357288+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 1,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 1
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 100,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 1,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Left-leaning",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -1.0,
+    "top_outlets": [
+      {
+        "publisher": "NBC 6 South Florida",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "CBS News",
+        "lean": "Lean Left"
+      }
+    ],
+    "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
+    "confidence": "High",
+    "framing_note": "Both outlets use straightforward, wire-style language focused on launch logistics rather than Musk's persona or broader controversies. NBC leads with the promotional $5 fare, while CBS emphasizes the national rollout sequence and the local data-sharing stance.",
+    "loaded_language": [
+      "$5 rides"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "NBC 6 South Florida",
+        "tone": "Neutral",
+        "note": "Straightforward launch report highlighting the $5 fare and Miami as first non-Texas city."
+      },
+      {
+        "publisher": "CBS News",
+        "tone": "Neutral",
+        "note": "Frames Miami as third U.S. launch city, notes robotaxi service since July and no data-sharing agreements."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 62.72,
+  "article_path": "data/articles/4cf66d89572afcb9.json"
+}

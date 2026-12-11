@@ -1,56 +1,63 @@
 {
   "id": "046483e874277841",
-  "title": "U.S. Threatens to Strip California Coastal Authority in Dispute Over SpaceX and Oil Drilling",
-  "dek": "The Trump administration says California’s coastal agency is biased against SpaceX and oil interests, and has suspended funding while demanding policy changes.",
-  "summary": "The Trump administration has finalized a federal review accusing California’s coastal commission of bias against SpaceX and offshore oil drilling. It is threatening to strip the state of coastal authority unless regulators accept demands that would expand drilling and benefit SpaceX, while also suspending funding to the agency.",
+  "title": "Trump Administration Halts California Coastal Commission Funding Over SpaceX Dispute",
+  "dek": "The U.S. government suspended funding to the state coastal agency amid a dispute involving SpaceX, with Reuters reporting that Washington accused the agency of bias against the company and oil interests.",
+  "summary": "The Trump administration has suspended funding to the California Coastal Commission amid a dispute involving SpaceX, according to reports from The Guardian and Reuters. Reuters adds that the U.S. says the agency is biased against SpaceX and oil. The reports, published December 9 and 10, 2026, provide headlines only, with no full article text or official quotes.",
   "category": "SpaceX",
   "confidence": "Corroborated",
-  "importance_score": 75,
-  "corroboration_note": "Both outlets agree that the federal government has accused the California coastal agency of bias against SpaceX and oil interests and is taking punitive action, including suspending funding. They agree the move would benefit SpaceX and open the door to drilling. What is uncertain or disputed: the full list of demands, the legal mechanism for stripping state authority, California’s response, and any Reuters details beyond its headline.",
-  "why_it_matters": "The dispute pits federal deregulatory priorities against state environmental authority and directly involves Elon Musk’s SpaceX. It could reshape offshore drilling policy and California’s coastal regulatory power.",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets agree that federal funding to the California Coastal Commission was suspended and that SpaceX is part of the dispute. They differ on whether oil is included in the alleged bias, with only Reuters mentioning it. The specific trigger, funding amount, and legal basis are not confirmed in the supplied reports.",
+  "why_it_matters": "The funding freeze signals a direct federal challenge to a state regulatory body over its treatment of a major private company, with potential implications for permitting and coastal oversight. It also highlights growing friction between the Trump administration and California over industry-friendly regulation.",
   "sections": [
     {
-      "heading": "Federal Review Targets California Coastal Authority",
+      "heading": "Federal Funding Suspended",
       "paragraphs": [
-        "The Trump administration has completed a federal review alleging that California’s coastal commission is biased against SpaceX and offshore oil drilling. According to the New York Post, the administration is threatening to strip California of its authority to protect its coastline unless state regulators agree to a sweeping list of demands. Those demands would open the door to offshore oil drilling and would benefit Elon Musk’s SpaceX, the report said, citing the newly finalized review."
+        "The Trump administration has suspended funding to the California Coastal Commission, according to separate reports from The Guardian and Reuters. The Guardian published its report on December 10, 2026, describing the funding halt as occurring amid a dispute involving SpaceX. Reuters reported the story on December 9, 2026, stating that the U.S. government had accused the state coastal agency of bias against both SpaceX and the oil industry before suspending funds. The supplied materials consist of headlines and publication timestamps; no full article text or direct quotations are included."
       ]
     },
     {
-      "heading": "Funding Suspended, Meeting Demanded",
+      "heading": "How Each Outlet Frames the Dispute",
       "paragraphs": [
-        "Reuters reported that the U.S. government has suspended funding to the California coastal agency and accused it of bias against both SpaceX and oil interests. The New York Post added that among the administration’s demands is a requirement that the commission meet with SpaceX to discuss allegations of political bias. The reports do not specify every item on the list of demands, the legal basis for removing state authority, or how California might respond."
+        "The two headlines emphasize different elements of the same event. The Guardian's headline identifies the actor—the Trump administration—and the action—suspending funding—while tying it to a \"SpaceX dispute.\" Reuters' headline foregrounds the U.S. government's accusation that the California coastal agency is \"biased against SpaceX, oil,\" presenting the funding suspension as a consequence of that alleged bias. By mentioning oil alongside SpaceX, Reuters suggests a broader regulatory conflict, whereas The Guardian keeps the focus on the company."
       ]
     },
     {
-      "heading": "Sourcing and Gaps in Coverage",
+      "heading": "What Is Confirmed and What Is Not",
       "paragraphs": [
-        "The New York Post’s report includes excerpts describing celebrity and entertainment coverage alongside the political story, but its substantive excerpt focuses on the federal threat and SpaceX. The Reuters item supplied to the desk consists of a headline only, with no article excerpt or snippet provided, so details beyond the funding suspension and bias accusation cannot be confirmed from the supplied material. Neither report quotes California officials, SpaceX representatives, or the federal review document directly."
+        "Both outlets agree on the core fact: federal funding to the California Coastal Commission has been suspended, and SpaceX is part of the underlying dispute. They also agree on the involvement of the U.S. federal government and the California state agency. What remains unclear from these reports alone is the specific commission decision that triggered the action, the amount of funding affected, whether the suspension is temporary or permanent, and how SpaceX or the commission has responded. The reports do not include statements from Musk, SpaceX, or California officials."
+      ]
+    },
+    {
+      "heading": "Possible Implications",
+      "paragraphs": [
+        "A funding suspension between a federal administration and a state coastal commission raises questions about future permitting and regulatory oversight, particularly where SpaceX operations intersect with coastal jurisdiction. Because Reuters ties the dispute to oil as well as SpaceX, the action may reflect a wider federal effort to challenge state-level regulatory decisions it views as unfavorable to industry. The Guardian's narrower framing around SpaceX suggests the company's activities may be the immediate flashpoint. Without article text, the scope of the funding freeze and its legal basis cannot be confirmed from these reports."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "The Trump administration finalized a federal review alleging California’s coastal commission is biased against SpaceX and oil drilling.",
-    "The administration is threatening to strip California of coastal authority unless it accepts demands that would expand offshore drilling and benefit SpaceX.",
-    "The U.S. has suspended funding to the California coastal agency, according to Reuters.",
-    "The administration demands that the commission meet with SpaceX to discuss allegations of political bias, according to the New York Post."
+    "Trump administration suspended funding to the California Coastal Commission",
+    "U.S. says agency is biased against SpaceX and oil, per Reuters",
+    "Guardian frames the move as occurring amid a SpaceX dispute",
+    "Reports published December 9–10, 2026; no full article text provided"
   ],
   "what_to_watch": [
-    "Whether California accepts the federal demands or challenges the loss of coastal authority in court.",
-    "Whether SpaceX participates in the requested meeting with the coastal commission.",
-    "Whether offshore oil drilling leases advance as a result of the federal review."
+    "Response from the California Coastal Commission or state officials",
+    "Statement from SpaceX or Elon Musk",
+    "Whether the funding suspension is temporary, permanent, or subject to legal challenge",
+    "Specific permitting decisions behind the dispute"
   ],
   "sources": [
     {
-      "url": "https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/",
-      "publisher": "New York Post",
-      "domain": "nypost.com",
-      "lean": "Lean Right",
-      "title": "Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX",
-      "published_at": "2026-12-10T04:40:00+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmdQTjFxR1UyVjNrREU3X3BqVmkySUJPQ2JqRWUtRWZsTzVpSzB4UzBBRUdvV0dTN0FoOXVkWXhQYkU4VXZSTVVSamR1eW5xVVZvWjNzLTlLZUV0c20xQzVnWjN6MnNqRDYzT2JUX2d4UGpZdmpsUVp1cTZUS2RkVUc0SEx1dWUzX2NJWUVobzJLMGNKV0pSeThWTDJWTWc3bFVEbG5vSnM1LURhVGhpU09mbW9wR2l0WURvQUFGRlo4ZmpHbVZNU0M3Ukg?oc=5",
-      "tone": "Favorable",
-      "framing_note": "Frames the federal demands as benefiting SpaceX and casting California regulators as biased."
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+      "publisher": "The Guardian",
+      "domain": "theguardian.com",
+      "lean": "Lean Left",
+      "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+      "published_at": "2026-12-10T14:02:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVJNYUtGQU9KSW94MjdnRkZ2UUp2c2NDOTMtTWdTTmxOcC15ZG05MmNha2ZnTTdJYVYwdTRFY09ZLURZQ2I1UTZtOEVnYTdjNGxaa0lZMU5od0RIaklEbnZjSFNaOVkyRE5DM3Q3a0tEcFBjeFc1d2ljWVRFWHhuVndJaDhSSjZYb2k3cVF4MGJRREtneHc?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the funding suspension as tied to a SpaceX dispute without validating either side's claims."
     },
     {
       "url": "https://www.reuters.com/legal/litigation/us-says-california-coastal-agency-biased-against-spacex-oil-suspends-funding-2026-12-09/",
@@ -58,50 +65,50 @@
       "domain": "reuters.com",
       "lean": "Center",
       "title": "US says California coastal agency biased against SpaceX, oil; suspends funding",
-      "published_at": "2026-12-09T22:57:01+00:00",
+      "published_at": "2026-12-09T22:56:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFJ0OW05S2ZiSlZFejhfODBzOHNKT3JzS3QtTVppbFpDbjNkdnl1dmx2WjFwM2laWEJESllLMUxBaFdaYUZMVGpHY3RkZmI1cEV1cTRidFVNMGIxdFBPWUhJMmRyeEpJajFCUndzMVoyak8wbXh3T0RPcHV3SG9RYl90VktDYjQ0bWtMdG9qTE1IOGxvZ2hEdVZTcE9iWXhqZjZsTFFxMUpXWFNTQ1JHOHZESlZfWDdIWXVJRFhBeUJKTGJHSXhKWg?oc=5",
       "tone": "Neutral",
-      "framing_note": "Reports the funding suspension and bias finding as a standard federal enforcement action."
+      "framing_note": "Attributes the \"biased against SpaceX, oil\" claim to the U.S. government while reporting the funding halt."
     }
   ],
-  "url": "https://nypost.com/2026/12/09/us-news/trump-threatens-to-strip-california-of-coastal-protections-in-battle-over-offshore-oil-spacex/",
-  "published_at": "2026-12-10T04:40:00+00:00",
+  "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+  "published_at": "2026-12-10T14:02:00+00:00",
   "image_url": "assets/news/046483e874277841.webp",
   "image_source_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151548660.jpg?quality=88&strip=all&crop=1&w=1600&h=900",
   "image_credit": "New York Post",
-  "word_count": 225,
-  "generated_at": "2026-12-10T05:03:24.481166+00:00",
-  "updated_at": "2026-12-10T05:03:24.481166+00:00",
+  "word_count": 352,
+  "generated_at": "2026-12-11T05:02:55.356545+00:00",
+  "updated_at": "2026-12-11T05:02:55.356545+00:00",
   "coverage": {
     "outlet_count": 2,
     "rated_count": 2,
     "lean_counts": {
       "Left": 0,
-      "Lean Left": 0,
+      "Lean Left": 1,
       "Center": 1,
-      "Lean Right": 1,
+      "Lean Right": 0,
       "Right": 0,
       "Unrated": 0
     },
     "lean_percents": {
       "Left": 0,
-      "Lean Left": 0,
+      "Lean Left": 50,
       "Center": 50,
-      "Lean Right": 50,
+      "Lean Right": 0,
       "Right": 0
     },
     "side_counts": {
-      "Left-leaning": 0,
+      "Left-leaning": 1,
       "Center": 1,
-      "Right-leaning": 1
+      "Right-leaning": 0
     },
     "covered_most_by": "Evenly split",
-    "outlet_lean": "Lean Right",
-    "outlet_lean_score": 0.5,
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
     "top_outlets": [
       {
-        "publisher": "New York Post",
-        "lean": "Lean Right"
+        "publisher": "The Guardian",
+        "lean": "Lean Left"
       },
       {
         "publisher": "Reuters",
@@ -111,27 +118,25 @@
     "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
   },
   "bias": {
-    "overall_lean": "Lean Right",
+    "overall_lean": "Center",
     "lean_basis": "ai",
-    "outlet_lean": "Lean Right",
+    "outlet_lean": "Lean Left",
     "tone_toward_musk": "Neutral",
     "confidence": "Medium",
-    "framing_note": "The New York Post frames the dispute as a “scorched earth” showdown, using confrontation language that emphasizes political conflict, while Reuters uses a straightforward bureaucratic frame focused on a bias finding and funding suspension. Both outlets converge on the same core facts but differ in rhetorical intensity and emphasis.",
+    "framing_note": "Both outlets report the same core event with nearly identical wire-style facts. Reuters adds the government's \"biased\" characterization and includes oil, while The Guardian centers the Trump administration and SpaceX; the difference is emphasis rather than opposing narrative.",
     "loaded_language": [
-      "scorched earth",
-      "showdown",
       "biased against SpaceX, oil"
     ],
     "outlet_framing": [
       {
-        "publisher": "New York Post",
-        "tone": "Favorable",
-        "note": "Frames the federal demands as benefiting SpaceX and casting California regulators as biased."
+        "publisher": "The Guardian",
+        "tone": "Neutral",
+        "note": "Reports the funding suspension as tied to a SpaceX dispute without validating either side's claims."
       },
       {
         "publisher": "Reuters",
         "tone": "Neutral",
-        "note": "Reports the funding suspension and bias finding as a standard federal enforcement action."
+        "note": "Attributes the \"biased against SpaceX, oil\" claim to the U.S. government while reporting the funding halt."
       }
     ],
     "method": "ai",
@@ -139,6 +144,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 81.43,
+  "rank_score": 66.51,
   "article_path": "data/articles/046483e874277841.json"
 }

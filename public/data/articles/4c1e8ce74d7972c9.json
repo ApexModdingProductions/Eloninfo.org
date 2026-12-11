@@ -1,48 +1,77 @@
 {
   "id": "4c1e8ce74d7972c9",
-  "title": "Musk Warns on Data Centers as SpaceX Advances Arizona and Texas Projects",
-  "dek": "Reports differ on whether the AI data-center boom is cooling or expanding, with Nscale pausing a major campus while SpaceX moves forward in the Southwest.",
-  "summary": "Elon Musk said there is little hope for neoclouds after Nscale paused work on its nearly $70 billion Monarch Compute Campus in West Virginia, citing financing struggles. Separately, Bloomberg reported SpaceX cleared a key hurdle toward a $50 billion Arizona data center, and Fox News reported SpaceX is proposing a $24 billion Texas project alongside it, promising jobs but raising questions over taxes and water.",
+  "title": "SpaceX Wins Arizona Zoning Approval for $50 Billion Data Center",
+  "dek": "Cochise County commissioners advance the Colossus 3 project, while Musk warns of tough financing for other AI data-center builders.",
+  "summary": "The Cochise County Planning and Zoning Commission voted to approve a land-use permit for SpaceX’s 1,300-acre Colossus 3 data center near Willcox, Arizona. The proposed six-gigawatt, $50 billion facility still faces additional regulatory steps before construction can begin. Separately, Elon Musk commented on financing difficulties in the AI data-center sector after Nscale paused a major West Virginia project for Anthropic.",
   "category": "SpaceX",
   "confidence": "Corroborated",
-  "importance_score": 70,
-  "corroboration_note": "The outlets agree that large data-center projects are encountering financing and regulatory questions, but they cover different companies: Business Insider focuses on Nscale and Musk's warning, while Bloomberg and Fox focus on SpaceX's expansion. It is uncertain whether the Nscale pause and SpaceX plans are directly related or part of the same announcement.",
-  "why_it_matters": "The coverage shows diverging trajectories in the AI data-center market, with one major project paused over financing while Musk's company advances multibillion-dollar sites that could affect local taxes and water use.",
+  "importance_score": 74,
+  "corroboration_note": "All Arizona outlets agree the Cochise County commission voted to advance the SpaceX project, with AZ Family specifying a 7-2 margin and ABC15 noting an eight-hour meeting. The Verge and Bloomberg note remaining regulatory hurdles. The Nscale/Musk financing reports are covered by Business Insider and Yahoo Finance, but the Arizona outlets do not mention the Nscale pause, and the national outlets do not detail the local zoning vote.",
+  "why_it_matters": "The approval moves one of the largest proposed data centers in the U.S. closer to construction, signaling continued private investment in AI infrastructure despite rising financing concerns.",
   "sections": [
     {
-      "heading": "Musk Sounds Alarm on Neoclouds",
+      "heading": "Cochise County Advances SpaceX Data Center",
       "paragraphs": [
-        "Business Insider reported that Elon Musk said there is little hope for neoclouds after Nscale paused work on its flagship data-center project. Nscale said it is halting construction on the Monarch Compute Campus in West Virginia, a project it estimates will cost nearly $70 billion to build out. The company attributed the pause to challenges addressing project financing and said it is struggling to fund the ambitious operation. Anthropic had agreed to pay up to roughly $45 billion for compute from the facility over several years. Business Insider framed the suspension as the latest warning sign in the AI boom and described Musk as sounding the alarm on some data-center builders."
+        "The Cochise County Planning and Zoning Commission voted to approve a land-use permit for SpaceX’s proposed Colossus 3 data center, a 1,300-acre site near Willcox, Arizona. AZ Family reported the vote was 7-2, while ABC15 described an eight-hour meeting that included community concerns. The project is described as a six-gigawatt facility with an estimated cost of $50 billion.",
+        "Approval does not mean construction can start immediately. The Verge and Bloomberg both note that the project still needs to clear additional regulatory hurdles before building begins."
       ]
     },
     {
-      "heading": "SpaceX Pushes Ahead With Arizona and Texas Sites",
+      "heading": "Musk Warns of Tight Financing for AI Data Centers",
       "paragraphs": [
-        "In separate coverage, Bloomberg reported that SpaceX cleared a key hurdle toward a $50 billion data center in Arizona, though the supplied report contained no further details. Fox News reported that SpaceX is proposing a $24 billion data center in Texas alongside the $50 billion Arizona project, a combined roughly $74 billion. According to Fox, the expansions promise thousands of construction jobs while also raising key questions over tax incentives and water resources."
-      ]
-    },
-    {
-      "heading": "What Is and Isn't Clear",
-      "paragraphs": [
-        "The reports do not establish that Musk's comment on neoclouds is directly connected to SpaceX's data-center plans, and they do not clarify whether the Nscale pause and the SpaceX advances reflect the same underlying market trend. Business Insider published its report on December 10, 2026, while Fox News published on December 9, 2026. Bloomberg's supplied material was limited to a headline, leaving the nature of the cleared hurdle unspecified."
+        "Separate reports from Business Insider and Yahoo Finance focus on Elon Musk’s reaction to Nscale’s decision to pause work on its Monarch Compute Campus in West Virginia. Nscale estimated the project at nearly $70 billion and cited difficulty securing financing, though it expects funding to close in early 2027.",
+        "Musk said companies without strong cash flow or investment-grade credit have “little hope” of financing the AI buildout. Yahoo Finance framed the remark as a grave warning about the broader neocloud sector."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Musk said there is little hope for neoclouds.",
-    "Nscale paused the Monarch Compute Campus in West Virginia, estimated at nearly $70 billion, citing financing difficulties.",
-    "Anthropic agreed to pay up to roughly $45 billion for compute from the Nscale project over several years.",
-    "Bloomberg reported SpaceX cleared a key hurdle toward a $50 billion Arizona data center.",
-    "Fox reported SpaceX proposes a $24 billion Texas data center and a $50 billion Arizona data center, totaling about $74 billion.",
-    "Fox noted the projects promise thousands of construction jobs but raise questions over tax incentives and water."
+    "Cochise County Planning and Zoning Commission approved SpaceX’s land-use permit by a 7-2 vote.",
+    "The site covers 1,300 acres near Willcox and is planned as a six-gigawatt, $50 billion facility.",
+    "Construction remains contingent on clearing additional regulatory hurdles.",
+    "Nscale paused its West Virginia Anthropic data center, estimated at nearly $70 billion, citing financing trouble.",
+    "Musk said firms without strong cash flow or investment-grade ratings have “little hope” of financing AI buildouts.",
+    "Nscale expects its financing to close in early 2027."
   ],
   "what_to_watch": [
-    "Whether Nscale obtains financing to resume the West Virginia campus.",
-    "Whether SpaceX's Texas and Arizona projects secure tax incentives and manage water-resource concerns.",
-    "Any further comment from Musk or his companies on data-center demand."
+    "Whether Cochise County clears remaining regulatory steps and when construction might begin.",
+    "Whether Nscale secures financing by early 2027 and how other neocloud projects fare.",
+    "Any further Musk commentary on AI infrastructure financing conditions."
   ],
   "sources": [
+    {
+      "url": "https://www.theverge.com/science/1054220/spacexs-50-billion-data-center-advances-in-arizona",
+      "publisher": "The Verge",
+      "domain": "theverge.com",
+      "lean": "Lean Left",
+      "title": "SpaceX’s $50 billion data center advances in Arizona.",
+      "published_at": "2026-12-10T22:45:36+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZUl1MTJvSmJ1Ty1YSmhCdFdVNER0SzFzYVJGQXhsS3dTY3BXTllfSm9sOVpMX1cwcEVJanZ2NHBMTWswQ1lvUnlKSVFNRk5EclRXSlFsSTdwdDJXMVZWejhMa0tXa3FERC02Vi1WU3ZXaEV4OWkzWGFkX3NFLXNTc1p1RTk4ZTE5ODhBTjhYUEdtNmNWZ1E?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the zoning approval and notes remaining regulatory hurdles without editorializing."
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
+      "publisher": "Bloomberg",
+      "domain": "bloomberg.com",
+      "lean": "Center",
+      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
+      "published_at": "2026-12-10T16:40:37+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Wire-style headline frames the vote as clearing a key hurdle toward the $50 billion project."
+    },
+    {
+      "url": "https://www.investors.com/news/spacex-tesla-elon-musk-colossus-3-data-center-megapack/",
+      "publisher": "Investor's Business Daily",
+      "domain": "investors.com",
+      "lean": "Unrated",
+      "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
+      "published_at": "2026-12-10T15:24:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdlBONXp5eEFTNUd0Z0lrYUV1Wjl5R0Y4V1I4WF9IOUJBVGZBSlp3M0l4UDhsMHdBckV4OWU4RlMyZUpWTEZIVXdlRFhLZUZiRGRNMHIwenZWeFp6MXVDUDJzdjk4U1lUNUlyeWxtdkRYZjd2aGFFSWlrcHlLa2ltZEFpUktZb0pCM0ZCZ3c3SQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Links the approval to Tesla Megapack output, adding a speculative business-angle question."
+    },
     {
       "url": "https://www.businessinsider.com/nscale-pauses-anthropic-project-elon-musk-neocloud-financing-warning-2026-12",
       "publisher": "Business Insider",
@@ -52,68 +81,90 @@
       "published_at": "2026-12-10T15:22:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX0NzNFJwV2VIZjZET3cwOTlZVWNhcnp2bkpxX2Mwc3otMk1oaGxQR09GallVOG5nVktzVGhMczd6cjcwWktYczNZRHU5dGJidW9FYng0YXZSdDZQUm4zWGEzSFYxS3lpT3FZZXRoVnMxRngxSEtlRU02Ym1QZmpmUUdnTGlucThKS0NZdElESmpFS21PQjdYbEIxZE85S1ZDQUhGZTVzUG84YUZx?oc=5",
       "tone": "Neutral",
-      "framing_note": "Reports Musk's warning about neoclouds and Nscale's financing pause without endorsing or attacking him."
+      "framing_note": "Frames Musk’s remark as an alarm about neocloud financing after Nscale’s project pause."
     },
     {
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
-      "publisher": "Bloomberg",
-      "domain": "bloomberg.com",
-      "lean": "Center",
-      "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
-      "published_at": "2026-12-10T07:34:12+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamJmTzRjcFNIOHI5TENJOHN5NV8zVDVJZWVoRWEzOHZFNG1zTHEzV0xwaWZCSGpoU0tmNU1NblpUWXk5alVTNjBSS1o2V29nNFJDbTNqaGZtbjJ5Qm52RTRodndrdF91UFhvbkpzalRGem9ReWpkcHdXemFONXE2bi1WZUl4MTkwdVpEMXhIUERfT3BXaXM0YXNSLUtRMlpuVkdEYldqN0V4VVlvNmplQXBiQQ?oc=5",
+      "url": "https://www.fox10phoenix.com/news/arizona-spacex-ai-data-center-zoning-approved-50b-project",
+      "publisher": "FOX 10 Phoenix",
+      "domain": "fox10phoenix.com",
+      "lean": "Unrated",
+      "title": "Arizona SpaceX AI data center: Zoning approved for $50B project",
+      "published_at": "2026-12-10T13:35:04+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0IyR3FkSjBzaHI4MXR5d3lhajZIU3hTVXFKUUMwMFYyVC1FTFJ0TXZERnU4bm9IQkhlb0swdE1SVFRYV0c5cnFqUWpOT1VYdkVHMWxBZW1XN3lJbVdHN2pNQndwYkVIRU0zQk1LR0JSX1JnWUY1TFNzdjZhV0llRUF1NThMUjlJdlByallvVDZseHhyX2fSAZsBQVVfeXFMTkhkMTdPY3hkYkNSV1VvTjlsMVBpOE9UdUNkZEkyZm9wV0Y1UVUzT3h2SGJqUGpGNGNfV0xCNDcwbTFDQnV6dEE1UHFyZ0dmUWxDQUpxSGh6THotcXZDRlRPV3Ayak9Hdnllc2xrd3ZDWlFHX0pBNTNXR1QwV2xYd2VicThoQWJsb2FNU3lYdVlwTUw2eklWR0paSzg?oc=5",
       "tone": "Neutral",
-      "framing_note": "Headline-only wire-style report on SpaceX clearing an Arizona data-center hurdle."
+      "framing_note": "Straightforward local headline confirming zoning approval for the $50 billion project."
     },
     {
-      "url": "https://www.foxnews.com/video/6409467429112",
-      "publisher": "Fox News",
-      "domain": "foxnews.com",
-      "lean": "Right",
-      "title": "SpaceX plans massive $74B data center expansions in Texas and Arizona",
-      "published_at": "2026-12-09T13:21:06+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ua3dIM0V1ZVRlczJNbEEtZS1Gd20tOXRVVENFRUJ2d0c4ZGlhbW1Pakx4cDh1YnFBTTFORmhJaVQ2bFJCMFdFWnNldm93UUV3Z2MtdjR3?oc=5",
-      "tone": "Favorable",
-      "framing_note": "Highlights massive investment and job creation while briefly noting tax and water questions."
+      "url": "https://www.abc15.com/news/state/cochise-county-approves-spacex-data-center-near-willcox-after-tense-8-hour-meeting",
+      "publisher": "ABC15 Arizona",
+      "domain": "abc15.com",
+      "lean": "Unrated",
+      "title": "Cochise County approves SpaceX data center near Willcox after tense 8-hour meeting",
+      "published_at": "2026-12-10T13:13:37+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWXEyMGZ5THJSR2xkWnA1YXlmWGQzcTJkMWN2Z1dDOV9fUktJN2ZLUlZPeC1fQ0QzalNTQ0licFl4Z0Zlck9kcDBKTjhFUHp3Q3lPNHY2X2R1ckJWZzJMNG1YOWpGV2RwY2I2Z2NRbGN1NDZFQVlaOVZ6M0pqOWI2QUY4bGZNTFVueHRtRXA5UGt6N3hObjRNY0xaMTg4TW9zUUxaTWFrMVVHUGVXTnJObTg2SGFUZw?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Highlights the lengthy, contentious public meeting before the county’s approval."
+    },
+    {
+      "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+      "publisher": "AZ Family",
+      "domain": "azfamily.com",
+      "lean": "Unrated",
+      "title": "Cochise County commission votes 7-2 to advance $50B SpaceX data center project",
+      "published_at": "2026-12-10T11:43:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT2dNS2V0eWhNcXgzbUIwSkFvUVFXMVdTQ3hBdWZSZXFYa2UwOTQtTl9JNmgwbG5XVThzT2pEd2dZdkpIVzd6ZmhtT3F6bUNRU0IxWXNCOFExYzR5Y3oydzhaUGhzdFV2OUx0SDg2RmxwWXpsYjZVQ1VhWEQ0amFWWmRZMVJQeFNIODhsMWJGSGdQOUxKZEZkcmtPMFhUWTFDNHpFTUpHZkZUbVNjcE1oOdIBxAFBVV95cUxQSjU4bXVjYWpkQjRYYUVaRF9MU3NoS3F2MTBwN2pVN1dtUVRlMTVmY0lnSjJya1hnbEFLOVJka3gwNDdZeERObmJqcmF0R1dCLUE5dHdPaUtRRHVvQlI5bUwtMzJ1eUJqczEyUTVlMkFrYkV0TzNwZ0dyY2RhaFdraW9Uci14VWlJR05US1J6cG1KUG1maTdTMkJVZnozWHFVcjd5bHJINHFTU0VVVHhxcHFlOGtGb05lYWFnU2FiZmpLRGNI?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports the 7-2 commission vote advancing the SpaceX project."
+    },
+    {
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-issues-grave-warning-110812873.html",
+      "publisher": "Yahoo Finance",
+      "domain": "finance.yahoo.com",
+      "lean": "Center",
+      "title": "Elon Musk Issues Grave Warning About Financing After Nscale Pauses A Crucial West Virginia Data Center For Anthropic",
+      "published_at": "2026-12-10T11:08:12+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGk1dlNTeFVaM0NCZ19KN01CeHZnSV8xRl9jNVZsM1YtZFJROGtSVVpES3BwSFFBdklIR1F1SnYwekdVVTNRZExCNWp5bWxjdV8tZTI0V2oxci1KajdiVmtaX0xFRHRScHZJZ1JOb09PRHUtZnpEUXdqLUZvRElOVTdaRHBrZG9WSXNxajNGWklPRDZhLUk4eDRB?oc=5",
+      "tone": "Critical",
+      "framing_note": "Uses “grave warning” language to frame Musk’s comments on AI financing difficulties."
     }
   ],
-  "url": "https://www.businessinsider.com/nscale-pauses-anthropic-project-elon-musk-neocloud-financing-warning-2026-12",
-  "published_at": "2026-12-10T15:22:00+00:00",
+  "url": "https://www.theverge.com/science/1054220/spacexs-50-billion-data-center-advances-in-arizona",
+  "published_at": "2026-12-10T11:08:12+00:00",
   "image_url": "assets/news/4c1e8ce74d7972c9.webp",
-  "image_source_url": "https://i.insider.com/6b1ab136cc2b68f64e732472?width=2000&format=jpeg&auto=webp",
-  "image_credit": "Business Insider",
-  "word_count": 253,
-  "generated_at": "2026-12-10T17:04:06.366318+00:00",
-  "updated_at": "2026-12-10T17:04:06.366318+00:00",
+  "image_source_url": "https://s.yimg.com/lo/mysterio/api/d823db66b5d791e07a7f41bc547be4811771f747e5f771f85e12f8185f370438/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F13f1e330dd5918e3fcd602b1d0697fe1.jpg",
+  "image_credit": "Yahoo Finance",
+  "word_count": 167,
+  "generated_at": "2026-12-11T05:02:55.347597+00:00",
+  "updated_at": "2026-12-11T05:02:55.347597+00:00",
   "coverage": {
-    "outlet_count": 3,
-    "rated_count": 3,
+    "outlet_count": 8,
+    "rated_count": 4,
     "lean_counts": {
       "Left": 0,
-      "Lean Left": 1,
-      "Center": 1,
+      "Lean Left": 2,
+      "Center": 2,
       "Lean Right": 0,
-      "Right": 1,
-      "Unrated": 0
+      "Right": 0,
+      "Unrated": 4
     },
     "lean_percents": {
       "Left": 0,
-      "Lean Left": 33,
-      "Center": 33,
+      "Lean Left": 50,
+      "Center": 50,
       "Lean Right": 0,
-      "Right": 33
+      "Right": 0
     },
     "side_counts": {
-      "Left-leaning": 1,
-      "Center": 1,
-      "Right-leaning": 1
+      "Left-leaning": 2,
+      "Center": 2,
+      "Right-leaning": 0
     },
     "covered_most_by": "Evenly split",
-    "outlet_lean": "Balanced",
-    "outlet_lean_score": 0.33,
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
     "top_outlets": [
       {
-        "publisher": "Business Insider",
+        "publisher": "The Verge",
         "lean": "Lean Left"
       },
       {
@@ -121,40 +172,85 @@
         "lean": "Center"
       },
       {
-        "publisher": "Fox News",
-        "lean": "Right"
+        "publisher": "Investor's Business Daily",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Business Insider",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "FOX 10 Phoenix",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "ABC15 Arizona",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "AZ Family",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Yahoo Finance",
+        "lean": "Center"
       }
     ],
-    "headline": "Coverage is evenly split across the spectrum (3 rated outlets)."
+    "headline": "Coverage is evenly split across the spectrum (4 rated outlets)."
   },
   "bias": {
     "overall_lean": "Center",
     "lean_basis": "ai",
-    "outlet_lean": "Balanced",
-    "tone_toward_musk": "Mixed",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
     "confidence": "Medium",
-    "framing_note": "Business Insider frames the story as a warning sign in the AI boom with Musk sounding the alarm, while Fox emphasizes the scale and job promise of SpaceX's expansion; Bloomberg's supplied text is a bare headline with no details, so the outlets are not presenting identical frames.",
+    "framing_note": "Local Arizona outlets treat the vote as a routine but contentious land-use decision, while national business outlets emphasize the project’s scale and Musk’s warning about AI financing. Yahoo Finance and Business Insider use more alarmist language around Musk’s comments, whereas local coverage focuses on the commission vote and community concerns.",
     "loaded_language": [
+      "grave warning",
       "little hope",
       "sounding the alarm",
-      "warning sign",
-      "struggling to finance"
+      "tense 8-hour meeting"
     ],
     "outlet_framing": [
       {
-        "publisher": "Business Insider",
+        "publisher": "The Verge",
         "tone": "Neutral",
-        "note": "Reports Musk's warning about neoclouds and Nscale's financing pause without endorsing or attacking him."
+        "note": "Reports the zoning approval and notes remaining regulatory hurdles without editorializing."
       },
       {
         "publisher": "Bloomberg",
         "tone": "Neutral",
-        "note": "Headline-only wire-style report on SpaceX clearing an Arizona data-center hurdle."
+        "note": "Wire-style headline frames the vote as clearing a key hurdle toward the $50 billion project."
       },
       {
-        "publisher": "Fox News",
-        "tone": "Favorable",
-        "note": "Highlights massive investment and job creation while briefly noting tax and water questions."
+        "publisher": "Investor's Business Daily",
+        "tone": "Neutral",
+        "note": "Links the approval to Tesla Megapack output, adding a speculative business-angle question."
+      },
+      {
+        "publisher": "Business Insider",
+        "tone": "Neutral",
+        "note": "Frames Musk’s remark as an alarm about neocloud financing after Nscale’s project pause."
+      },
+      {
+        "publisher": "FOX 10 Phoenix",
+        "tone": "Neutral",
+        "note": "Straightforward local headline confirming zoning approval for the $50 billion project."
+      },
+      {
+        "publisher": "ABC15 Arizona",
+        "tone": "Neutral",
+        "note": "Highlights the lengthy, contentious public meeting before the county’s approval."
+      },
+      {
+        "publisher": "AZ Family",
+        "tone": "Neutral",
+        "note": "Reports the 7-2 commission vote advancing the SpaceX project."
+      },
+      {
+        "publisher": "Yahoo Finance",
+        "tone": "Critical",
+        "note": "Uses “grave warning” language to frame Musk’s comments on AI financing difficulties."
       }
     ],
     "method": "ai",
@@ -162,6 +258,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 82.11,
+  "rank_score": 92.84,
   "article_path": "data/articles/4c1e8ce74d7972c9.json"
 }
