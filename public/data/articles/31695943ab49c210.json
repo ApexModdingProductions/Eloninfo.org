@@ -1,0 +1,151 @@
+{
+  "id": "31695943ab49c210",
+  "title": "SpaceX Shares Donated to Children's Trump Accounts, Shotwell Says",
+  "dek": "Gwynne and Robert Shotwell have pledged over two million SpaceX shares to minors, with shares beginning to arrive in accounts parents are urged to claim.",
+  "summary": "Gwynne Shotwell, president of SpaceX, and her husband Robert have pledged more than two million SpaceX shares to children, with the first shares now arriving in what the reports call Trump Accounts. Shotwell announced the transfers on social media and urged parents to check and claim their children's accounts. Eligibility rules and activation requirements remain only partially detailed in the available coverage.",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "Both outlets confirm that Gwynne and Robert Shotwell donated SpaceX shares to children's Trump Accounts and that shares have begun arriving. Business Insider supplies the two-million-share figure and Shotwell's social-media post; Kiplinger focuses on qualification rules, but its supplied excerpt is mostly promotional boilerplate, leaving specific eligibility details uncertain.",
+  "why_it_matters": "The donation represents one of the largest disclosed share gifts tied to SpaceX and could give thousands of minors direct equity in the company, though parents must act to claim the accounts.",
+  "sections": [
+    {
+      "heading": "The Share Donation",
+      "paragraphs": [
+        "Gwynne Shotwell, SpaceX's president, and her husband Robert have pledged more than two million SpaceX shares to children, and the first shares have begun arriving in minors' accounts. Shotwell announced the transfers on X, writing that the shares are finally flowing, and she urged parents to check whether their children have received them. The reports describe the destination as children's Trump Accounts."
+      ]
+    },
+    {
+      "heading": "Who Qualifies and How to Claim",
+      "paragraphs": [
+        "Parents are being told to claim their children's accounts, but the supplied reports do not publish a complete eligibility list. Kiplinger says the free stock carries a strict activation rule and that certain pre-teens and teenagers may receive a bonus. Business Insider notes that some children now own a piece of SpaceX even if their parents are unaware of it."
+      ]
+    },
+    {
+      "heading": "What Remains Unclear",
+      "paragraphs": [
+        "Important details remain unspecified. Neither report states the current value of the shares, the total number of children expected to receive them, or who administers the Trump Accounts. Kiplinger's excerpt is mostly general publication boilerplate, so its specific qualification rules are not yet available from the supplied text. No timeline for additional share deliveries is provided."
+      ]
+    },
+    {
+      "heading": "Coverage Context",
+      "paragraphs": [
+        "Business Insider's report is dated December 11, 2026, while Kiplinger's item appeared the previous day. The two outlets cover the same donation but emphasize different angles: Business Insider leads with the Shotwell announcement and the two-million-share pledge, whereas Kiplinger frames the story around who actually qualifies for the free stock."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Gwynne and Robert Shotwell pledged more than 2 million SpaceX shares to children",
+    "Shares have begun arriving in children's Trump Accounts",
+    "Parents are urged to claim their children's accounts",
+    "Free stock carries a strict activation rule",
+    "Some pre-teens and teenagers may qualify for a bonus"
+  ],
+  "what_to_watch": [
+    "Full eligibility and activation rules for the Trump Accounts",
+    "Whether additional SpaceX executives announce similar share donations",
+    "The total number of children receiving shares and the shares' value"
+  ],
+  "sources": [
+    {
+      "url": "https://www.businessinsider.com/check-your-trump-account-a-spacex-share-may-be-waiting-2026-12",
+      "publisher": "Business Insider",
+      "domain": "businessinsider.com",
+      "lean": "Lean Left",
+      "title": "Check your kid's Trump Account — they might have their SpaceX share",
+      "published_at": "2026-12-11T11:12:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVdLLUQ0MDB2aDVjSVcxNWJmdTBpeHlOUHdGZDVNVGg2T0dxQUJuTm80M3Zxd1VId3MyQWoza3ZNQlEtdi1HNlQ3SHhlcElHbU43Z1BRX0lOS0NHbnI2VGpvbXhWUnlTUWZDMTBZS1FmeFNIMkJnR1Y5eUp3RmlPeG11a0pjLTFrWFdsUmVWMXItVGRtVHhRSTBn?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Frames the Shotwell donation as an urgent parent alert and highlights the shares' arrival with an excited quote."
+    },
+    {
+      "url": "https://www.kiplinger.com/taxes/free-spacex-shares-for-trump-accounts",
+      "publisher": "Kiplinger",
+      "domain": "kiplinger.com",
+      "lean": "Unrated",
+      "title": "Free SpaceX Shares for Trump Accounts: Who Actually Qualifies",
+      "published_at": "2026-12-10T14:27:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93b0RqQ001QlFkNk40WWVWTTdLdlBFOC1DU2oyWVMzQ21jYjlDNG85VG5hTGdrQndmTHJDSXlWbUJyVG1feFdoMV9jUkZHaFpydDkwNF9FelUzazBwQ1VKUDJSaGtIa1ZpZVhNeXlvZnNsSXlERXl3cg?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Focuses on eligibility rules and activation requirements in a personal-finance service format."
+    }
+  ],
+  "url": "https://www.businessinsider.com/check-your-trump-account-a-spacex-share-may-be-waiting-2026-12",
+  "published_at": "2026-12-11T11:12:00+00:00",
+  "image_url": "assets/news/31695943ab49c210.webp",
+  "image_source_url": "https://i.insider.com/6b1bd109cc2b68f64e7328be?width=2000&format=jpeg&auto=webp",
+  "image_credit": "Business Insider",
+  "word_count": 228,
+  "generated_at": "2026-12-11T17:02:28.398500+00:00",
+  "updated_at": "2026-12-11T17:02:28.398500+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 1,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 1,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 1
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 100,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 1,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Left-leaning",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -1.0,
+    "top_outlets": [
+      {
+        "publisher": "Business Insider",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "Kiplinger",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "Left-leaning outlets are covering this most (1 of 1 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Favorable",
+    "confidence": "Medium",
+    "framing_note": "Business Insider uses a direct consumer-alert headline and an enthusiastic quote from Shotwell, while Kiplinger adopts a neutral personal-finance qualification frame; neither outlet appears to politicize the Trump Accounts label in the supplied text.",
+    "loaded_language": [
+      "Check your kid's Trump Account — they might have their SpaceX share",
+      "Free SpaceX Shares for Trump Accounts: Who Actually Qualifies",
+      "Robert's and my SpaceX shares are finally flowing!"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Business Insider",
+        "tone": "Favorable",
+        "note": "Frames the Shotwell donation as an urgent parent alert and highlights the shares' arrival with an excited quote."
+      },
+      {
+        "publisher": "Kiplinger",
+        "tone": "Neutral",
+        "note": "Focuses on eligibility rules and activation requirements in a personal-finance service format."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.67,
+  "article_path": "data/articles/31695943ab49c210.json"
+}

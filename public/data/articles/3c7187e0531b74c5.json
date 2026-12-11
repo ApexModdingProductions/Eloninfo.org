@@ -1,0 +1,151 @@
+{
+  "id": "3c7187e0531b74c5",
+  "title": "SpaceX to Build 64-Foot Wall Around Mississippi Data Center Amid Noise Complaints",
+  "dek": "SpaceX is erecting a 64-foot noise barrier at its Mississippi data center site after local residents complained about sound and pollution.",
+  "summary": "SpaceX is building a 64-foot-high wall around its 600-acre data center site in Mississippi to address noise complaints from nearby residents. The barrier, expected to be complete in January, would be taller than the U.S.-Mexico border wall and the Great Wall of China. One resident described the existing noise as \"torture.\"",
+  "category": "SpaceX",
+  "confidence": "Corroborated",
+  "importance_score": 45,
+  "corroboration_note": "Both outlets agree that SpaceX is building a 64-foot wall around a Mississippi data center to address noise, with completion expected in January, and that it exceeds the height of the U.S.-Mexico border wall and Great Wall of China. The Verge adds environmental pollution complaints and the \"torture\" quote; the WSJ is the originating source. Cost, length, permitting, and regulatory status remain unreported.",
+  "why_it_matters": "The project highlights growing friction between Musk’s large-scale infrastructure and local communities, while the wall’s extraordinary size raises questions about land use and noise mitigation standards.",
+  "sections": [
+    {
+      "heading": "The Proposed Barrier",
+      "paragraphs": [
+        "SpaceX is constructing a 64-foot-high wall around its 600-acre data center site in Mississippi. The structure is intended to mitigate noise coming from the facility and is scheduled for completion in January. Reports note that the wall would stand taller than both the U.S.-Mexico border wall and the Great Wall of China, emphasizing its unusual scale for a noise-mitigation project."
+      ]
+    },
+    {
+      "heading": "Local Opposition",
+      "paragraphs": [
+        "The Mississippi site has faced regular complaints from neighbors over both noise and environmental pollution. One resident characterized the noise as \"torture,\" according to The Verge's account. The wall represents SpaceX's latest attempt to address those concerns, though the supplied reports do not say whether residents were consulted before the plan was announced."
+      ]
+    },
+    {
+      "heading": "How the Story Is Reported",
+      "paragraphs": [
+        "The Wall Street Journal published the initial report on the wall, while The Verge framed it around the scale of the barrier and the complaints from the local community. The two outlets share the same core facts—the 64-foot height, the Mississippi location, the noise complaints, and the January timeline—but differ in emphasis. Neither supplied report includes the project's cost, total length, permitting status, or independent noise measurements."
+      ]
+    },
+    {
+      "heading": "Unanswered Questions",
+      "paragraphs": [
+        "Key details remain absent from the available coverage. The reports do not identify the specific data center operator beyond SpaceX and Elon Musk, describe the wall's materials, or explain how its effectiveness will be measured. It is also unclear whether the environmental complaints referenced by The Verge are tied to regulatory actions or solely to resident concerns."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "SpaceX is building a 64-foot wall around a 600-acre Mississippi data center site",
+    "The wall is intended to reduce noise and is due for completion in January",
+    "One resident described the noise as \"torture\"",
+    "The barrier is described as taller than the U.S.-Mexico border wall and the Great Wall of China",
+    "The Wall Street Journal broke the story; The Verge added community complaints and context"
+  ],
+  "what_to_watch": [
+    "Whether the wall reduces noise complaints after its January completion",
+    "Any permitting or legal challenges related to the wall or data center",
+    "Further reporting on environmental complaints and potential regulatory action"
+  ],
+  "sources": [
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054688/spacexs-solution-to-data-center-noise-a-really-really-big-wall",
+      "publisher": "The Verge",
+      "domain": "theverge.com",
+      "lean": "Lean Left",
+      "title": "SpaceX’s solution to data center noise? A really, really big wall.",
+      "published_at": "2026-12-11T12:46:56+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXg4cURKX1NMZHhDQUlvdTd5ZThYVGhfZ0hOSkt0V0Z0UEVLTkJCZUlHdkN5dlkzWGNEdGlSRWgzQzc0bV9nXzZYaEhQWXNzYmQ4OGlCM3NDUHU5WWl1SDhuYkdEUEs0ckFvdXNDYUt2OUMyQjdNSTM0amRMNXlhcDh3UGd6alBMNEViR3JkdkpZX2hFT3ZqUWNwaXJ4aXk2TFkwSFJZU29EX21WNFFqS2twUWJFWVRNNFlJOW90SQ?oc=5",
+      "tone": "Critical",
+      "framing_note": "Mocking headline and 'torture' quote emphasize disruption and corporate overreach."
+    },
+    {
+      "url": "https://www.wsj.com/tech/elon-musk-mississippi-data-center-wall-d5bd04d3",
+      "publisher": "The Wall Street Journal",
+      "domain": "wsj.com",
+      "lean": "Center",
+      "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
+      "published_at": "2026-12-11T10:30:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSjY4Rkw4c3hYbDRxSWtUb01VS1U2SnhEaG54eU5DZlp2cHc4NVI0ZE9aa3ZWSS1OeTVabnRZRUoxVURPdlNmakcxSUl6NkstZ3VvbGNRRER1Qy10aklDQjZHekZqTG9naUJkOVdZLThzblFVLU9PejR5YVE?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward headline reports the wall project without editorializing."
+    }
+  ],
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054688/spacexs-solution-to-data-center-noise-a-really-really-big-wall",
+  "published_at": "2026-12-11T12:46:56+00:00",
+  "image_url": "assets/news/3c7187e0531b74c5.webp",
+  "image_source_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/DOM_BLURPLE-1.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400",
+  "image_credit": "The Verge",
+  "word_count": 241,
+  "generated_at": "2026-12-11T17:02:28.387859+00:00",
+  "updated_at": "2026-12-11T17:02:28.387859+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 2,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 1,
+      "Center": 1,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 50,
+      "Center": 50,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 1,
+      "Center": 1,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "Evenly split",
+    "outlet_lean": "Lean Left",
+    "outlet_lean_score": -0.5,
+    "top_outlets": [
+      {
+        "publisher": "The Verge",
+        "lean": "Lean Left"
+      },
+      {
+        "publisher": "The Wall Street Journal",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Coverage is evenly split across the spectrum (2 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Left",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "The Verge uses a mocking, sensational headline (\"really, really big wall\") and foregrounds a resident calling the noise \"torture,\" giving the coverage a slightly critical, community-first emphasis. The Wall Street Journal uses a plain, factual headline and leads with the construction plan itself. Because The Verge appears to be reporting on the WSJ's story, the underlying facts are the same; the difference is tonal emphasis rather than political disagreement.",
+    "loaded_language": [
+      "really, really big wall",
+      "torture",
+      "taller than the US-Mexico border wall or the Great Wall of China"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "The Verge",
+        "tone": "Critical",
+        "note": "Mocking headline and 'torture' quote emphasize disruption and corporate overreach."
+      },
+      {
+        "publisher": "The Wall Street Journal",
+        "tone": "Neutral",
+        "note": "Straightforward headline reports the wall project without editorializing."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 64.85,
+  "article_path": "data/articles/3c7187e0531b74c5.json"
+}

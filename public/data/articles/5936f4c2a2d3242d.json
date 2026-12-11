@@ -1,0 +1,151 @@
+{
+  "id": "5936f4c2a2d3242d",
+  "title": "Grok Bot Reportedly Testing Shared Projects Feature for Teams",
+  "dek": "An unreleased macOS feature would let Grok Bot users group bots into projects and invite teammates, according to early reports from TestingCatalog.",
+  "summary": "Grok Bot is reportedly testing a Projects feature that lets users share AI bots and collaborate with teammates. The feature appears in a hidden section of the macOS app alongside a Meeting accounts tab, but it is not yet available to the public. The reports trace back to TestingCatalog, which tracks unreleased AI app features.",
+  "category": "xAI",
+  "confidence": "Corroborated",
+  "importance_score": 40,
+  "corroboration_note": "Both outlets agree that Grok Bot is testing a collaborative Projects feature and that it is not yet available to users. They also agree TestingCatalog is the source. What is uncertain is the exact launch timeline, whether xAI will officially confirm the feature, and how the final team-sharing controls will work.",
+  "why_it_matters": "The feature would move Grok Bot beyond a one-on-one assistant toward team-based AI collaboration, potentially positioning it against workplace chat and productivity tools. It remains unreleased, so timing and scope are uncertain.",
+  "sections": [
+    {
+      "heading": "Reported Feature Details",
+      "paragraphs": [
+        "TestingCatalog identified a hidden Projects section inside Grok Bot's macOS application. The interface includes a New project button and a Meeting accounts tab designed to tell the bot which accounts in a meeting belong to the user. A related setting for managing Google Meet accounts is also said to be coming with the update. The feature would let users group bots into projects and invite teammates to work on them together. TestingCatalog describes itself as an account that tracks unreleased features in AI apps."
+      ]
+    },
+    {
+      "heading": "Status and Availability",
+      "paragraphs": [
+        "Neither Projects nor the Google Meet setting is available to the public yet. Both remain in testing within the desktop app on macOS, according to the reports. Both reports were published on December 11, 2026. TestingCatalog says Projects looks set to arrive soon, but no release date has been given. The reports originate from TestingCatalog and have not been independently confirmed by xAI."
+      ]
+    },
+    {
+      "heading": "Potential Significance",
+      "paragraphs": [
+        "If released, Projects would allow users to group bots into projects and invite teammates to collaborate on them. That would move Grok Bot from a personal assistant model toward a shared team workspace where multiple people can work alongside AI bots. It is unclear whether the feature will remain limited to desktop or reach mobile and web users. The reports have not been independently confirmed by xAI, and the final design, pricing, or launch date remains unknown."
+      ]
+    },
+    {
+      "heading": "Sourcing and Limitations",
+      "paragraphs": [
+        "Both published reports trace back to the same TestingCatalog observation. Crypto Briefing characterized the development as Grok Bot shifting toward collaboration, while TestingCatalog AI News focused on the specific macOS interface elements. Neither outlet quoted xAI directly, and neither described any political or business controversy surrounding the feature. Because the feature is hidden and unreleased, details could change before any public launch."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Grok Bot's macOS app contains a hidden Projects section with a New project button",
+    "A Meeting accounts tab lets the bot identify which meeting accounts belong to the user",
+    "A Google Meet accounts setting is reportedly coming with the feature",
+    "Projects and the Meet setting are still in testing and not publicly available",
+    "TestingCatalog is the source; xAI has not confirmed the reports"
+  ],
+  "what_to_watch": [
+    "Official announcement or release of Grok Bot Projects by xAI",
+    "Whether the feature expands beyond macOS to other platforms",
+    "How team collaboration and sharing controls are implemented at launch"
+  ],
+  "sources": [
+    {
+      "url": "https://cryptobriefing.com/grok-bot-collaborative-projects-feature/",
+      "publisher": "Crypto Briefing",
+      "domain": "cryptobriefing.com",
+      "lean": "Unrated",
+      "title": "Grok Bot is reportedly adding shared projects for teams",
+      "published_at": "2026-12-11T14:55:23+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BOXoxeHFtWG5FeXpPSDFwWkQ0YVdjZ2Q4TURIMU8zb3ZRMDd2QmFWVUNDYURGMVh1NjNPby1HV2RPZE9KWnZyblZ0MWloTjBwNFdlMFBjbWktNG9zTHNTTnlKS1ZJQm9TMGdVdzdfYVJzQzE1OEE?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Frames the unreleased feature as a move from personal assistant to team workspace, citing TestingCatalog."
+    },
+    {
+      "url": "https://www.testingcatalog.com/spacexsi-testing-collaborative-projects-for-grok-bot/",
+      "publisher": "TestingCatalog AI News",
+      "domain": "testingcatalog.com",
+      "lean": "Unrated",
+      "title": "SpaceXSI testing collaborative Projects for Grok Bot",
+      "published_at": "2026-12-11T14:49:32+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXJyOXZLNUVoM25FVzlIajAzbGJGWE5JdFdzSkZ6YjlqVExMSjNHMEZJckVfWi1QUmMyQ0dSQmFpZUdvS1AyVXBJWmU5Uk12RW9NMGdoanQtM3pOUmxobkpyUU9rWG5GTHBValIyZUVGcHlKbkhlU1YtaElSdG9qZlBseGxDUnI4SThiMg?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Focuses on hidden macOS interface elements and says both features remain in testing."
+    }
+  ],
+  "url": "https://cryptobriefing.com/grok-bot-collaborative-projects-feature/",
+  "published_at": "2026-12-11T14:49:32+00:00",
+  "image_url": "https://www.testingcatalog.com/assets/images/google_preferred_source_badge_dark_en@2x.png?v=OCDDx5x1rWNW823p",
+  "image_source_url": "https://www.testingcatalog.com/assets/images/google_preferred_source_badge_dark_en@2x.png?v=OCDDx5x1rWNW823p",
+  "image_credit": "TestingCatalog AI News",
+  "word_count": 286,
+  "generated_at": "2026-12-11T17:02:28.403265+00:00",
+  "updated_at": "2026-12-11T17:02:28.403265+00:00",
+  "coverage": {
+    "outlet_count": 2,
+    "rated_count": 0,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0,
+      "Unrated": 2
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 0,
+      "Lean Right": 0,
+      "Right": 0
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 0,
+      "Right-leaning": 0
+    },
+    "covered_most_by": "",
+    "outlet_lean": "Unrated",
+    "outlet_lean_score": 0.0,
+    "top_outlets": [
+      {
+        "publisher": "Crypto Briefing",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "TestingCatalog AI News",
+        "lean": "Unrated"
+      }
+    ],
+    "headline": "2 outlets are covering this; none are in the lean table yet."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Unrated",
+    "tone_toward_musk": "Neutral",
+    "confidence": "Medium",
+    "framing_note": "Both outlets rely on the same TestingCatalog report and present nearly identical facts. Crypto Briefing frames the change as a shift toward a shared team workspace, while TestingCatalog AI News emphasizes the macOS interface details; neither shows political slant.",
+    "loaded_language": [
+      "shift from a personal assistant toward a shared team workspace",
+      "reportedly adding shared projects for teams"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Crypto Briefing",
+        "tone": "Neutral",
+        "note": "Frames the unreleased feature as a move from personal assistant to team workspace, citing TestingCatalog."
+      },
+      {
+        "publisher": "TestingCatalog AI News",
+        "tone": "Neutral",
+        "note": "Focuses on hidden macOS interface elements and says both features remain in testing."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 64.2,
+  "article_path": "data/articles/5936f4c2a2d3242d.json",
+  "image_checked_at": "2026-12-11T17:02:30.961433+00:00"
+}
