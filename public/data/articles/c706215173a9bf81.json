@@ -1,59 +1,107 @@
 {
   "id": "c706215173a9bf81",
-  "title": "Texas Awards Neuralink $5.8 Million Grant for Del Valle Semiconductor Facility",
-  "dek": "The state grant supports a new advanced manufacturing and semiconductor R&D facility expected to create 50 jobs and draw over $100 million in investment.",
-  "summary": "Texas has awarded Neuralink a $5,842,037 grant from the Texas Semiconductor Innovation Fund to build a new advanced manufacturing and semiconductor research facility in Del Valle. Governor Greg Abbott announced the award, which is tied to more than $100 million in capital investment and 50 expected new jobs. The facility will support Neuralink's implantable brain-computer interface technology.",
+  "title": "Neuralink Awarded $5.8 Million Texas Grant for Del Valle Chip Facility",
+  "dek": "The brain-computer interface company plans a $100 million-plus manufacturing and research site near Austin, expected to create 50 jobs.",
+  "summary": "Neuralink has received a $5,842,037 grant from the Texas Semiconductor Innovation Fund to build an advanced semiconductor manufacturing and research facility in Del Valle, Texas. The project involves more than $100 million in capital investment and is expected to create 50 jobs. Texas Gov. Greg Abbott announced the award.",
   "category": "Other",
   "confidence": "Corroborated",
-  "importance_score": 65,
-  "corroboration_note": "All four outlets confirm the $5,842,037 TSIF grant, the Del Valle location, the 50-job estimate, and the $100 million-plus investment figure. They also agree Gov. Greg Abbott announced the award. Construction timing, specific products, and whether the full investment is committed remain unspecified.",
-  "why_it_matters": "The grant signals state backing for Neuralink's hardware manufacturing ambitions and could expand Texas's semiconductor workforce while advancing brain-computer interface device production.",
+  "importance_score": 52,
+  "corroboration_note": "Outlets agree on the core facts: a roughly $5.8 million Texas grant, a $100 million-plus investment, 50 jobs, and a Del Valle location tied to Gov. Greg Abbott’s announcement. What is uncertain is the exact announcement date across reports, the disbursement schedule, and the meaning of one outlet’s passing reference to a Mississippi data center, which appears in no other supplied report.",
+  "why_it_matters": "The grant signals state support for Neuralink’s hardware manufacturing ambitions and adds a semiconductor production site near Austin. It also ties the brain-implant company more directly to Texas’s economic-development and semiconductor initiatives.",
   "sections": [
     {
-      "heading": "Grant Awarded for Del Valle Facility",
+      "heading": "Grant Details and Facility Plans",
       "paragraphs": [
-        "Texas is directing a $5,842,037 grant from the Texas Semiconductor Innovation Fund to Neuralink for a new advanced manufacturing and semiconductor research and development facility in Del Valle. Governor Greg Abbott announced the award, which supports a project representing more than $100 million in capital investment and is expected to create 50 new jobs."
+        "Neuralink, Elon Musk’s brain-computer interface company, has been awarded $5,842,037 from the Texas Semiconductor Innovation Fund. The money will help fund a new advanced manufacturing and semiconductor research and development facility in Del Valle, a community southeast of Austin. The company plans to invest more than $100 million in the project and expects to create 50 new jobs at the site."
       ]
     },
     {
-      "heading": "Neuralink's Technology Focus",
+      "heading": "Official Announcement",
       "paragraphs": [
-        "Neuralink develops implantable brain-computer interface technology that uses semiconductors to record, decode, and transmit neural signals between the human brain and computers. The Del Valle facility will expand the company's semiconductor-related research and manufacturing capabilities to support the advancement of implantable BCI devices."
+        "Texas Gov. Greg Abbott announced the grant, with reporting indicating the award was made on Dec. 10. Multiple local and business outlets published the news on Dec. 11, citing Texas Border Business and the Austin Business Journal. The grant is framed as part of the state’s broader semiconductor and advanced-manufacturing push."
       ]
     },
     {
-      "heading": "State Framing of the Investment",
+      "heading": "Coverage Variations",
       "paragraphs": [
-        "Abbott characterized the investment as part of Texas's role in advancing human achievement and said it has the potential to create a life-changing impact for all of humanity by helping restore patients' speech, vision, and movement. He also described the state as offering pioneers and innovators unmatched opportunities to rapidly scale new technologies."
+        "Most reports carry nearly identical facts about the grant amount, investment, jobs, and location. One outlet, Billionaires.Africa, describes Musk as “the world’s richest person” and adds a brief, unexplained reference to him walling off a Mississippi data center. Several other outlets provided only headlines with no article text, so their additional detail cannot be verified from the supplied material."
       ]
     },
     {
-      "heading": "What the Reports Agree On",
+      "heading": "What Is Not Yet Clear",
       "paragraphs": [
-        "The four outlets are consistent on the grant amount, recipient, location, job estimate, and investment figure. Texas Border Business is the only one that includes Abbott's fuller remarks about Neuralink's mission. The Business Journals frames the story around Elon Musk in its headline, while Community Impact and KLBJ-AM present the news as a straightforward state economic development announcement."
-      ]
-    },
-    {
-      "heading": "Details Not Yet Reported",
-      "paragraphs": [
-        "The reports do not specify a timeline for construction or opening of the Del Valle facility, nor do they detail which specific Neuralink products will be manufactured there. It is also unclear whether the full $100 million in capital investment has already been committed or represents a projected total."
+        "The supplied reports do not specify when construction will begin, when the facility is expected to open, or how the grant funds will be disbursed. They also do not detail what types of chips Neuralink intends to produce or how the Del Valle site will integrate with its existing operations. The Mississippi data-center mention in one report lacks supporting context in the excerpt provided."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Texas awards Neuralink $5,842,037 semiconductor grant",
-    "Del Valle facility expected to create 50 jobs",
-    "Project represents more than $100 million in capital investment",
-    "Grant supports Neuralink's brain-computer interface technology",
-    "Governor Greg Abbott announced the award"
+    "$5,842,037 grant from the Texas Semiconductor Innovation Fund",
+    "$100 million-plus capital investment planned for Del Valle facility",
+    "50 new jobs expected at the Austin-area site",
+    "Advanced manufacturing and semiconductor R&D facility announced by Gov. Greg Abbott"
   ],
   "what_to_watch": [
-    "Construction timeline and hiring for the Del Valle facility",
-    "Whether Neuralink begins semiconductor production for BCI devices",
-    "Any additional state or federal funding for the project"
+    "Construction timeline and opening date for the Del Valle facility",
+    "Disbursement and oversight of the state grant funds",
+    "Neuralink’s hiring progress toward the 50 promised jobs"
   ],
   "sources": [
+    {
+      "url": "https://ceoeconomy.com/article/neuralink-wins-5-8-million-texas-grant-for-100-million-del-valle-chip",
+      "publisher": "CEO Economy",
+      "domain": "ceoeconomy.com",
+      "lean": "Unrated",
+      "title": "Neuralink wins $5.8 million Texas grant for $100 million Del Valle chip facility",
+      "published_at": "2026-12-11T22:25:31+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTFRsd0VLNEttMGJxWmpNSWVDWUwtWDNKZGFoRHVXdjY5N05vSHlCOFFobWpIdnAwS1ZRelpCaTNMMGVMOUFJdWZGUGFsLTVUODJna044Z1pzTEItYlBENzdrNV9XSEhUYVpRT2dDVXFtNVpER0REa2dLV0VGX3VXc1VxUTR1UVBxSldvTDNKdWxvaEE3M3N6OWxFSUd1TFZFN3c?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward report on grant amount, jobs, and Del Valle facility."
+    },
+    {
+      "url": "https://www.billionaires.africa/2026/12/11/worlds-richest-man-elon-musks-neuralink-gets-5-8-million-texas-chip-grant/",
+      "publisher": "Billionaires.Africa",
+      "domain": "billionaires.africa",
+      "lean": "Unrated",
+      "title": "World's richest man Elon Musk's Neuralink gets $5.8 million Texas chip grant",
+      "published_at": "2026-12-11T21:49:46+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzdqQzVRQzV4cHJ2UXp1WW05REttMEo0aTgzWXlVOHR6aVh4dGhGSkQzZWVxbmQ0eUdhTllFWkozSm1Lb2xDSVpURVFPYm9IUjl0NDVvdExpTnhIbk1GbkpVazcweklfQmNWR01vd2lTUWlYWGw2ZkU5c3FRRy1SZWNqelFsSnVOVl9kRkM3Y0Y0RXlPbEpzT0MyTVNIYV85SndkYmxEMVgwNDB2LVFjYXpGUTR2REEx?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Calls Musk “world’s richest person” and adds unexplained Mississippi data-center reference."
+    },
+    {
+      "url": "https://www.statesman.com/business/article/neuralink-texas-grant-del-valle-facility-22575010.php",
+      "publisher": "Austin American-Statesman",
+      "domain": "statesman.com",
+      "lean": "Unrated",
+      "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility",
+      "published_at": "2026-12-11T21:39:23+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzJHaGR5VUhGZG1DbUJwMFp4cF9PQmcwT3k3UENSaDF2MUI2OUZhRXRCZWFCSUgyYmQzeE90Z0ZJZTlSMHVPM0w1SXJPQmRpSUxHb09LOXFleUdVR0tIYUQtUy0yN3gzUkprNkExSHAydklZeXhua05wNU5BOTcxV0RYZnR4NXVwWUJwQVYzV3NlZjYxUllqd2F5SUU?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline states grant and facility facts without commentary."
+    },
+    {
+      "url": "https://www.connectcre.com/stories/neuralink-eyeing-del-valle-manufacturing-facility/",
+      "publisher": "Connect CRE",
+      "domain": "connectcre.com",
+      "lean": "Unrated",
+      "title": "Neuralink Eyeing Del Valle Manufacturing Facility",
+      "published_at": "2026-12-11T19:01:13+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVNMbi0xcXd1NENVRnRiRmNMVGNLcXBvcHc3MFJobmx3WXRjUXV2bU82MGNxazROOTUyYVU3czhzdmFibi1Rekc3RWJINUw5cTBrdVpRbGNMbEoxQ2Fqc1MteHBUS0l2a0JCVGJKTHVPVHNSQkdMRWw5UExPV25qeDhzaGdRVjdJdUpiOEpB?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Real-estate trade framing focused on grant and capital investment."
+    },
+    {
+      "url": "https://txktoday.com/news/abbott-announces-up-to-345-million-for-advanced-nuclear-projects-5-8-million-chip-grant-to-neuralink/",
+      "publisher": "Texarkana Today",
+      "domain": "txktoday.com",
+      "lean": "Unrated",
+      "title": "Abbott announces up to $345 million for advanced nuclear projects, $5.8 million chip grant to Neuralink",
+      "published_at": "2026-12-11T14:57:56+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWVA4VzUyWTg5ZElRYWI0azlZNC1USlRPVUNxZkpDa1BXRVVQcTBPQ3ozRkxMRzVndFY2TE1UUzRuM0RSVWg1ODBoZXk1c0NTNUQ0UXJOZ3NhWThVMDRhRzY0cWxiTkhldm5nLXBfQlI0TXVGdjhJV0w0dFVxeG10Q3ByekpkMmJ2eVhNODJxTTU1RzY2ZzNjWkFXLTlJc1FfaXlMZ0lUdDVZdjQ2ZFZqdUFqaXl1RzJqSGxmajVScTZHVExDZkE?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Bundles Neuralink grant with separate nuclear funding announcement."
+    },
     {
       "url": "https://communityimpact.com/east-austin/business/texas-awards-neuralink-nearly-6m-grant-for-del-valle-semiconductor-facility/",
       "publisher": "Community Impact",
@@ -63,7 +111,18 @@
       "published_at": "2026-12-11T04:19:18+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTmYyTmtKWmtKZTVhMVBSWmRHWURVdFEzcjNfX04tVlY2djFuYlZXam5wNFJBYnVjM2hSUG5XSHN3M1VnRjJOaXhrMm1QMGVKZkxHX04xOTYyaG9qU1I2UUctbXFXNlJQVjcxTHhiVXRyQkdXWlAtUF9WYTdPaG5LWERoRDE5bXZmOXV0dWZ5YjdNOGJUT2xNSDJMS0xaN1l0eXRNWVE2Sm1iOFZHVml2WTVST29zMlJsbkpoOUtNRHZJeUU?oc=5",
       "tone": "Neutral",
-      "framing_note": "Straight report of grant amount, recipient, and Del Valle location."
+      "framing_note": "Local headline focuses on grant amount and Del Valle semiconductor facility."
+    },
+    {
+      "url": "https://teslanorth.com/2026/12/10/neuralink-texas-chip-grant-del-valle/",
+      "publisher": "TeslaNorth.com",
+      "domain": "teslanorth.com",
+      "lean": "Unrated",
+      "title": "Neuralink Gets $5.84M From Texas for New Chip Facility",
+      "published_at": "2026-12-10T20:05:29+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90VFpkWTdWMV9KWm1ERmlhY3VycjBpNkVtV3E3bC1KeWdZMUdkS3BydTdGSWJLTjBOblN5eDBZNE5UWTdwYmpkZW10aWRkT3pYQ3JacW92aktVUU5aLTlRV2E0bjJVRk1NZk0ya2I2N0lWSDRYcGNFTFBSVQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Factual headline on Neuralink grant despite Tesla-focused outlet name."
     },
     {
       "url": "https://www.bizjournals.com/austin/news/2026/12/10/neuralink-texas-semiconductor-elon-musk-del-valle.html",
@@ -74,41 +133,19 @@
       "published_at": "2026-12-10T19:53:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmQ5RkN6bWdMNHI0eWNLSi1hcS1PVnVSdW9hNWNNZS10SDFlY3E0SnkxV210ZXE0VURRbldMdG95N2ZVbDNfUXl3dkZER3B3UGdOc0E5Z3N3MEczN3dqd1pnQklJZ2RwQmFoUDdoODRxRElDR1RBR3JkVHpIZFdhYmFEaTlkcVhkVVlueGd0QlJ4Ukh3Z1M5S1kxT2djcW1yeXdCWVRSU3I?oc=5",
       "tone": "Neutral",
-      "framing_note": "Headline links grant to Elon Musk but no body text provided."
-    },
-    {
-      "url": "https://texasborderbusiness.com/neuralink-awarded-5-8-million-texas-semiconductor-innovation-fund-grant/",
-      "publisher": "Texas Border Business",
-      "domain": "texasborderbusiness.com",
-      "lean": "Unrated",
-      "title": "Neuralink Awarded $5.8 Million Texas Semiconductor Innovation Fund Grant",
-      "published_at": "2026-12-10T17:54:16+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFNvSHFoWWEzZ2lPUTNZRjl5V1dzb0NaeU9xQ1Y3SWhPeUIyU0FTZk1yQ3JablZxd2M2QkxkeGdiazRvZGw0ZTNNSnVORGw3OGRjWDFCOEZkTl9lRWVrS01WSlZURGc1azl6ekpocjJ4SmxubjBMQ2FYSkVIWUxxdUhMZ3V1MEFiaU8wUlpaMjlERGlocEhxaUlWN1ZVVjRuRjZUVVdkRQ?oc=5",
-      "tone": "Favorable",
-      "framing_note": "Includes Gov. Abbott's positive quotes about Neuralink restoring speech, vision, and movement."
-    },
-    {
-      "url": "https://www.newsradioklbj.com/austinlocalnews/neuralink-receives-5-8-million-grant-for-del-valle-facility/",
-      "publisher": "KLBJ-AM - Austin, TX",
-      "domain": "newsradioklbj.com",
-      "lean": "Unrated",
-      "title": "Neuralink Receives $5.8 Million Grant for Del Valle Facility",
-      "published_at": "2026-12-10T16:51:45+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWpTTldKNWRGdGlwRnFBZmJubjdmWFNDR0Z3ejR3UkFfOG1MVmhPNUVZUlZnR0VnT09QcTB5Y3A4c2dKZGhBT3RyQm5BREV6Um1fZl9pUFUza0VVX29faXp3ZE1Yei1pd1dELUVOSTNfNnh3bm84SVpPWDRMQzVZSnVuRTJHbTJIR01KQlFIdWhZRkdKMnJhQXJreEl2aU55WEFiRVZ3TUpjdw?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Concise factual report on funding, jobs, and investment."
+      "framing_note": "Standard business headline on grant for $100M Del Valle facility."
     }
   ],
-  "url": "https://communityimpact.com/east-austin/business/texas-awards-neuralink-nearly-6m-grant-for-del-valle-semiconductor-facility/",
-  "published_at": "2026-12-10T17:54:16+00:00",
-  "image_url": "https://texasborderbusiness.com/wp-content/uploads/2025/06/Texas-Southmost-College-2026-12-TBB-25-Plus-Open-Registration-DIGITAL-scaled.jpg",
-  "image_source_url": "https://texasborderbusiness.com/wp-content/uploads/2025/06/Texas-Southmost-College-2026-12-TBB-25-Plus-Open-Registration-DIGITAL-scaled.jpg",
-  "image_credit": "Texas Border Business",
-  "word_count": 259,
-  "generated_at": "2026-12-11T05:02:55.348354+00:00",
-  "updated_at": "2026-12-11T05:02:55.348354+00:00",
+  "url": "https://ceoeconomy.com/article/neuralink-wins-5-8-million-texas-grant-for-100-million-del-valle-chip",
+  "published_at": "2026-12-11T21:49:46+00:00",
+  "image_url": "assets/news/c706215173a9bf81.webp",
+  "image_source_url": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/12/Elon-Musk-3-7.PNG",
+  "image_credit": "Billionaires.Africa",
+  "word_count": 238,
+  "generated_at": "2026-12-12T05:02:08.764334+00:00",
+  "updated_at": "2026-12-12T05:02:08.764334+00:00",
   "coverage": {
-    "outlet_count": 4,
+    "outlet_count": 8,
     "rated_count": 0,
     "lean_counts": {
       "Left": 0,
@@ -116,7 +153,7 @@
       "Center": 0,
       "Lean Right": 0,
       "Right": 0,
-      "Unrated": 4
+      "Unrated": 8
     },
     "lean_percents": {
       "Left": 0,
@@ -135,23 +172,39 @@
     "outlet_lean_score": 0.0,
     "top_outlets": [
       {
+        "publisher": "CEO Economy",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Billionaires.Africa",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Austin American-Statesman",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Connect CRE",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Texarkana Today",
+        "lean": "Unrated"
+      },
+      {
         "publisher": "Community Impact",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "TeslaNorth.com",
         "lean": "Unrated"
       },
       {
         "publisher": "The Business Journals",
         "lean": "Unrated"
-      },
-      {
-        "publisher": "Texas Border Business",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "KLBJ-AM - Austin, TX",
-        "lean": "Unrated"
       }
     ],
-    "headline": "4 outlets are covering this; none are in the lean table yet."
+    "headline": "8 outlets are covering this; none are in the lean table yet."
   },
   "bias": {
     "overall_lean": "Center",
@@ -159,33 +212,51 @@
     "outlet_lean": "Unrated",
     "tone_toward_musk": "Neutral",
     "confidence": "High",
-    "framing_note": "Coverage is largely wire-style and consistent across outlets. Texas Border Business includes promotional language from Gov. Abbott about Neuralink's potential to change humanity, while the other outlets stick to basic grant facts; no outlet is hostile.",
+    "framing_note": "Most outlets use near-identical wire-style headlines and focus on the grant amount, jobs, and location. Billionaires.Africa adds a personality-driven frame by calling Musk “the world’s richest person” and including an unexplained reference to a Mississippi data center, but the underlying facts remain consistent across sources.",
     "loaded_language": [
-      "life-changing impact for all of humanity",
-      "unmatched opportunities",
-      "pioneers and innovators",
-      "Elon Musk's Neuralink"
+      "World's richest man",
+      "walls off a Mississippi data center"
     ],
     "outlet_framing": [
       {
+        "publisher": "CEO Economy",
+        "tone": "Neutral",
+        "note": "Straightforward report on grant amount, jobs, and Del Valle facility."
+      },
+      {
+        "publisher": "Billionaires.Africa",
+        "tone": "Neutral",
+        "note": "Calls Musk “world’s richest person” and adds unexplained Mississippi data-center reference."
+      },
+      {
+        "publisher": "Austin American-Statesman",
+        "tone": "Neutral",
+        "note": "Headline states grant and facility facts without commentary."
+      },
+      {
+        "publisher": "Connect CRE",
+        "tone": "Neutral",
+        "note": "Real-estate trade framing focused on grant and capital investment."
+      },
+      {
+        "publisher": "Texarkana Today",
+        "tone": "Neutral",
+        "note": "Bundles Neuralink grant with separate nuclear funding announcement."
+      },
+      {
         "publisher": "Community Impact",
         "tone": "Neutral",
-        "note": "Straight report of grant amount, recipient, and Del Valle location."
+        "note": "Local headline focuses on grant amount and Del Valle semiconductor facility."
+      },
+      {
+        "publisher": "TeslaNorth.com",
+        "tone": "Neutral",
+        "note": "Factual headline on Neuralink grant despite Tesla-focused outlet name."
       },
       {
         "publisher": "The Business Journals",
         "tone": "Neutral",
-        "note": "Headline links grant to Elon Musk but no body text provided."
-      },
-      {
-        "publisher": "Texas Border Business",
-        "tone": "Favorable",
-        "note": "Includes Gov. Abbott's positive quotes about Neuralink restoring speech, vision, and movement."
-      },
-      {
-        "publisher": "KLBJ-AM - Austin, TX",
-        "tone": "Neutral",
-        "note": "Concise factual report on funding, jobs, and investment."
+        "note": "Standard business headline on grant for $100M Del Valle facility."
       }
     ],
     "method": "ai",
@@ -193,7 +264,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 76.96,
-  "article_path": "data/articles/c706215173a9bf81.json",
-  "image_checked_at": "2026-12-11T05:02:56.460489+00:00"
+  "rank_score": 89.82,
+  "article_path": "data/articles/c706215173a9bf81.json"
 }

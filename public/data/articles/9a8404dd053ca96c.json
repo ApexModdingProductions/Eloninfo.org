@@ -1,0 +1,169 @@
+{
+  "id": "9a8404dd053ca96c",
+  "title": "Bill Gates Denies Feud With Elon Musk, Objects to USAID Cuts",
+  "dek": "Gates denies a personal feud with Musk while challenging his push to cut USAID funding under DOGE.",
+  "summary": "Bill Gates told CNBC that there is no feud between him and Elon Musk, though he objected to Musk’s efforts to downsize USAID under DOGE. Gates said he is open to discussing the matter with Musk. The disagreement has drawn contrasting headlines, with Forbes describing an escalating spat.",
+  "category": "Other",
+  "confidence": "Corroborated",
+  "importance_score": 65,
+  "corroboration_note": "All three outlets confirm Gates appeared on CNBC and denied a feud with Musk. Breitbart and CNBC agree Gates objected to USAID downsizing under DOGE. Whether Musk called Gates an “evil liar” is uncertain because that claim appears only in the Forbes headline, with no supporting article text in the supplied reports.",
+  "why_it_matters": "The dispute pits two of the world’s wealthiest tech figures against each other over U.S. foreign aid and federal spending cuts, with potential implications for USAID’s future under DOGE.",
+  "sections": [
+    {
+      "heading": "Gates Denies Feud, Offers to Talk",
+      "paragraphs": [
+        "Bill Gates appeared on CNBC’s “Squawk Box” on Friday and said there is no feud between him and Elon Musk. Gates added that he would be open to a discussion with Musk, even as he disagreed with him on a specific policy issue.",
+        "CNBC co-host Andrew Ross Sorkin introduced the topic by describing an ongoing feud and noting that Musk has been critical of Gates recently."
+      ]
+    },
+    {
+      "heading": "USAID Reduction Drives the Disagreement",
+      "paragraphs": [
+        "Gates said he objected to Musk’s efforts to downsize the U.S. Agency for International Development under DOGE, the Department of Government Efficiency. The Microsoft founder did not detail the specific cuts in the supplied excerpts.",
+        "Musk has been a vocal public critic of USAID, while Gates has defended the agency’s role in global health and development. The exchange highlights a broader split over how far the federal government should reduce foreign aid spending."
+      ]
+    },
+    {
+      "heading": "Outlets Frame the Story Differently",
+      "paragraphs": [
+        "CNBC’s headline declared “There's no feud,” centering Gates’ denial. Breitbart’s headline paired that denial with a focus on Gates questioning Musk’s USAID reduction.",
+        "Forbes framed the conflict as an escalation, headlining that Musk called Gates an “evil liar” as the USAID spat escalates. Because the supplied Forbes report contains no article text, that characterization rests on the headline alone and is not corroborated by the other excerpts."
+      ]
+    }
+  ],
+  "timeline": [],
+  "key_points": [
+    "Gates denied a feud with Musk during a CNBC “Squawk Box” appearance",
+    "Gates said he is open to discussing their differences with Musk",
+    "Gates objected to Musk’s efforts to downsize USAID under DOGE",
+    "CNBC’s Andrew Ross Sorkin described an ongoing feud and cited Musk’s criticism of Gates",
+    "Forbes headlined that Musk called Gates an “evil liar” as the USAID spat escalates"
+  ],
+  "what_to_watch": [
+    "Whether Gates and Musk follow through on a discussion",
+    "Further USAID policy changes under DOGE",
+    "Additional public comments from either Musk or Gates"
+  ],
+  "sources": [
+    {
+      "url": "https://www.breitbart.com/politics/2026/12/11/bill-gates-says-no-feud-with-elon-musk-question-his-usaid-reduction/",
+      "publisher": "Breitbart",
+      "domain": "breitbart.com",
+      "lean": "Right",
+      "title": "Bill Gates Says ‘No Feud’ with Elon Musk, Question His USAID Reduction",
+      "published_at": "2026-12-11T17:22:30+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFo1QlpIWTlia1BLeWNUV2FrMi00WWdqX2ZvRENWTmthSFVyYV9yU3RfS2Ffc2ZZemc0T0t4ZktKS2cxdUMtek1jdWJVMVloMHFVa1pkVEljM3VCYk04SEQ5bEVmZjU4TnpneG52TXJLdnA0bzFVTU1MRnlqeXFrZEU2ZHdvU2dJbXZjUFd6Q2lWajIyaTFnSThVMDNfaWktS0djT0g5bkY5WlR6NG5MUkRCWHE?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reports Gates’ denial and his objection to Musk’s USAID position without editorializing."
+    },
+    {
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/11/elon-musk-calls-bill-gates-an-evil-liar-after-he-slammed-musks-usaid-cuts/",
+      "publisher": "Forbes",
+      "domain": "forbes.com",
+      "lean": "Center",
+      "title": "Musk Says Bill Gates Is An ‘Evil Liar’ As USAID Spat Escalates",
+      "published_at": "2026-12-11T16:40:32+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVdIYXdkWWVJLThrVzUwRnlEVHJMUGNaRWFwTDhTVjRVRk9FWVJod1BITWw2VS00UjhsRDRLcG12RkpfQ3B4b0djZ3R4NUFLWFpNX002S1BYdmN5U1NxLWhMM2pZQkpIOEpvZXZvdWhrbUlmZVFZTE9ZSU41T2ltalJjYzlkOXFFd2UwMEZCMFllV3RmQmJhd2VHTzZLSms0N0U4VjJlM0x2bDRidnItWmdkUkdxVmozUXRaNVBpWFo1alZU?oc=5",
+      "tone": "Critical",
+      "framing_note": "Headline calls Musk’s remark an “evil liar” comment and frames the USAID dispute as an escalating spat."
+    },
+    {
+      "url": "https://www.cnbc.com/video/2026/12/11/microsoft-founder-bill-gates-on-elon-musk-theres-no-feud.html",
+      "publisher": "CNBC",
+      "domain": "cnbc.com",
+      "lean": "Center",
+      "title": "Microsoft founder Bill Gates on Elon Musk: There's no feud",
+      "published_at": "2026-12-11T14:14:00+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORUpxRmI4Tk80enlsSG8zelNyUDQzblVvaHp6SjhGS1l3YnR3OGJUTkVDSFJRZi1KR25FOG1qV0JVTlEzOWJMNnh3SU42X0QzZDI3MW1PQXNMaEpoVkVvNVY1LU1WdFZBNDc0b09nRGdBT1VtUmZYV1liWS1KU18taklFODgwd05TTHhtVVZHYm1oQy1wenpES1N3YmUyLWEy?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Straightforward interview coverage headlined “There's no feud,” focusing on Gates’ statements."
+    }
+  ],
+  "url": "https://www.breitbart.com/politics/2026/12/11/bill-gates-says-no-feud-with-elon-musk-question-his-usaid-reduction/",
+  "published_at": "2026-12-11T17:22:30+00:00",
+  "image_url": "assets/news/9a8404dd053ca96c.webp",
+  "image_source_url": "https://media.breitbart.com/media/2026/12/Gates12112026-640x335.jpg",
+  "image_credit": "Breitbart",
+  "word_count": 207,
+  "generated_at": "2026-12-12T05:02:08.768864+00:00",
+  "updated_at": "2026-12-12T05:02:08.768864+00:00",
+  "coverage": {
+    "outlet_count": 3,
+    "rated_count": 3,
+    "lean_counts": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 2,
+      "Lean Right": 0,
+      "Right": 1,
+      "Unrated": 0
+    },
+    "lean_percents": {
+      "Left": 0,
+      "Lean Left": 0,
+      "Center": 67,
+      "Lean Right": 0,
+      "Right": 33
+    },
+    "side_counts": {
+      "Left-leaning": 0,
+      "Center": 2,
+      "Right-leaning": 1
+    },
+    "covered_most_by": "Center",
+    "outlet_lean": "Lean Right",
+    "outlet_lean_score": 0.67,
+    "top_outlets": [
+      {
+        "publisher": "Breitbart",
+        "lean": "Right"
+      },
+      {
+        "publisher": "Forbes",
+        "lean": "Center"
+      },
+      {
+        "publisher": "CNBC",
+        "lean": "Center"
+      }
+    ],
+    "headline": "Center outlets are covering this most (2 of 3 rated outlets)."
+  },
+  "bias": {
+    "overall_lean": "Center",
+    "lean_basis": "ai",
+    "outlet_lean": "Lean Right",
+    "tone_toward_musk": "Mixed",
+    "confidence": "Medium",
+    "framing_note": "CNBC and Breitbart largely mirror each other, leading with Gates’ denial and his objection to USAID cuts, while Forbes leads with Musk’s alleged insult and frames the story as an escalating personal spat. The factual core is consistent, but headline choices create different impressions of who is driving the conflict.",
+    "loaded_language": [
+      "Evil Liar",
+      "USAID Spat Escalates",
+      "ongoing feud",
+      "Question His USAID Reduction"
+    ],
+    "outlet_framing": [
+      {
+        "publisher": "Breitbart",
+        "tone": "Neutral",
+        "note": "Reports Gates’ denial and his objection to Musk’s USAID position without editorializing."
+      },
+      {
+        "publisher": "Forbes",
+        "tone": "Critical",
+        "note": "Headline calls Musk’s remark an “evil liar” comment and frames the USAID dispute as an escalating spat."
+      },
+      {
+        "publisher": "CNBC",
+        "tone": "Neutral",
+        "note": "Straightforward interview coverage headlined “There's no feud,” focusing on Gates’ statements."
+      }
+    ],
+    "method": "ai",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "analysis_method": "ai",
+  "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
+  "rank_score": 72.62,
+  "article_path": "data/articles/9a8404dd053ca96c.json"
+}

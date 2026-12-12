@@ -1,47 +1,69 @@
 {
   "id": "47235c08ceaa4c66",
-  "title": "Grok Bot App Now Available on Apple Watch",
-  "dek": "The official X Corp. app brings voice-based AI agent access to the wrist, requiring watchOS 26 or later.",
-  "summary": "Grok Bot has launched on Apple Watch following a December 10 App Store update. The official app supports voice calls with the bot, text and audio responses, and microphone controls on compatible watches running watchOS 26 or later.",
+  "title": "Grok Bot App Launches on Apple Watch",
+  "dek": "xAI's Grok Bot is now available on Apple Watch, letting users access the AI assistant from their wrist.",
+  "summary": "Grok Bot, xAI's AI assistant, has launched as an Apple Watch app, letting users interact with it by voice or text from their wrist. The app works on recent Apple Watch models running watchOS 26 or later and follows recent Apple Health integration to the iPhone app. Reports conflict over whether the developer is X Corp. or SpaceXSI.",
   "category": "xAI",
   "confidence": "Corroborated",
-  "importance_score": 40,
-  "corroboration_note": "All three outlets agree Grok Bot is now on Apple Watch with watchOS 26+ support and a voice-call interface. Gadgets & Wearables adds that it is the official X Corp. app and follows Apple Health integration; Appleosophy lists compatible models and compares it to Meta and Claude apps; 9to5Mac notes Apple Watch pricing. Uncertain or disputed: exact availability outside the U.S. App Store and whether xAI or X Corp. is the primary brand behind the app.",
-  "why_it_matters": "It extends xAI's Grok Bot AI agent to a major wearable platform shortly after Apple Health integration, signaling a push to put agent-based AI on the wrist.",
+  "importance_score": 45,
+  "corroboration_note": "All outlets agree that Grok Bot has launched on Apple Watch with voice and audio capabilities. They disagree on the developer identity—X Corp. versus SpaceXSI—and on whether the requirement is watchOS 26 or later or watchOS 26 or 27. The claim that it works without an iPhone is suggested by NDTV but not confirmed in the other excerpts.",
+  "why_it_matters": "The launch puts xAI's Grok assistant directly on users' wrists, competing with Siri and other AI apps on Apple Watch. It signals xAI's push into wearable AI, though actual usage remains unproven.",
   "sections": [
     {
-      "heading": "Launch and compatibility",
+      "heading": "Grok Bot arrives on Apple Watch",
       "paragraphs": [
-        "The official Grok Bot app is now available on Apple Watch, according to reports from Appleosophy, Gadgets & Wearables, and 9to5Mac. The app appeared in the U.S. App Store following a December 10 update and requires watchOS 26 or later. Compatible models include Apple Watch Series 6 through Series 11, Ultra 1 through Ultra 3, and SE 2 and SE 3. Appleosophy framed the release alongside recent Apple Watch launches from Meta's Muse and Claude, suggesting a broader wave of AI apps coming to the wrist. The reports do not specify availability outside the U.S. App Store."
+        "The Grok Bot AI assistant is now available as an Apple Watch app, allowing users to interact with the chatbot from their wrist without reaching for a paired iPhone. According to coverage, the app supports voice input through a call interface and can return answers by text or audio, with an option to mute the microphone during use. The release follows the recent addition of Apple Health integration to the iPhone app and places Grok alongside other AI assistants, including Meta's Muse and Claude, that have come to the wearable."
       ]
     },
     {
-      "heading": "Features and controls",
+      "heading": "Device requirements and compatibility",
       "paragraphs": [
-        "Users can initiate a voice call with the bot from the watch and receive answers as text or audio. The interface includes a call button, settings, and a display for the bot's responses, with options to mute the microphone or end the call directly from the wrist. Gadgets & Wearables noted the watch support arrived days after Grok Bot added Apple Health data access on the iPhone, while 9to5Mac noted that Apple Watch models currently start from $199."
+        "The app requires a compatible Apple Watch running watchOS 26 or later, with one outlet specifying watchOS 26 or 27. Supported models reportedly include Apple Watch Series 6 through Series 11, Ultra 1 through Ultra 3, and SE 2 and SE 3. One report said the watchOS support was spotted in the U.S. App Store following a December 10 update to Grok Bot, after a December 7 social post teased the possibility."
       ]
     },
     {
-      "heading": "How it differs from Grok",
+      "heading": "Uncertainty over the developer",
       "paragraphs": [
-        "Gadgets & Wearables stressed that this is the official Grok Bot app, with X Corp. identified as the developer, rather than an independent app built around the xAI API. It is also distinct from the regular Grok chatbot because Grok Bot is designed around AI agents that can carry out work on a user's behalf. A December 7 post from developer Larsen Cundric on X had teased the possibility before the launch."
+        "Outlets disagree on who published the app. Gadgets & Wearables said the App Store listing identifies X Corp. as the developer, while Cult of Mac attributed the release to a developer called SpaceXSI. Gadgets & Wearables also stressed that this is the official Grok Bot app built around AI agents that can carry out work on a user's behalf, distinguishing it from the regular Grok chatbot and from third-party apps built around the xAI API."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "Official Grok Bot app by X Corp. now supports Apple Watch",
-    "Requires watchOS 26 or later; supports Series 6–11, Ultra 1–3, SE 2–3",
-    "Voice-call interface with text/audio responses and microphone mute",
-    "Launch follows Apple Health integration on iPhone and a December 7 tease",
-    "Distinct from regular Grok chatbot; built around AI agents"
+    "Grok Bot is now available on Apple Watch with voice input and text or audio responses.",
+    "The app requires watchOS 26 or later and supports recent Apple Watch Series, Ultra, and SE models.",
+    "It follows the recent addition of Apple Health integration to the iPhone app.",
+    "Gadgets & Wearables identifies X Corp. as the developer, while Cult of Mac names SpaceXSI.",
+    "Cult of Mac frames the app as a rival to Siri on the wrist."
   ],
   "what_to_watch": [
-    "Whether Grok Bot adds watchOS complications or deeper Health integration",
-    "App Store reviews and international availability beyond the U.S.",
-    "Competing AI assistants expanding to Apple Watch"
+    "Whether Grok Bot gains traction among Apple Watch owners or remains a niche AI tool.",
+    "Clarification of the app's developer and official relationship to X Corp. or xAI.",
+    "Apple's response to third-party AI assistants competing with Siri on watchOS."
   ],
   "sources": [
+    {
+      "url": "https://www.ndtvprofit.com/technology/grok-bot-comes-to-apple-watch-so-you-can-talk-to-ai-without-your-iphone-heres-how-12452013",
+      "publisher": "NDTV Profit",
+      "domain": "ndtvprofit.com",
+      "lean": "Unrated",
+      "title": "Grok Bot Comes To Apple Watch, So You Can Talk To AI Without Your iPhone; Here's How",
+      "published_at": "2026-12-11T17:38:43+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0JyRlJJSHVmSlJPVzRkRGxWdXJGTldKTGcya19ueFh0N1lZX2VFZnNheTI1LWdoYklKZElBcnpmN3luLVhLT2JsSGZuWXVZQ01ISFh2aVVSVmpDVkdzS1NrcG85VnFta2hOR3pSMV9QZTU4SUFXXzVVVDBhdnNkejNJNFhwbUpOS1BQY2dxUzhoSUdPNnBMR0dmRVZqci1weG5Fc0E0bXRaOWNIdV9hM21HTHRhVUR1c2pjNDFjbXd6SzE2VTFr?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Promotional headline frames the app as a way to use AI without an iPhone."
+    },
+    {
+      "url": "https://www.cultofmac.com/news/grok-bot-apple-watch-app",
+      "publisher": "Cult of Mac",
+      "domain": "cultofmac.com",
+      "lean": "Unrated",
+      "title": "Grok Bot lands on Apple Watch",
+      "published_at": "2026-12-11T02:13:57+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRUmJ1MGg0dXFKMWR2ZFFZd2RlTVBJaHMzXzJfWVZsY2FpYVpVWmZ2OENoSGh3UlZHdVpaa2poWU9rZjg5N29aWkgxX182cDN6VU85NUJnU00xQmNPRGtyOUU1WjhjZw?oc=5",
+      "tone": "Favorable",
+      "framing_note": "Frames Grok as a Siri rival and criticizes Siri as underperforming."
+    },
     {
       "url": "https://appleosophy.com/2026/12/10/grok-bot-launches-on-the-apple-watch/",
       "publisher": "Appleosophy",
@@ -51,7 +73,7 @@
       "published_at": "2026-12-11T00:00:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42MlFFTE92dWt4X0tTc3NzQW5YbU1famRjTjR3Z2JmeUFTMUZoX2FlMG12aFJLdXNYbnMwUjUxM0JQVTVLNlh0b2E2WENncWZHa3NVaXhvQkd0dXVNSk5QYTJ6TTI2NFVUc3ZCS1VibFBYb1dGQkZ3R3dNTnE?oc=5",
       "tone": "Neutral",
-      "framing_note": "Frames Grok Bot as part of a wave of AI apps making the Apple Watch more productive."
+      "framing_note": "Reports launch details and compatible watch models matter-of-factly."
     },
     {
       "url": "https://gadgetsandwearables.com/2026/12/10/grok-bot-apple-watch-app/",
@@ -62,7 +84,7 @@
       "published_at": "2026-12-10T22:09:54+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMmY4Y19zcURza3NsU0UtYzNDTy1rWWpUT1E2bVZKSmp3MVowVmFfSTNBRXluX1NlVFZGQWpZY190WXV4TGJaXzFYQTZLTlZNSm9sblFsUG1MT1JNdHNtOTlyLWhGcHZ3eVVqMURPRjJkb1Fnb1Zv?oc=5",
       "tone": "Neutral",
-      "framing_note": "Reports the official App Store listing and distinguishes Grok Bot from the regular Grok chatbot."
+      "framing_note": "Notes official App Store listing and distinguishes Grok Bot from the regular chatbot."
     },
     {
       "url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
@@ -73,19 +95,19 @@
       "published_at": "2026-12-10T21:01:00+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTdLb0VURVhSU3BJMDBxN3dZOXRPd2F3a3BWU2hVamw3Nk4tUWp2dDZiQTZia0xZN2RTeGhBNzBvb3JTUFNxajZxREpCclExQjlPRm5veGhYU0tqM3lBd3dQcWdsRy1oTjduR1ljUUYzQkRsVmI0eE5DaVh1eXR2TXdFTkUxZ1pIOEN1MFB3?oc=5",
       "tone": "Neutral",
-      "framing_note": "Describes the watch call interface and notes Apple Watch pricing from $199."
+      "framing_note": "Describes Apple Watch as getting smarter; no excerpt provided for deeper tone."
     }
   ],
-  "url": "https://appleosophy.com/2026/12/10/grok-bot-launches-on-the-apple-watch/",
+  "url": "https://www.ndtvprofit.com/technology/grok-bot-comes-to-apple-watch-so-you-can-talk-to-ai-without-your-iphone-heres-how-12452013",
   "published_at": "2026-12-10T22:09:54+00:00",
   "image_url": "https://gadgetsandwearables.com/wp-content/uploads/2026/07/Gadgets-Wearables-Retina-Logo-278x196-1.png.webp",
   "image_source_url": "https://gadgetsandwearables.com/wp-content/uploads/2026/07/Gadgets-Wearables-Retina-Logo-278x196-1.png.webp",
   "image_credit": "Gadgets & Wearables",
-  "word_count": 246,
-  "generated_at": "2026-12-11T05:02:55.353315+00:00",
-  "updated_at": "2026-12-11T05:02:55.353315+00:00",
+  "word_count": 236,
+  "generated_at": "2026-12-12T05:02:08.767085+00:00",
+  "updated_at": "2026-12-12T05:02:08.767085+00:00",
   "coverage": {
-    "outlet_count": 3,
+    "outlet_count": 5,
     "rated_count": 0,
     "lean_counts": {
       "Left": 0,
@@ -93,7 +115,7 @@
       "Center": 0,
       "Lean Right": 0,
       "Right": 0,
-      "Unrated": 3
+      "Unrated": 5
     },
     "lean_percents": {
       "Left": 0,
@@ -112,6 +134,14 @@
     "outlet_lean_score": 0.0,
     "top_outlets": [
       {
+        "publisher": "NDTV Profit",
+        "lean": "Unrated"
+      },
+      {
+        "publisher": "Cult of Mac",
+        "lean": "Unrated"
+      },
+      {
         "publisher": "Appleosophy",
         "lean": "Unrated"
       },
@@ -124,35 +154,46 @@
         "lean": "Unrated"
       }
     ],
-    "headline": "3 outlets are covering this; none are in the lean table yet."
+    "headline": "5 outlets are covering this; none are in the lean table yet."
   },
   "bias": {
     "overall_lean": "Center",
     "lean_basis": "ai",
     "outlet_lean": "Unrated",
     "tone_toward_musk": "Neutral",
-    "confidence": "High",
-    "framing_note": "The three headlines are near-identical consumer-tech product announcements with no political slant; all outlets treat the watch launch as routine news. Minor differences in emphasis—9to5Mac's \"keeps getting smarter,\" Appleosophy's \"more productive than ever,\" and Gadgets & Wearables' focus on the official X Corp. listing—do not amount to a meaningful ideological divide.",
+    "confidence": "Medium",
+    "framing_note": "Coverage is mostly product-focused and factual, with no evident political slant. Cult of Mac and NDTV use mildly promotional language by positioning Grok against Siri and highlighting iPhone-free use.",
     "loaded_language": [
-      "keeps getting smarter",
-      "more productive than ever",
-      "official Grok Bot app"
+      "Without Your iPhone",
+      "give Siri a run for its money",
+      "Siri AI continues to creak along",
+      "keeps getting smarter"
     ],
     "outlet_framing": [
       {
+        "publisher": "NDTV Profit",
+        "tone": "Favorable",
+        "note": "Promotional headline frames the app as a way to use AI without an iPhone."
+      },
+      {
+        "publisher": "Cult of Mac",
+        "tone": "Favorable",
+        "note": "Frames Grok as a Siri rival and criticizes Siri as underperforming."
+      },
+      {
         "publisher": "Appleosophy",
         "tone": "Neutral",
-        "note": "Frames Grok Bot as part of a wave of AI apps making the Apple Watch more productive."
+        "note": "Reports launch details and compatible watch models matter-of-factly."
       },
       {
         "publisher": "Gadgets & Wearables",
         "tone": "Neutral",
-        "note": "Reports the official App Store listing and distinguishes Grok Bot from the regular Grok chatbot."
+        "note": "Notes official App Store listing and distinguishes Grok Bot from the regular chatbot."
       },
       {
         "publisher": "9to5Mac",
         "tone": "Neutral",
-        "note": "Describes the watch call interface and notes Apple Watch pricing from $199."
+        "note": "Describes Apple Watch as getting smarter; no excerpt provided for deeper tone."
       }
     ],
     "method": "ai",
@@ -160,7 +201,7 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 64.66,
+  "rank_score": 61.28,
   "article_path": "data/articles/47235c08ceaa4c66.json",
-  "image_checked_at": "2026-12-11T05:02:56.365353+00:00"
+  "image_checked_at": "2026-12-12T05:02:10.654702+00:00"
 }
