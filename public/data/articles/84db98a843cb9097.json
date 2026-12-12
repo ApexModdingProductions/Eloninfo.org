@@ -1,47 +1,76 @@
 {
   "id": "84db98a843cb9097",
-  "title": "New York Times Sues Elon Musk’s AI Venture Over Grok Training Data",
-  "dek": "The newspaper alleges Grok was trained on its copyrighted articles without authorization, including paywalled material.",
-  "summary": "The New York Times has sued an Elon Musk-affiliated AI company over its Grok model, claiming the system was trained on the newspaper’s copyrighted journalism without permission. The lawsuit was filed in San Francisco federal court, though reports disagree on the defendant’s exact legal name.",
-  "category": "xAI",
+  "title": "Lawsuit Filed Against SpaceXSI Over Grok AI Training Data",
+  "dek": "A publisher alleges Elon Musk's company used copyrighted books and articles without permission to train its Grok chatbot, though reports conflict on who filed and where.",
+  "summary": "A federal lawsuit accuses SpaceXSI of training its Grok AI chatbot on copyrighted material without authorization. Reuters and TradingView name Skyhorse Publishing as the plaintiff, while CDR News names The New York Times and cites a San Francisco filing. The reports disagree on the filing date, court, and some case details.",
+  "category": "SpaceX",
   "confidence": "Corroborated",
-  "importance_score": 65,
-  "corroboration_note": "All three outlets agree the New York Times sued an Elon Musk-affiliated AI entity over Grok’s use of Times articles without authorization, including verbatim and paywalled content. What is uncertain is the defendant’s exact legal name—reported as SpaceXSI, SpaceX Super Intelligence LLC, or xAI—and only CDR supplies a filing date.",
-  "why_it_matters": "A major copyright test case for generative AI, pitting a leading news publisher against Musk’s AI operation and potentially setting precedent on verbatim reproduction of paywalled articles.",
+  "importance_score": 72,
+  "corroboration_note": "All three reports agree that a lawsuit was filed against SpaceXSI alleging Grok was trained on copyrighted material without authorization. They disagree on the plaintiff—Skyhorse Publishing versus The New York Times—the filing date, and the specific court. The identity of SpaceXSI is not explained in any of the reports.",
+  "why_it_matters": "The suit adds to mounting legal challenges over AI training data and could test whether using published books and articles to build large language models is copyright infringement or fair use.",
   "sections": [
     {
       "heading": "The Lawsuit",
       "paragraphs": [
-        "The New York Times has filed a federal lawsuit against an Elon Musk-affiliated AI company over its Grok model, alleging unauthorized use of the newspaper’s copyrighted content for AI training. CDR News reports the suit was filed in San Francisco federal court on Monday, December 7, and identifies the defendant as “SpaceXSI.” Mealey’s names the entity as SpaceX Super Intelligence LLC, while ExchangeWire describes it as Musk’s SpaceX AI unit or xAI. The differing names suggest uncertainty about the precise legal defendant."
+        "A lawsuit has been filed in federal court against SpaceXSI, which the reports identify as Elon Musk's company, over its AI chatbot Grok. The suit alleges that copyrighted written works were used to train Grok without the owners' authorization, raising a copyright infringement claim against the AI developer.",
+        "Reuters and TradingView report that independent book publisher Skyhorse Publishing filed the case in California federal court. CDR News, by contrast, identifies The New York Times as the plaintiff and says the lawsuit was filed in San Francisco federal court."
       ]
     },
     {
       "heading": "The Allegations",
       "paragraphs": [
-        "The Times claims Grok’s large language models were developed by “copying and using” its news articles, investigations, opinion pieces, reviews, and how-to guides without authorization. Mealey’s reports that the lawsuit alleges Grok can reproduce verbatim copies of articles, including paywalled material and content covered by terms of service that prohibit use in AI answers. None of the supplied excerpts include specific examples of Grok output, the number of articles allegedly copied, or the damages sought."
+        "The complaint alleges that Grok's large language models were developed by \"copying and using\" copyrighted material, including news articles, investigations, opinion pieces, reviews, how-to guides, and books. The plaintiff contends this use was unauthorized.",
+        "CDR News describes Grok as Elon Musk's \"controversial generative AI model\" and calls The New York Times an \"esteemed news organisation.\" Reuters and TradingView publish near-identical headlines and carry no additional characterization of the companies involved."
       ]
     },
     {
-      "heading": "How the Outlets Frame It",
+      "heading": "Conflicting Details",
       "paragraphs": [
-        "Coverage varies in emphasis and language. CDR News leads with the lawsuit and calls Grok Musk’s “controversial generative AI model,” saying the “esteemed news organisation has gone after” it. ExchangeWire tucks the item into a multi-topic digest headlined by Britain’s planned under-16 social-media age checks. Mealey’s presents it as the latest AI copyright lawsuit, though its visible excerpt is mostly paywall and privacy notice boilerplate rather than substantive reporting."
+        "The reports disagree on basic facts about the case. TradingView says the suit was filed on Friday, while CDR News states it was filed on Monday, December 7. None of the reports explain what SpaceXSI is, how it relates to Musk's other businesses, or what damages are being sought. The defendant is consistently named as SpaceXSI across all three reports, though the ticker NASDAQ:SPCX appears only in the TradingView snippet."
+      ]
+    },
+    {
+      "heading": "Broader Context",
+      "paragraphs": [
+        "The case fits into a wider wave of litigation in which publishers and authors challenge AI companies over the use of copyrighted text to train large language models. Because the reports name different plaintiffs and courts, it is unclear whether this is one lawsuit described inconsistently or two separate legal actions. No outlet reports a response from SpaceXSI or Musk."
       ]
     }
   ],
   "timeline": [],
   "key_points": [
-    "The New York Times sued an Elon Musk-affiliated AI company over Grok training data.",
-    "CDR News says the suit was filed in San Francisco federal court on Monday, December 7.",
-    "The Times alleges Grok copied its articles, investigations, opinion pieces, reviews, and how-to guides without authorization.",
-    "Mealey’s reports the suit claims Grok can reproduce verbatim copies of paywalled articles.",
-    "Reports disagree on the defendant’s name: SpaceXSI, SpaceX Super Intelligence LLC, or xAI."
+    "A publisher sued SpaceXSI in federal court over alleged unauthorized use of copyrighted material to train Grok.",
+    "Reuters and TradingView identify Skyhorse Publishing as the plaintiff; CDR News identifies The New York Times.",
+    "The complaint alleges Grok's large language models were built by copying and using copyrighted books and articles without permission.",
+    "Filing details conflict: TradingView says Friday in California federal court; CDR News says Monday, Dec. 7 in San Francisco federal court."
   ],
   "what_to_watch": [
-    "The defendant’s formal legal name and any response from xAI or SpaceX.",
-    "Whether the Times seeks an injunction, damages, or both.",
-    "Court filings showing specific examples of Grok output allegedly based on Times content."
+    "Whether SpaceXSI or Musk's representatives file a formal response to the complaint.",
+    "Whether other publishers or authors bring similar copyright claims against Grok.",
+    "How the court rules on fair-use defenses for AI training on copyrighted text."
   ],
   "sources": [
+    {
+      "url": "https://www.reuters.com/legal/legalindustry/book-publisher-sues-spacexsi-over-grok-ai-training-2026-12-11/",
+      "publisher": "Reuters",
+      "domain": "reuters.com",
+      "lean": "Center",
+      "title": "Book publisher sues SpaceXSI over Grok AI training",
+      "published_at": "2026-12-11T23:51:36+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjJSbWFvNm5NRzFkckRPeERBQjA5cTJYbWlGanVJbklSZEY0cGtIV0h3LXhkRDNNUVNoLTM3Mlhnc1VQUlh5bnhCN0NFdTFoU3dObGRxaXBrOXZ0VlUyR2l1d3ktQnRTUXhyVlU1bHlQY3BVNm9nX05tbHdYM3huRnZzY3d2cU5ZMmdvSzlrYTJ3bE9NUTQ1cjMwOHlpR3ZvU3JnR2tUaU5VUQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Headline-only wire report with no descriptive language beyond the lawsuit claim."
+    },
+    {
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0X1:0-book-publisher-sues-spacexsi-over-grok-ai-training/",
+      "publisher": "TradingView",
+      "domain": "tradingview.com",
+      "lean": "Unrated",
+      "title": "Book publisher sues SpaceXSI over Grok AI training",
+      "published_at": "2026-12-11T22:29:38+00:00",
+      "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1otY0NjSmJLSW1DOHBLVlQxU3hsQ0YtR0pFNHBWcTVRNWEwNGh3TDlZUHZoN1JiOFZXVG8zaFY2ZlBhZWVlZzlkTVkyVEM3M3V5ZjZIaGloUmIxLVE0dTFjZk5uOFI2MU1QTHNsVThORy1FQmpIVjc5MUt5Ym1neHZnOWl1UzNNeTJwTVRCVGZYMXRQOExWZzhXRHRFRVI2MzBLQ21ZbUtlYm5DelhaSk4yRFN6TXhXNjk0ZQ?oc=5",
+      "tone": "Neutral",
+      "framing_note": "Reposts wire copy identifying Skyhorse Publishing and California federal court without commentary."
+    },
     {
       "url": "https://www.cdr-news.com/categories/litigation/new-york-times-sues-spacexsi-over-grok-training-data/",
       "publisher": "CDR News",
@@ -51,88 +80,66 @@
       "published_at": "2026-12-11T16:38:41+00:00",
       "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkU4ODR6Z2c2Z2JRU1dnOUVGODZ3RW5Cd0Y4Q2xKTVBzM3lIQ3R5cVJMZmViT3FnMjcxVE9LVElQRjA3RkF6Z3ZreUl4WU5UUjNlWEh6TnpuWTlqaExENFB3YjB2VkNvQ0FZc1NhVVZPd3kzdWV6eFI4a1VxbTdRNEk2NDF5WlVKS0dfTkh0UzFaYWRIZEt1V2dtSmJTdy1Jb3c?oc=5",
       "tone": "Critical",
-      "framing_note": "Calls Grok controversial and says the esteemed Times has gone after Musk's model."
-    },
-    {
-      "url": "https://www.mealeys.com/mealeys/articles/2565540/new-york-times-sues-spacexsi-over-grok-s-use-of-news-articles",
-      "publisher": "Mealey's",
-      "domain": "mealeys.com",
-      "lean": "Unrated",
-      "title": "New York Times Sues SpaceXSI Over Grok’s Use Of News Articles",
-      "published_at": "2026-12-10T16:50:09+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXNFV3BTMDkzbzB3MVJ4RXN6d1duWmhCMEFZMXNseHZHU2JnY2RQNnZWeWpVbnZ1NjJqWWlxRXo1a1NBZXRncWR1djNQZzFnOFBJQnRSZGJ6RWdFNnJHNlNWaWl5ekxOb2g0b3ZmWWFiUlluY0h6WU5yYU50QVYxSTdaSkpoSXNrU29Vd0dORno2LWNDZmZqN0ZXaVl3SWUxa0pvcmFTMVNtZFhzdnZN0gFiQVVfeXFMT0VVekJ0Q05UWDExS1dwbVdyQ0p6UWIyVV91dHJ0eWR5UTNrbVlxYlNJbUpkNEY1SDNRcERuVjBWNW1yc2dDcmdDaWhTeksybHVzVWs1N19yWXRXWmJULVB0VUE?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Legal-trade framing on verbatim paywalled copies; excerpt is mostly subscription boilerplate."
-    },
-    {
-      "url": "https://www.exchangewire.com/blog/2026/12/10/digest-uk-plans-strict-age-checks-for-under-16-social-media-ban-new-york-times-sues-xai-over-grok/",
-      "publisher": "ExchangeWire",
-      "domain": "exchangewire.com",
-      "lean": "Unrated",
-      "title": "Digest: UK Plans Strict Age Checks for Under-16 Social Media Ban; New York Times Sues xAI Over Grok",
-      "published_at": "2026-12-10T09:06:22+00:00",
-      "google_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc1UxR2JjZEs5dC1KUnNqVUM5VTFINGVKeS1CQ0ZZTEZnMTZPMWpDWlNNcTZqVTJnZy03NEhHLUZ1MHdRZUVsYV8tNzFLZXBSejBxSjBMSHVCWEI4Y1dKd1cyNVBFYXQ0Z1lleGNhQVY1a3J0cmJPM1Q0RWhTRzFnSHg3MjFod1hxNlJlUzJiczJrVksxUUt3bkJtbER4ci05S2c5amNfSUR0VDFfMHlrNm93Ukx3Y1ZqeElVRkdFV1VGTzJPRUtPOVdkWHByeDNfOV9DeG04Z1NDT2s?oc=5",
-      "tone": "Neutral",
-      "framing_note": "Mentions the suit briefly in a digest dominated by UK social-media age-check rules."
+      "framing_note": "Calls Grok \"controversial\" and the Times \"esteemed\"; names NYT as plaintiff instead of Skyhorse."
     }
   ],
-  "url": "https://www.cdr-news.com/categories/litigation/new-york-times-sues-spacexsi-over-grok-training-data/",
-  "published_at": "2026-12-10T09:06:22+00:00",
+  "url": "https://www.reuters.com/legal/legalindustry/book-publisher-sues-spacexsi-over-grok-ai-training-2026-12-11/",
+  "published_at": "2026-12-11T16:38:41+00:00",
   "image_url": "assets/news/84db98a843cb9097.webp",
-  "image_source_url": "https://cdn.exchangewire.com/wp-content/uploads/2026/12/Gemini_Generated_Image_bh7h4cbh7h4cbh7h.jpeg",
-  "image_credit": "ExchangeWire",
-  "word_count": 226,
-  "generated_at": "2026-12-11T17:02:28.393657+00:00",
-  "updated_at": "2026-12-11T17:02:28.393657+00:00",
+  "image_source_url": "https://www.cdr-news.com/wp-content/uploads/2024/07/opening-salvos-fired-in-elon-musk-s-openai-lawsuit_0_vsAYkl0QgqzjYr074aLdUWvOoadh169Nw16hI1Hs-1.jpg",
+  "image_credit": "CDR News",
+  "word_count": 289,
+  "generated_at": "2026-12-12T17:01:39.724774+00:00",
+  "updated_at": "2026-12-12T17:01:39.724774+00:00",
   "coverage": {
     "outlet_count": 3,
-    "rated_count": 0,
+    "rated_count": 1,
     "lean_counts": {
       "Left": 0,
       "Lean Left": 0,
-      "Center": 0,
+      "Center": 1,
       "Lean Right": 0,
       "Right": 0,
-      "Unrated": 3
+      "Unrated": 2
     },
     "lean_percents": {
       "Left": 0,
       "Lean Left": 0,
-      "Center": 0,
+      "Center": 100,
       "Lean Right": 0,
       "Right": 0
     },
     "side_counts": {
       "Left-leaning": 0,
-      "Center": 0,
+      "Center": 1,
       "Right-leaning": 0
     },
-    "covered_most_by": "",
-    "outlet_lean": "Unrated",
+    "covered_most_by": "Center",
+    "outlet_lean": "Center",
     "outlet_lean_score": 0.0,
     "top_outlets": [
       {
+        "publisher": "Reuters",
+        "lean": "Center"
+      },
+      {
+        "publisher": "TradingView",
+        "lean": "Unrated"
+      },
+      {
         "publisher": "CDR News",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "Mealey's",
-        "lean": "Unrated"
-      },
-      {
-        "publisher": "ExchangeWire",
         "lean": "Unrated"
       }
     ],
-    "headline": "3 outlets are covering this; none are in the lean table yet."
+    "headline": "Center outlets are covering this most (1 of 1 rated outlets)."
   },
   "bias": {
     "overall_lean": "Center",
     "lean_basis": "ai",
-    "outlet_lean": "Unrated",
-    "tone_toward_musk": "Mixed",
+    "outlet_lean": "Center",
+    "tone_toward_musk": "Neutral",
     "confidence": "Medium",
-    "framing_note": "CDR News uses editorial language such as “controversial generative AI model” and “gone after,” while Mealey’s and ExchangeWire stick to legal and digest-style description; the outlets are not politically aligned but differ in prominence and naming of the defendant.",
+    "framing_note": "Reuters and TradingView carry near-identical wire copy identifying Skyhorse Publishing as the plaintiff, while CDR News names The New York Times and describes Musk's model as \"controversial.\" The divergence suggests either a reporting error, a conflation of separate cases, or differing details about the same litigation.",
     "loaded_language": [
       "esteemed news organisation",
       "controversial generative AI model",
@@ -140,19 +147,19 @@
     ],
     "outlet_framing": [
       {
+        "publisher": "Reuters",
+        "tone": "Neutral",
+        "note": "Headline-only wire report with no descriptive language beyond the lawsuit claim."
+      },
+      {
+        "publisher": "TradingView",
+        "tone": "Neutral",
+        "note": "Reposts wire copy identifying Skyhorse Publishing and California federal court without commentary."
+      },
+      {
         "publisher": "CDR News",
         "tone": "Critical",
-        "note": "Calls Grok controversial and says the esteemed Times has gone after Musk's model."
-      },
-      {
-        "publisher": "Mealey's",
-        "tone": "Neutral",
-        "note": "Legal-trade framing on verbatim paywalled copies; excerpt is mostly subscription boilerplate."
-      },
-      {
-        "publisher": "ExchangeWire",
-        "tone": "Neutral",
-        "note": "Mentions the suit briefly in a digest dominated by UK social-media age-check rules."
+        "note": "Calls Grok \"controversial\" and the Times \"esteemed\"; names NYT as plaintiff instead of Skyhorse."
       }
     ],
     "method": "ai",
@@ -160,6 +167,6 @@
   },
   "analysis_method": "ai",
   "source_material": "Publisher headlines, feed snippets and article excerpts supplied to the newsroom model.",
-  "rank_score": 61.81,
+  "rank_score": 68.47,
   "article_path": "data/articles/84db98a843cb9097.json"
 }
